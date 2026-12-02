@@ -191,6 +191,8 @@ def main() -> None:
         results.append(
             {
                 "Ticker": ticker,
+                "Company": meta.get("Company", ticker),
+                "Index": meta.get("Index", "—"),
                 "Company": company,
                 "Breakout_Score": readiness_score,
                 "Setup_Type": setup_type,
