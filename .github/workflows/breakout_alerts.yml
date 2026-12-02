@@ -9,7 +9,8 @@ on:
         default: false
         type: boolean
   schedule:
-    - cron: '*/15 14-21 * * 1-5'
+    - cron: '*/15 9-15 * * 1-5'
+      timezone: 'America/New_York'
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
