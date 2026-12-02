@@ -1,13 +1,6 @@
 {
-  "date": "2026-11-26",
+  "date": "2026-12-02",
   "sent": [
-    "AIZ_APPROACHING",
-    "CAH_APPROACHING",
-    "CHD_APPROACHING",
-    "DRI_APPROACHING",
-    "EG_APPROACHING",
-    "MAS_APPROACHING",
-    "MSI_APPROACHING",
-    "VLTO_APPROACHING"
+    "REGN_APPROACHING"
   ]
 }
