@@ -91,8 +91,8 @@ EXPD,Expeditors International,82,False,🟢 Bullish,A,203.45,207.08,-1.75,True,1
 TDY,Teledyne Technologies,82,False,🟢 Bullish Cross,A,664.62,697.67,-4.74,False,1.4,-31.4,9.12
 FTV,Fortive,82,False,🟡 Turning Up,B,67.63,68.87,-1.8,True,1.27,-21.6,9.35
 AMGN,Amgen,82,False,🟢 Bullish Cross,C,466.63,481.21,-3.03,True,1.02,-0.2,9.28
+BALL,Ball Corporation,81,False,🟡 Turning Up,B,66.0,69.37,-4.86,True,1.27,-23.5,9.09
 NDSN,Nordson Corporation,81,True,🟢 Bullish Cross,B,334.99,338.18,-0.94,True,1.25,26.1,8.99
-BALL,Ball Corporation,81,False,🟡 Turning Up,B,66.0,69.37,-4.86,True,1.24,-23.5,9.09
 CHD,Church & Dwight,81,False,🔴 Bearish,B,110.93,115.46,-3.92,True,1.19,7.3,9.05
 MCK,McKesson,81,False,🔴 Bearish,C,1044.68,1120.52,-6.77,True,1.14,29.1,9.0
 KEYS,Keysight Technologies,81,False,🟢 Bullish Cross,C,300.29,389.93,-22.99,False,0.98,-12.9,8.88
