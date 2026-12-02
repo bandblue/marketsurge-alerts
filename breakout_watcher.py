@@ -107,8 +107,13 @@ def main() -> None:
     state_changed = False
 
     tickers = df[ticker_col].dropna().astype(str).str.strip().unique().tolist()
-    hist = yf.download(tickers, period="60d", interval="1d", group_by="ticker", progress=False, threads=True)
-    is_multi = isinstance(hist.columns, pd.MultiIndex)
+    hist_daily = yf.download(tickers, period="60d", interval="1d", group_by="ticker", progress=False, threads=True)
+    hist_intra = yf.download(tickers, period="1d", interval="5m", group_by="ticker", progress=False, threads=True)
+
+    is_multi_daily = isinstance(hist_daily.columns, pd.MultiIndex)
+    is_multi_intra = isinstance(hist_intra.columns, pd.MultiIndex)
+
+    print(f"--- Scanning {len(tickers)} setups | Session Progress: {session_progress:.1%} ({today_str}) ---")
 
     for _, row in df.iterrows():
         ticker = str(row[ticker_col]).strip()
@@ -121,29 +126,51 @@ def main() -> None:
             continue
 
         try:
-            t_df = hist[ticker].dropna() if is_multi else hist.dropna()
+            d_df = hist_daily[ticker].dropna(subset=["Close"]) if is_multi_daily else hist_daily.dropna(subset=["Close"])
         except KeyError:
             continue
 
-        if len(t_df) < 22:
+        if len(d_df) < 22:
             continue
 
-        today_bar = t_df.iloc[-1]
-        prior_bars = t_df.iloc[:-1]
+        last_daily_date = d_df.index[-1].strftime("%Y-%m-%d")
+        if last_daily_date == today_str:
+            prior_bars = d_df.iloc[:-1]
+            daily_last_price = float(d_df["Close"].iloc[-1])
+            daily_today_vol = float(d_df["Volume"].iloc[-1]) if pd.notna(d_df["Volume"].iloc[-1]) else 0.0
+        else:
+            prior_bars = d_df
+            daily_last_price = float(d_df["Close"].iloc[-1])
+            daily_today_vol = 0.0
 
-        last_price = float(today_bar["Close"])
-        today_vol = float(today_bar["Volume"])
         prior_high = float(prior_bars["High"].iloc[-1])
         avg_vol_50d = float(prior_bars["Volume"].tail(50).mean())
-
         if avg_vol_50d <= 0:
             continue
+
+        # Prefer summed 5-minute intraday bars for accurate live price & volume; fall back to daily bar
+        last_price = daily_last_price
+        today_vol = daily_today_vol
+        try:
+            i_df = hist_intra[ticker].dropna(subset=["Close"]) if is_multi_intra else hist_intra.dropna(subset=["Close"])
+            if not i_df.empty:
+                last_price = float(i_df["Close"].iloc[-1])
+                intra_vol_sum = float(i_df["Volume"].fillna(0).sum())
+                if intra_vol_sum > 0:
+                    today_vol = max(today_vol, intra_vol_sum)
+        except Exception:
+            pass
 
         expected_vol = avg_vol_50d * session_progress
         vol_pace = today_vol / expected_vol if expected_vol > 0 else 0.0
         vol_pct_change = (vol_pace - 1.0) * 100.0
         pct_from_pivot = ((last_price - pivot_buy) / pivot_buy) * 100.0
         early_floor = pivot_buy * (1.0 - EARLY_PROXIMITY_PCT)
+
+        print(
+            f"{ticker:<6} | Price: ${last_price:>7.2f} | Pivot: ${pivot_buy:>7.2f} ({pct_from_pivot:+6.2f}%) "
+            f"| PriorHi: ${prior_high:>7.2f} | VolPace: {vol_pace:>4.2f}x ({vol_pct_change:+5.0f}%)"
+        )
 
         # TIER 2: Official Breakout Above Pivot_Buy
         breakout_key = f"{ticker}_BREAKOUT"
@@ -157,7 +184,7 @@ def main() -> None:
                 send_ntfy(ntfy_topic, title, msg, priority="urgent", tags="rocket,chart_with_upwards_trend")
                 sent_keys.add(breakout_key)
                 state_changed = True
-                print(f"[SENT] {title}")
+                print(f"  >>> [SENT] {title}")
 
         # TIER 1: Early Cheat / Approaching Pivot
         elif early_floor <= last_price < pivot_buy and last_price > prior_high and vol_pace >= EARLY_VOL_PACE_MIN:
@@ -171,7 +198,7 @@ def main() -> None:
                 send_ntfy(ntfy_topic, title, msg, priority="high", tags="eyes,chart_with_upwards_trend")
                 sent_keys.add(early_key)
                 state_changed = True
-                print(f"[SENT] {title}")
+                print(f"  >>> [SENT] {title}")
 
     # Sync Alert_Status column into marketsurge_actionable_setups.csv for Dashboard & Drive
     new_statuses = [format_alert_status(str(t).strip(), sent_keys) for t in df[ticker_col]]
