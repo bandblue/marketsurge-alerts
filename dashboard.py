@@ -195,6 +195,7 @@ df_all = load_csv_safe("marketsurge_rankings.csv")
 df_setups = load_csv_safe("marketsurge_actionable_setups.csv")
 df_hh_hl = load_csv_safe("marketsurge_hh_hl_setups.csv")
 df_best = load_csv_safe("josh_brown_best_stocks.csv")
+df_history = load_csv_safe("scan_history.csv")
 
 
 # --- HELPER FOR JOSH BROWN / THE COMPOUND TEAR-SHEET CHART ---
@@ -234,6 +235,24 @@ def fetch_compound_chart_data(symbol: str):
     hist["Aroon_Osc"] = aroon_up - aroon_dn
 
     return hist
+
+
+def render_setup_trajectory(symbol: str):
+    if df_history.empty or "Ticker" not in df_history.columns:
+        return
+    sub = df_history[df_history["Ticker"] == symbol].copy()
+    if sub.empty:
+        st.caption("No multi-day scan history logged for this ticker yet.")
+        return
+    sub = sub.sort_values("Scan_Date").drop_duplicates(subset=["Scan_Date"], keep="last")
+    fig_t = make_subplots(specs=[[{"secondary_y": True}]])
+    fig_t.add_trace(go.Bar(x=sub["Scan_Date"], y=sub["Score"], name="Setup / RS Score", marker_color="#2563EB", opacity=0.75), secondary_y=False)
+    if "Pct_To_Pivot" in sub.columns and sub["Pct_To_Pivot"].notna().any():
+        fig_t.add_trace(go.Scatter(x=sub["Scan_Date"], y=sub["Pct_To_Pivot"], name="% Dist to Pivot", mode="lines+markers", line=dict(color="#EA580C", width=2.5)), secondary_y=True)
+    fig_t.update_layout(title=f"{symbol} — Scan Trajectory ({len(sub)} Scan Days Logged)", height=240, template="plotly_white", margin=dict(l=10, r=10, t=38, b=10), legend=dict(orientation="h", y=1.15, x=0))
+    fig_t.update_yaxes(title_text="Score", range=[0, 105], secondary_y=False)
+    fig_t.update_yaxes(title_text="% to Pivot", showgrid=False, secondary_y=True)
+    st.plotly_chart(fig_t, width="stretch")
 
 
 def render_compound_tear_sheet(symbol: str, best_df: pd.DataFrame, timeframe_label: str = "1Y"):
@@ -499,6 +518,8 @@ def render_compound_tear_sheet(symbol: str, best_df: pd.DataFrame, timeframe_lab
                 f"**{symbol}:** ${last_close:,.0f}, with the 50-day at ${sma50:,.0f} and the 200-day at ${sma200:,.0f}. "
                 f"RSI at {int(round(rsi_val))}. The stock is {abs(pct_below_high):.0f}% below its 52-week high of ${high_52w:,.0f}."
             )
+
+    render_setup_trajectory(symbol)
 
 
 # ==============================================================================
