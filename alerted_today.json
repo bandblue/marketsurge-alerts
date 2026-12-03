@@ -1,14 +1,8 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "sent": [
-    "BBY_APPROACHING",
-    "CBOE_APPROACHING",
-    "DD_APPROACHING",
-    "DGX_BREAKOUT",
-    "LH_APPROACHING",
-    "LH_BREAKOUT",
-    "REGN_APPROACHING",
-    "REGN_BREAKOUT",
-    "TGT_APPROACHING"
+    "BIIB_BREAKOUT",
+    "OKTA_BREAKOUT",
+    "PANW_BREAKOUT"
   ]
 }
