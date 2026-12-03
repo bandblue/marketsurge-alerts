@@ -41,6 +41,7 @@ jobs:
 
       - name: Run 4/4 Best Stocks in the Market Screener
         run: python best_stocks_screener.py
+          python history_tracker.py
 
       - name: Sync CSVs to Google Drive
         env:
@@ -54,7 +55,7 @@ jobs:
           if [ -n "$NTFY_TOPIC" ]; then
             COUNT_CS=$(($(wc -l < marketsurge_actionable_setups.csv) - 1))
             COUNT_HH=$(($(wc -l < marketsurge_hh_hl_setups.csv) - 1))
-            COUNT_JB=$(($(wc -l < josh_brown_best_stocks.csv) - 1))
+            COUNT_JB=$(($(wc -l < josh_brown_best_stocks.csv scan_history.csv) - 1))
             curl -s \
               -H "Title: MarketSurge Pre-Market Scan Complete" \
               -H "Priority: default" \

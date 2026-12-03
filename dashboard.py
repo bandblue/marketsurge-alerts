@@ -22,6 +22,7 @@ SYNC_FILES = [
     "marketsurge_actionable_setups.csv",
     "marketsurge_hh_hl_setups.csv",
     "josh_brown_best_stocks.csv",
+    "scan_history.csv",
 ]
 
 
@@ -99,6 +100,7 @@ if st.sidebar.button("🔄 Refresh All Screeners Locally", type="primary", width
             ("2/4 Base Pattern & EPS Scanner (`base_and_eps_scanner.py`)", "base_and_eps_scanner.py"),
             ("3/4 Higher High / Higher Low (`hh_hl_screener.py`)", "hh_hl_screener.py"),
             ("4/4 Josh Brown Best Stocks (`best_stocks_screener.py`)", "best_stocks_screener.py"),
+            ("5/5 Historical Persistence Tracker (history_tracker.py)", "history_tracker.py"),
         ]
         for label, script in steps:
             if not os.path.exists(script):
@@ -898,7 +900,7 @@ with tab_hh_hl:
         disp_hh = df_hh_hl.copy()
         if "Index" not in disp_hh.columns and not df_all.empty and "Index" in df_all.columns:
             disp_hh["Index"] = disp_hh["Ticker"].map(dict(zip(df_all["Ticker"], df_all["Index"]))).fillna("—")
-        pcols = ["Ticker", "Company", "Index", "Breakout_Score", "Swing_Pivot", "Pct_To_Swing_High", "Stop_Loss", "Vol_5D_vs_50D"]
+        pcols = ["Ticker", "Company", "Index", "Breakout_Score", "Trend_Status", "Streak_Days", "Days_On_List", "Score_Delta_5D", "Chg_Since_First", "Swing_Pivot", "Pct_To_Swing_High", "Stop_Loss", "Vol_5D_vs_50D"]
         disp_hh = disp_hh[[c for c in pcols if c in disp_hh.columns] + [c for c in disp_hh.columns if c not in pcols]]
         if hh_filter != "All Setups" and "Setup_Type" in disp_hh.columns:
             disp_hh = disp_hh[disp_hh["Setup_Type"] == hh_filter]
