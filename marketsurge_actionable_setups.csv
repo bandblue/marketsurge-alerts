@@ -1,6 +1,6 @@
 Ticker,Company,Alert_Status,RS_Rating,Trend_Status,Streak_Days,Days_On_List,Score_Delta_5D,Chg_Since_First,First_Seen,Blue_Dot,MACD_Signal,Acc_Dist,ATR_Pct,Vol_vs_50D_Pct,EPS_YoY_Pct,Sales_YoY_Pct,Pattern,Price,Pivot_Buy,Pct_From_Pivot,Buy_Zone_Max,Stop_Loss_7.5Pct
 MRNA,Moderna,⏳ Watching,99,🆕 Fresh Leader,1,1,0,+0.0%,2026-12-03,—,🟢 Bullish Cross,B,,-38.9,174.5,30.9,Extended / No Base,252.67,280.8,-10.02,294.84,259.74
-OKTA,"Okta, Inc.",⏳ Watching,98,⚖️ Holding Steady,6,8,0,+1.7%,2026-11-19,—,🟢 Bullish,A,,95.3,75.7,10.6,Extended / No Base,210.34,235.0,-10.49,246.75,217.38
+OKTA,"Okta, Inc.",🚀 TIER 2: BREAKOUT,98,⚖️ Holding Steady,6,8,0,+1.7%,2026-11-19,—,🟢 Bullish,A,,95.3,75.7,10.6,Extended / No Base,210.34,235.0,-10.49,246.75,217.38
 PANW,Palo Alto Networks,🚀 TIER 2: BREAKOUT,97,🆕 Fresh Leader,2,2,0,+1.8%,2026-12-02,—,🟢 Bullish,C,,-13.6,21.3,39.2,Extended / No Base,404.58,432.33,-6.42,453.95,399.91
 CRL,Charles River Laboratories,⏳ Watching,97,⚖️ Holding Steady,11,11,0,+9.1%,2026-11-17,🔵 YES,🟢 Bullish Cross,D,,-16.5,523.6,-2.2,Extended / No Base,362.55,379.63,-4.5,398.61,351.16
 VTRS,Viatris,⏳ Watching,96,⚖️ Holding Steady,11,11,-2,-3.4%,2026-11-17,—,🔴 Bearish,C,,-14.6,-154.5,-0.3,Extended / No Base,19.76,21.07,-6.22,22.12,19.49
