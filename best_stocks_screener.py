@@ -242,9 +242,14 @@ def main():
         if not df_ms.empty and "Ticker" in df_ms.columns:
             cached_ms_map = df_ms.set_index("Ticker").to_dict("index")
 
-    spy_df = yf.Ticker("SPY").history(period="15mo")
-    spy_6m = ((float(spy_df["Close"].iloc[-1]) / float(spy_df["Close"].iloc[-126])) - 1.0) * 100.0
-    spy_12m = ((float(spy_df["Close"].iloc[-1]) / float(spy_df["Close"].iloc[-252])) - 1.0) * 100.0
+    spy_df = yf.download("SPY", period="15mo", interval="1d", progress=False).dropna(subset=["Close"])
+    if isinstance(spy_df.columns, pd.MultiIndex):
+        spy_df.columns = spy_df.columns.get_level_values(0)
+    spy_close = spy_df["Close"].dropna()
+    spy_6m = ((float(spy_close.iloc[-1]) / float(spy_close.iloc[-126])) - 1.0) * 100.0 if len(spy_close) >= 126 else 0.0
+    spy_12m = ((float(spy_close.iloc[-1]) / float(spy_close.iloc[-252])) - 1.0) * 100.0 if len(spy_close) >= 252 else 0.0
+    if pd.isna(spy_6m): spy_6m = 0.0
+    if pd.isna(spy_12m): spy_12m = 0.0
     print(f"Benchmark SPY returns — 6M: {spy_6m:+.1f}%, 12M: {spy_12m:+.1f}%")
     print(f"Scanning {len(tickers)} institutional stocks (S&P 500 + 400)...\n")
 
