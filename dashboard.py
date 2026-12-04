@@ -194,13 +194,15 @@ def prioritize_columns(df, priority_cols):
 def order_display_df(df):
     if df is None or df.empty:
         return df
+    # Primary columns stay upfront in exact order; history columns follow right after
     priority = [
-        "Ticker", "Company", "Name",
+        "Ticker", "Company", "Name", "Index",
         "Breakout_Score", "Best_Stock_Score", "RS_Rating",
-        "Trend_Status", "Streak_Days", "Days_On_List", "Score_Delta_5D", "Chg_Since_First",
-        "Pattern", "Base_Type", "Swing_Pivot", "Pivot_Price",
+        "Pattern", "Base_Type", "Swing_Pivot", "Pivot_Price", "Pivot_Buy",
         "Pct_To_Swing_High", "Pct_From_Pivot", "Pct_From_High",
-        "Stop_Loss", "Vol_5D_vs_50D", "Vol_Ratio", "EPS_Growth", "Close", "Price"
+        "Stop_Loss", "Stop_Loss_7.5Pct", "Vol_5D_vs_50D", "Vol_Ratio",
+        "EPS_Growth", "Close", "Price",
+        "Trend_Status", "Streak_Days", "Days_On_List", "Score_Delta_5D", "Chg_Since_First", "First_Seen_Date",
     ]
     ordered = [c for c in priority if c in df.columns]
     remaining = [c for c in df.columns if c not in ordered]
@@ -216,14 +218,62 @@ def load_csv_safe(fname: str) -> pd.DataFrame:
     return pd.DataFrame()
 
 
+def attach_history_columns(df: pd.DataFrame, hist_df: pd.DataFrame, list_name: str = None) -> pd.DataFrame:
+    """Restores historical persistence metrics from scan_history.csv without changing primary column order."""
+    if df is None or df.empty or hist_df is None or hist_df.empty:
+        return df
+    if "Ticker" not in df.columns or "Ticker" not in hist_df.columns:
+        return df
+
+    sub_hist = hist_df.copy()
+    if list_name and "List_Name" in sub_hist.columns:
+        filtered_hist = sub_hist[sub_hist["List_Name"] == list_name]
+        if not filtered_hist.empty:
+            sub_hist = filtered_hist
+
+    if "Scan_Date" in sub_hist.columns:
+        sub_hist = sub_hist.sort_values("Scan_Date")
+
+    latest_hist = sub_hist.drop_duplicates(subset=["Ticker"], keep="last").copy()
+
+    # Compute Days_On_List and First_Seen_Date directly from scan_history if not already stored
+    if "Scan_Date" in sub_hist.columns:
+        counts = sub_hist.groupby("Ticker")["Scan_Date"].nunique().rename("Days_On_List")
+        first_seen = sub_hist.groupby("Ticker")["Scan_Date"].min().rename("First_Seen_Date")
+        if "Days_On_List" not in latest_hist.columns:
+            latest_hist = latest_hist.merge(counts, on="Ticker", how="left")
+        if "First_Seen_Date" not in latest_hist.columns:
+            latest_hist = latest_hist.merge(first_seen, on="Ticker", how="left")
+
+    hist_cols = [
+        "Trend_Status",
+        "Streak_Days",
+        "Days_On_List",
+        "Score_Delta_5D",
+        "Chg_Since_First",
+        "First_Seen_Date",
+    ]
+    available_hist_cols = [c for c in hist_cols if c in latest_hist.columns and c not in df.columns]
+    if not available_hist_cols:
+        return df
+
+    return df.merge(latest_hist[["Ticker"] + available_hist_cols], on="Ticker", how="left")
+
+
 df_all = load_csv_safe("marketsurge_rankings.csv")
-df_setups = load_csv_safe("marketsurge_actionable_setups.csv")
-df_setups = prioritize_columns(df_setups, ["Ticker", "Company", "Name", "RS_Rating", "Trend_Status", "Streak_Days", "Days_On_List", "Score_Delta_5D", "Pattern", "Base_Type", "Pivot_Price", "Pct_From_Pivot", "Vol_Ratio", "EPS_Growth"])
-df_hh_hl = load_csv_safe("marketsurge_hh_hl_setups.csv")
-df_hh_hl = prioritize_columns(df_hh_hl, ["Ticker", "Company", "Name", "Breakout_Score", "Trend_Status", "Streak_Days", "Days_On_List", "Score_Delta_5D", "Swing_Pivot", "Pct_To_Swing_High", "Stop_Loss", "Vol_5D_vs_50D", "RS_Rating"])
-df_best = load_csv_safe("josh_brown_best_stocks.csv")
-df_best = prioritize_columns(df_best, ["Ticker", "Company", "Name", "Best_Stock_Score", "Trend_Status", "Streak_Days", "Days_On_List", "Score_Delta_5D", "RS_Rating", "Close", "Pct_From_High", "Vol_Ratio", "EPS_Growth"])
 df_history = load_csv_safe("scan_history.csv")
+
+df_setups = load_csv_safe("marketsurge_actionable_setups.csv")
+df_setups = attach_history_columns(df_setups, df_history, list_name="CANSLIM")
+df_setups = prioritize_columns(df_setups, ["Ticker", "Company", "Name", "RS_Rating", "Pattern", "Base_Type", "Pivot_Price", "Pivot_Buy", "Pct_From_Pivot", "Vol_Ratio", "EPS_Growth", "Trend_Status", "Streak_Days", "Days_On_List", "Score_Delta_5D", "Chg_Since_First", "First_Seen_Date"])
+
+df_hh_hl = load_csv_safe("marketsurge_hh_hl_setups.csv")
+df_hh_hl = attach_history_columns(df_hh_hl, df_history, list_name="HH_HL")
+df_hh_hl = prioritize_columns(df_hh_hl, ["Ticker", "Company", "Name", "Breakout_Score", "Swing_Pivot", "Pct_To_Swing_High", "Stop_Loss", "Vol_5D_vs_50D", "RS_Rating", "Trend_Status", "Streak_Days", "Days_On_List", "Score_Delta_5D", "Chg_Since_First", "First_Seen_Date"])
+
+df_best = load_csv_safe("josh_brown_best_stocks.csv")
+df_best = attach_history_columns(df_best, df_history, list_name="BEST_STOCKS")
+df_best = prioritize_columns(df_best, ["Ticker", "Company", "Name", "Best_Stock_Score", "RS_Rating", "Close", "Pct_From_High", "Vol_Ratio", "EPS_Growth", "Trend_Status", "Streak_Days", "Days_On_List", "Score_Delta_5D", "Chg_Since_First", "First_Seen_Date"])
 
 
 def render_setup_trajectory(symbol: str):
@@ -842,7 +892,7 @@ with tab_hh_hl:
         disp_hh = df_hh_hl.copy()
         if "Index" not in disp_hh.columns and not df_all.empty and "Index" in df_all.columns:
             disp_hh["Index"] = disp_hh["Ticker"].map(dict(zip(df_all["Ticker"], df_all["Index"]))).fillna("—")
-        pcols = ["Ticker", "Company", "Index", "Breakout_Score", "Trend_Status", "Streak_Days", "Days_On_List", "Score_Delta_5D", "Chg_Since_First", "Swing_Pivot", "Pct_To_Swing_High", "Stop_Loss", "Vol_5D_vs_50D"]
+        pcols = ["Ticker", "Company", "Index", "Breakout_Score", "Swing_Pivot", "Pct_To_Swing_High", "Stop_Loss", "Vol_5D_vs_50D", "Trend_Status", "Streak_Days", "Days_On_List", "Score_Delta_5D", "Chg_Since_First", "First_Seen_Date"]
         disp_hh = disp_hh[[c for c in pcols if c in disp_hh.columns] + [c for c in disp_hh.columns if c not in pcols]]
         if hh_filter != "All Setups" and "Setup_Type" in disp_hh.columns:
             disp_hh = disp_hh[disp_hh["Setup_Type"] == hh_filter]
