@@ -460,14 +460,10 @@ tab_best, tab_canslim, tab_hh_hl = st.tabs([
 ])
 
 # ------------------------------------------------------------------------------
-# TAB 1: JOSH BROWN BEST STOCKS IN THE MARKET (WATCHLIST FILTERS + CLICK-TO-CHART)
+# TAB 1: JOSH BROWN BEST STOCKS IN THE MARKET (WATCHLIST TOP + CHART BOTTOM)
 # ------------------------------------------------------------------------------
 with tab_best:
     st.subheader("🏆 Best Stocks in the Market — Institutional Trend & Tear Sheet")
-
-    tear_sheet_slot = st.empty()
-
-    st.divider()
 
     wl_head, wl_f1, wl_f2, wl_f3 = st.columns([1.8, 1.2, 1.1, 1.1])
     wl_head.markdown("### 📋 `josh_brown_best_stocks.csv` Watchlist")
@@ -486,7 +482,7 @@ with tab_best:
         value=False,
         key="jb_filter_table_to_selected",
     )
-    st.caption("Click the selection box on the left of any stock row below to update the tear-sheet chart above.")
+    st.caption("Click the selection box on the left of any stock row below to update the chart below.")
 
     default_ticker = (
         str(df_best["Ticker"].iloc[0])
@@ -537,9 +533,9 @@ with tab_best:
             key="jb_copy_tickers",
         )
 
+    st.divider()
     active_best_ticker = table_clicked_ticker or custom_ticker or default_ticker
-    with tear_sheet_slot.container():
-        render_compound_tear_sheet(active_best_ticker, df_best, timeframe_label=selected_timeframe, key_prefix="jb")
+    render_compound_tear_sheet(active_best_ticker, df_best, timeframe_label=selected_timeframe, key_prefix="jb")
 
 
 # ------------------------------------------------------------------------------
@@ -852,7 +848,7 @@ with tab_hh_hl:
             disp_hh = disp_hh[disp_hh["Setup_Type"] == hh_filter]
         disp_hh = disp_hh.reset_index(drop=True)
 
-        st.caption("Click the selection box on the left of any row to update the tear-sheet chart below.")
+        st.caption("Click the selection box on the left of any row to update the chart below.")
         hh_table_event = st.dataframe(
             order_display_df(disp_hh),
             width="stretch",
