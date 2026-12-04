@@ -191,6 +191,23 @@ def prioritize_columns(df, priority_cols):
     return df[ordered + remaining]
 
 
+
+def order_display_df(df):
+    if df is None or df.empty:
+        return df
+    priority = [
+        "Ticker", "Company", "Name",
+        "Breakout_Score", "Best_Stock_Score", "RS_Rating",
+        "Trend_Status", "Streak_Days", "Days_On_List", "Score_Delta_5D", "Chg_Since_First",
+        "Pattern", "Base_Type", "Swing_Pivot", "Pivot_Price",
+        "Pct_To_Swing_High", "Pct_From_Pivot", "Pct_From_High",
+        "Stop_Loss", "Vol_5D_vs_50D", "Vol_Ratio", "EPS_Growth", "Close", "Price"
+    ]
+    ordered = [c for c in priority if c in df.columns]
+    remaining = [c for c in df.columns if c not in ordered]
+    return df[ordered + remaining]
+
+
 def load_csv_safe(fname: str) -> pd.DataFrame:
     if os.path.exists(fname) and os.path.getsize(fname) > 5:
         try:
@@ -524,7 +541,7 @@ def render_compound_tear_sheet(symbol: str, best_df: pd.DataFrame, timeframe_lab
                 ("50-day SMA stop", f"${sma50:,.2f}"),
             ]
             df_metrics = pd.DataFrame(summary_rows, columns=["Data", "Value"])
-            st.dataframe(df_metrics, width="stretch", hide_index=True, height=455)
+            st.dataframe(order_display_df(df_metrics), width="stretch", hide_index=True, height=455)
 
             st.info(
                 f"**{symbol}:** ${last_close:,.0f}, with the 50-day at ${sma50:,.0f} and the 200-day at ${sma200:,.0f}. "
@@ -596,8 +613,7 @@ with tab_best:
         else:
             display_best_df = filtered_best
 
-        best_table_event = st.dataframe(
-            display_best_df,
+        best_table_event = st.dataframe(order_display_df(display_best_df),
             width="stretch",
             hide_index=True,
             on_select="rerun",
@@ -663,8 +679,7 @@ with tab_canslim:
         display_setups = display_setups.reset_index(drop=True)
 
         st.subheader("🎯 Actionable Base Setups (Stage 2 + RS ≥ 85 + ATR% ≥ 1.2%) *(Click any row to filter chart below)*")
-        cs_table_event = st.dataframe(
-            display_setups,
+        cs_table_event = st.dataframe(order_display_df(display_setups),
             width="stretch",
             hide_index=True,
             on_select="rerun",
@@ -914,7 +929,7 @@ with tab_canslim:
                                 continue
 
         with st.expander("📋 View Full Ranked Watchlist"):
-            st.dataframe(filtered_df, width="stretch", hide_index=True)
+            st.dataframe(order_display_df(filtered_df), width="stretch", hide_index=True)
 
 
 # ------------------------------------------------------------------------------
@@ -940,8 +955,7 @@ with tab_hh_hl:
         disp_hh = disp_hh.reset_index(drop=True)
 
         st.caption("Click the selection box on the left of any row to view its tear-sheet chart below.")
-        hh_table_event = st.dataframe(
-            disp_hh,
+        hh_table_event = st.dataframe(order_display_df(disp_hh),
             width="stretch",
             hide_index=True,
             on_select="rerun",

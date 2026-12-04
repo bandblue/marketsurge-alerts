@@ -1,61 +1,61 @@
-Ticker,Company,Index,Breakout_Score,Setup_Type,Close,Swing_Pivot,Pct_To_Swing_High,Stop_Loss,RS_Rating,Blue_Dot,Acc_Dist,Vol_5D_vs_50D,RSI_14
-DRI,Darden Restaurants,—,82,BREAKOUT_READY (Swing High),244.79,245.48,0.28,227.07,87,No,B,0.83x,67.5
-LUV,Southwest Airlines,—,82,BREAKOUT_READY (Swing High),46.26,47.59,2.88,44.02,86,No,A,0.59x,55.8
-PTC,PTC Inc.,—,82,BREAKOUT_READY (Swing High),196.88,197.08,0.1,192.13,83,No,A,0.50x,69.8
-HST,Host Hotels & Resorts,—,81,BREAKOUT_READY (Swing High),25.59,26.19,2.34,24.23,93,No,A,0.79x,58.2
-TGT,Target Corporation,—,79,BREAKOUT_READY (Swing High),176.26,176.73,0.27,163.48,96,No,C,1.03x,66.8
-DGX,Quest Diagnostics,—,77,BREAKOUT_READY (Swing High),269.43,271.19,0.65,250.85,89,No,C,0.94x,70.4
-HLT,Hilton Worldwide,—,77,BREAKOUT_READY (Swing High),373.59,381.18,2.03,352.59,88,No,A,0.81x,60.3
-A,Agilent Technologies,—,77,BREAKOUT_READY (Swing High),183.92,188.99,2.76,174.82,86,No,B,0.85x,59.3
-ALLE,Allegion,—,77,BREAKOUT_READY (Swing High),191.78,195.42,1.9,181.43,84,No,B,0.69x,62.2
-CBOE,Cboe Global Markets,—,76,BREAKOUT_READY (Swing High),368.84,378.83,2.71,350.42,92,No,A,0.93x,63.1
-BBY,Best Buy,—,76,BREAKOUT_READY (Swing High),103.82,106.83,2.9,98.82,91,No,C,1.00x,58.1
-LH,Labcorp,—,75,BREAKOUT_READY (Swing High),381.01,382.84,0.48,354.13,90,No,B,1.04x,68.8
-MSI,Motorola Solutions,—,74,BREAKOUT_READY (Swing High),560.12,560.9,0.14,518.83,92,🔵 YES,B,1.27x,80.0
-BDX,Becton Dickinson,—,73,BREAKOUT_READY (Swing High),215.85,222.78,3.21,206.07,90,No,C,0.76x,59.1
-DIS,Walt Disney Company (The),—,73,BREAKOUT_READY (Swing High),131.35,131.64,0.22,121.77,85,🔵 YES,A,1.53x,75.5
-MAS,Masco,—,72,BREAKOUT_READY (Swing High),86.37,87.75,1.6,81.17,88,No,C,0.86x,63.1
-TRV,Travelers Companies (The),—,72,BREAKOUT_READY (Swing High),408.04,418.0,2.44,386.65,86,No,B,0.94x,60.4
-OMC,Omnicom Group,—,72,BREAKOUT_READY (Swing High),93.04,93.29,0.27,86.29,84,No,D,0.98x,67.4
-FTV,Fortive,—,72,BREAKOUT_READY (Swing High),67.93,68.87,1.38,63.7,81,No,A,0.86x,64.4
-DD,DuPont,—,71,BREAKOUT_READY (Swing High),156.81,158.87,1.31,146.95,87,No,C,1.49x,63.6
-AMGN,Amgen,—,71,BREAKOUT_READY (Swing High),482.4,485.99,0.74,449.54,86,No,C,1.15x,64.4
-NDAQ,"Nasdaq, Inc.",—,71,BREAKOUT_READY (Swing High),112.85,113.63,0.69,105.11,76,🔵 YES,B,0.89x,69.4
-REGN,Regeneron Pharmaceuticals,—,70,BREAKOUT_READY (Swing High),998.61,1013.73,1.51,937.7,91,No,C,1.02x,66.8
-MO,Altria,—,69,BREAKOUT_READY (Swing High),77.34,79.97,3.4,73.97,85,No,C,0.84x,56.8
-VRSN,Verisign,—,68,BREAKOUT_READY (Swing High),334.07,338.28,1.26,312.91,84,🔵 YES,A,1.43x,75.8
-BEN,Franklin Resources,—,66,PULLBACK_ENTRY (21 EMA),34.7,36.79,6.02,34.03,88,No,D,0.63x,55.8
-COST,Costco,—,66,BREAKOUT_READY (Swing High),1090.29,1101.3,1.01,1018.7,83,No,A,1.11x,66.2
-UPS,United Parcel Service,—,66,BREAKOUT_READY (Swing High),117.76,118.33,0.48,109.46,81,No,B,1.03x,70.5
-VLTO,Veralto,—,66,BREAKOUT_READY (Swing High),120.05,121.04,0.82,111.96,80,No,A,1.13x,65.6
-PG,Procter & Gamble,—,66,BREAKOUT_READY (Swing High),174.32,174.56,0.14,161.47,79,No,A,0.90x,67.3
-CCEP,Coca-Cola Europacific Partners,—,66,BREAKOUT_READY (Swing High),118.45,119.29,0.71,110.6,78,No,A,0.91x,61.8
-MSCI,MSCI,—,66,BREAKOUT_READY (Swing High),667.9,678.9,1.65,627.98,78,🔵 YES,A,0.97x,64.5
-CME,CME Group,—,66,BREAKOUT_READY (Swing High),323.63,324.28,0.2,299.96,77,No,B,0.98x,69.0
-MA,Mastercard,—,66,BREAKOUT_READY (Swing High),672.19,681.99,1.46,630.84,77,No,B,0.99x,63.7
-WAT,Waters Corporation,—,65,BREAKOUT_READY (Swing High),480.6,485.52,1.02,449.11,78,🔵 YES,C,1.25x,60.0
-LYV,Live Nation Entertainment,—,65,BREAKOUT_READY (Swing High),190.51,192.93,1.27,178.46,76,🔵 YES,C,1.01x,67.1
-BIIB,Biogen,—,64,PULLBACK_ENTRY (21 EMA),259.67,269.98,3.97,249.73,88,No,C,0.92x,56.8
-BALL,Ball Corporation,—,64,PULLBACK_ENTRY (21 EMA),66.39,69.37,4.49,64.17,81,No,B,0.73x,57.3
-GILD,Gilead Sciences,—,62,BREAKOUT_READY (Swing High),174.21,179.68,3.14,166.2,90,No,D,1.17x,60.5
-LLY,Lilly (Eli),—,62,PULLBACK_ENTRY (21 EMA),1410.55,1475.25,4.59,1364.61,90,No,B,1.23x,58.7
-VTRS,Viatris,—,61,PULLBACK_ENTRY (21 EMA),19.76,21.07,6.63,19.49,96,No,C,0.97x,52.8
-CHD,Church & Dwight,—,61,BREAKOUT_READY (Swing High),112.87,115.46,2.29,106.8,84,No,B,1.03x,59.7
-EG,Everest Group,—,61,BREAKOUT_READY (Swing High),427.32,437.77,2.45,404.94,82,No,B,1.07x,58.4
-V,Visa Inc.,—,61,BREAKOUT_READY (Swing High),433.11,441.41,1.92,408.3,81,No,C,1.09x,62.7
-IDXX,Idexx Laboratories,—,61,BREAKOUT_READY (Swing High),720.92,734.13,1.83,679.07,80,No,A,1.05x,66.7
-EXR,Extra Space Storage,—,61,BREAKOUT_READY (Swing High),159.32,163.18,2.42,153.04,77,No,B,0.87x,60.9
-ADP,Automatic Data Processing,—,60,BREAKOUT_READY (Swing High),317.16,319.92,0.87,295.93,76,No,C,1.16x,63.0
-GWW,W. W. Grainger,—,56,PULLBACK_ENTRY (21 EMA),1445.07,1518.78,5.1,1404.87,88,No,A,0.95x,56.8
-SPG,Simon Property Group,—,55,BREAKOUT_READY (Swing High),230.68,237.27,2.86,220.06,75,No,B,1.14x,58.0
-TMO,Thermo Fisher Scientific,—,55,PULLBACK_ENTRY (21 EMA),702.5,727.56,3.57,672.99,75,No,A,0.84x,55.0
-ULTA,Ulta Beauty,—,53,PULLBACK_ENTRY (21 EMA),649.18,674.04,3.83,623.49,82,No,C,1.24x,56.6
-CCL,Carnival Corporation,—,53,PULLBACK_ENTRY (21 EMA),29.2,31.41,7.57,29.05,80,No,C,0.74x,54.6
-AIZ,Assurant,—,50,PULLBACK_ENTRY (21 EMA),315.77,330.0,4.51,305.25,83,No,B,1.09x,55.0
-CL,Colgate-Palmolive,—,50,BREAKOUT_READY (Swing High),98.58,101.81,3.28,94.17,75,No,D,0.86x,54.8
-MTD,Mettler Toledo,—,44,PULLBACK_ENTRY (21 EMA),1692.98,1806.58,6.71,1671.09,82,No,B,0.99x,51.4
-SJM,J.M. Smucker Company (The),—,44,BREAKOUT_READY (Swing High),131.9,136.3,3.34,126.08,76,No,C,1.28x,54.0
-MCK,McKesson,—,38,PULLBACK_ENTRY (21 EMA),1055.26,1120.52,6.18,1036.48,83,No,C,1.01x,52.6
-BAX,Baxter International,—,38,PULLBACK_ENTRY (21 EMA),25.8,27.58,6.9,25.51,75,No,D,1.00x,49.8
-CAH,Cardinal Health,—,32,PULLBACK_ENTRY (21 EMA),268.85,286.29,6.49,264.82,79,No,C,1.29x,50.1
-KO,Coca-Cola Company (The),—,32,PULLBACK_ENTRY (21 EMA),94.58,100.0,5.73,92.5,78,No,C,1.21x,48.1
+Ticker,Company,Index,Breakout_Score,Trend_Status,Streak_Days,Days_On_List,Score_Delta_5D,Chg_Since_First,First_Seen,Setup_Type,Close,Swing_Pivot,Pct_To_Swing_High,Stop_Loss,RS_Rating,Blue_Dot,Acc_Dist,Vol_5D_vs_50D,RSI_14
+DRI,Darden Restaurants,—,82,⚖️ Holding Steady,8,8,-5,+1.5%,2026-11-25,BREAKOUT_READY (Swing High),244.79,245.48,0.28,227.07,87,No,B,0.83x,67.5
+LUV,Southwest Airlines,—,82,⚖️ Holding Steady,3,3,-4,-0.0%,2026-12-01,BREAKOUT_READY (Swing High),46.26,47.59,2.88,44.02,86,No,A,0.59x,55.8
+PTC,PTC Inc.,—,82,⚖️ Holding Steady,3,3,0,+0.3%,2026-12-01,BREAKOUT_READY (Swing High),196.88,197.08,0.1,192.13,83,No,A,0.50x,69.8
+HST,Host Hotels & Resorts,—,81,⚖️ Holding Steady,3,3,0,+0.4%,2026-12-01,BREAKOUT_READY (Swing High),25.59,26.19,2.34,24.23,93,No,A,0.79x,58.2
+TGT,Target Corporation,—,79,📉 Fading,8,8,-17,+2.3%,2026-11-25,BREAKOUT_READY (Swing High),176.26,176.73,0.27,163.48,96,No,C,1.03x,66.8
+DGX,Quest Diagnostics,—,77,📉 Fading,3,5,-11,+1.4%,2026-11-25,BREAKOUT_READY (Swing High),269.43,271.19,0.65,250.85,89,No,C,0.94x,70.4
+HLT,Hilton Worldwide,—,77,🔥 Coiling Tight,3,3,10,+0.2%,2026-12-01,BREAKOUT_READY (Swing High),373.59,381.18,2.03,352.59,88,No,A,0.81x,60.3
+A,Agilent Technologies,—,77,🔥 Coiling Tight,3,3,26,+2.3%,2026-12-01,BREAKOUT_READY (Swing High),183.92,188.99,2.76,174.82,86,No,B,0.85x,59.3
+ALLE,Allegion,—,77,⚖️ Holding Steady,3,3,-5,+1.0%,2026-12-01,BREAKOUT_READY (Swing High),191.78,195.42,1.9,181.43,84,No,B,0.69x,62.2
+CBOE,Cboe Global Markets,—,76,🆕 New Watch,1,1,0,+0.0%,2026-12-03,BREAKOUT_READY (Swing High),368.84,378.83,2.71,350.42,92,No,A,0.93x,63.1
+BBY,Best Buy,—,76,📈 Strengthening,3,3,14,+0.2%,2026-12-01,BREAKOUT_READY (Swing High),103.82,106.83,2.9,98.82,91,No,C,1.00x,58.1
+LH,Labcorp,—,75,📈 Strengthening,3,3,3,+2.5%,2026-12-01,BREAKOUT_READY (Swing High),381.01,382.84,0.48,354.13,90,No,B,1.04x,68.8
+MSI,Motorola Solutions,—,74,📈 Strengthening,3,3,6,+2.6%,2026-12-01,BREAKOUT_READY (Swing High),560.12,560.9,0.14,518.83,92,🔵 YES,B,1.27x,80.0
+BDX,Becton Dickinson,—,73,🔥 Coiling Tight,3,3,5,+1.1%,2026-12-01,BREAKOUT_READY (Swing High),215.85,222.78,3.21,206.07,90,No,C,0.76x,59.1
+DIS,Walt Disney Company (The),—,73,📉 Fading,3,5,-6,+4.6%,2026-11-25,BREAKOUT_READY (Swing High),131.35,131.64,0.22,121.77,85,🔵 YES,A,1.53x,75.5
+MAS,Masco,—,72,⚖️ Holding Steady,3,3,0,+0.3%,2026-12-01,BREAKOUT_READY (Swing High),86.37,87.75,1.6,81.17,88,No,C,0.86x,63.1
+TRV,Travelers Companies (The),—,72,📈 Strengthening,3,3,11,+2.0%,2026-12-01,BREAKOUT_READY (Swing High),408.04,418.0,2.44,386.65,86,No,B,0.94x,60.4
+OMC,Omnicom Group,—,72,⚖️ Holding Steady,2,5,-5,+0.9%,2026-11-27,BREAKOUT_READY (Swing High),93.04,93.29,0.27,86.29,84,No,D,0.98x,67.4
+FTV,Fortive,—,72,⚖️ Holding Steady,3,3,0,+0.4%,2026-12-01,BREAKOUT_READY (Swing High),67.93,68.87,1.38,63.7,81,No,A,0.86x,64.4
+DD,DuPont,—,71,⚖️ Holding Steady,3,3,0,-0.4%,2026-12-01,BREAKOUT_READY (Swing High),156.81,158.87,1.31,146.95,87,No,C,1.49x,63.6
+AMGN,Amgen,—,71,📈 Strengthening,3,3,13,+3.4%,2026-12-01,BREAKOUT_READY (Swing High),482.4,485.99,0.74,449.54,86,No,C,1.15x,64.4
+NDAQ,"Nasdaq, Inc.",—,71,🆕 New Watch,2,2,0,+1.4%,2026-12-02,BREAKOUT_READY (Swing High),112.85,113.63,0.69,105.11,76,🔵 YES,B,0.89x,69.4
+REGN,Regeneron Pharmaceuticals,—,70,📉 Fading,3,5,-21,+0.7%,2026-11-27,BREAKOUT_READY (Swing High),998.61,1013.73,1.51,937.7,91,No,C,1.02x,66.8
+MO,Altria,—,69,🔥 Coiling Tight,3,3,25,+2.2%,2026-12-01,BREAKOUT_READY (Swing High),77.34,79.97,3.4,73.97,85,No,C,0.84x,56.8
+VRSN,Verisign,—,68,⚖️ Holding Steady,3,3,2,+1.9%,2026-12-01,BREAKOUT_READY (Swing High),334.07,338.28,1.26,312.91,84,🔵 YES,A,1.43x,75.8
+BEN,Franklin Resources,—,66,🆕 New Watch,1,1,0,+0.0%,2026-12-03,PULLBACK_ENTRY (21 EMA),34.7,36.79,6.02,34.03,88,No,D,0.63x,55.8
+COST,Costco,—,66,📈 Strengthening,3,3,11,+1.2%,2026-12-01,BREAKOUT_READY (Swing High),1090.29,1101.3,1.01,1018.7,83,No,A,1.11x,66.2
+UPS,United Parcel Service,—,66,🆕 New Watch,2,2,0,+2.1%,2026-12-02,BREAKOUT_READY (Swing High),117.76,118.33,0.48,109.46,81,No,B,1.03x,70.5
+VLTO,Veralto,—,66,📈 Strengthening,3,3,13,+2.4%,2026-12-01,BREAKOUT_READY (Swing High),120.05,121.04,0.82,111.96,80,No,A,1.13x,65.6
+PG,Procter & Gamble,—,66,⚖️ Holding Steady,3,3,0,+1.3%,2026-12-01,BREAKOUT_READY (Swing High),174.32,174.56,0.14,161.47,79,No,A,0.90x,67.3
+CCEP,Coca-Cola Europacific Partners,—,66,🆕 New Watch,1,2,5,+2.2%,2026-12-01,BREAKOUT_READY (Swing High),118.45,119.29,0.71,110.6,78,No,A,0.91x,61.8
+MSCI,MSCI,—,66,🆕 New Watch,1,1,0,+0.0%,2026-12-03,BREAKOUT_READY (Swing High),667.9,678.9,1.65,627.98,78,🔵 YES,A,0.97x,64.5
+CME,CME Group,—,66,🆕 New Watch,1,1,0,+0.0%,2026-12-03,BREAKOUT_READY (Swing High),323.63,324.28,0.2,299.96,77,No,B,0.98x,69.0
+MA,Mastercard,—,66,🆕 New Watch,1,1,0,+0.0%,2026-12-03,BREAKOUT_READY (Swing High),672.19,681.99,1.46,630.84,77,No,B,0.99x,63.7
+WAT,Waters Corporation,—,65,🆕 New Watch,1,2,5,+2.3%,2026-12-01,BREAKOUT_READY (Swing High),480.6,485.52,1.02,449.11,78,🔵 YES,C,1.25x,60.0
+LYV,Live Nation Entertainment,—,65,⚖️ Holding Steady,3,3,-1,+0.8%,2026-12-01,BREAKOUT_READY (Swing High),190.51,192.93,1.27,178.46,76,🔵 YES,C,1.01x,67.1
+BIIB,Biogen,—,64,📉 Fading,8,8,-29,-0.7%,2026-11-25,PULLBACK_ENTRY (21 EMA),259.67,269.98,3.97,249.73,88,No,C,0.92x,56.8
+BALL,Ball Corporation,—,64,🔥 Coiling Tight,3,3,8,+0.6%,2026-12-01,PULLBACK_ENTRY (21 EMA),66.39,69.37,4.49,64.17,81,No,B,0.73x,57.3
+GILD,Gilead Sciences,—,62,⚖️ Holding Steady,3,3,0,-0.1%,2026-12-01,BREAKOUT_READY (Swing High),174.21,179.68,3.14,166.2,90,No,D,1.17x,60.5
+LLY,Lilly (Eli),—,62,📈 Strengthening,3,3,15,+2.4%,2026-12-01,PULLBACK_ENTRY (21 EMA),1410.55,1475.25,4.59,1364.61,90,No,B,1.23x,58.7
+VTRS,Viatris,—,61,📈 Strengthening,3,3,12,+1.7%,2026-12-01,PULLBACK_ENTRY (21 EMA),19.76,21.07,6.63,19.49,96,No,C,0.97x,52.8
+CHD,Church & Dwight,—,61,📈 Strengthening,3,3,5,+1.7%,2026-12-01,BREAKOUT_READY (Swing High),112.87,115.46,2.29,106.8,84,No,B,1.03x,59.7
+EG,Everest Group,—,61,📈 Strengthening,3,3,3,+0.6%,2026-12-01,BREAKOUT_READY (Swing High),427.32,437.77,2.45,404.94,82,No,B,1.07x,58.4
+V,Visa Inc.,—,61,📈 Strengthening,3,3,8,+1.9%,2026-12-01,BREAKOUT_READY (Swing High),433.11,441.41,1.92,408.3,81,No,C,1.09x,62.7
+IDXX,Idexx Laboratories,—,61,🆕 New Watch,1,1,0,+0.0%,2026-12-03,BREAKOUT_READY (Swing High),720.92,734.13,1.83,679.07,80,No,A,1.05x,66.7
+EXR,Extra Space Storage,—,61,🆕 New Watch,1,2,3,+1.2%,2026-12-01,BREAKOUT_READY (Swing High),159.32,163.18,2.42,153.04,77,No,B,0.87x,60.9
+ADP,Automatic Data Processing,—,60,📉 Fading,6,6,-21,-0.7%,2026-11-27,BREAKOUT_READY (Swing High),317.16,319.92,0.87,295.93,76,No,C,1.16x,63.0
+GWW,W. W. Grainger,—,56,📈 Strengthening,3,3,6,+0.4%,2026-12-01,PULLBACK_ENTRY (21 EMA),1445.07,1518.78,5.1,1404.87,88,No,A,0.95x,56.8
+SPG,Simon Property Group,—,55,⚖️ Holding Steady,3,3,0,-0.8%,2026-12-01,BREAKOUT_READY (Swing High),230.68,237.27,2.86,220.06,75,No,B,1.14x,58.0
+TMO,Thermo Fisher Scientific,—,55,🆕 New Watch,1,1,0,+0.0%,2026-12-03,PULLBACK_ENTRY (21 EMA),702.5,727.56,3.57,672.99,75,No,A,0.84x,55.0
+ULTA,Ulta Beauty,—,53,📈 Strengthening,3,3,3,+0.7%,2026-12-01,PULLBACK_ENTRY (21 EMA),649.18,674.04,3.83,623.49,82,No,C,1.24x,56.6
+CCL,Carnival Corporation,—,53,🆕 New Watch,1,1,0,+0.0%,2026-12-03,PULLBACK_ENTRY (21 EMA),29.2,31.41,7.57,29.05,80,No,C,0.74x,54.6
+AIZ,Assurant,—,50,📉 Fading,3,3,-14,-1.1%,2026-12-01,PULLBACK_ENTRY (21 EMA),315.77,330.0,4.51,305.25,83,No,B,1.09x,55.0
+CL,Colgate-Palmolive,—,50,🆕 New Watch,1,1,0,+0.0%,2026-12-03,BREAKOUT_READY (Swing High),98.58,101.81,3.28,94.17,75,No,D,0.86x,54.8
+MTD,Mettler Toledo,—,44,⚖️ Holding Steady,3,3,0,+0.4%,2026-12-01,PULLBACK_ENTRY (21 EMA),1692.98,1806.58,6.71,1671.09,82,No,B,0.99x,51.4
+SJM,J.M. Smucker Company (The),—,44,🆕 New Watch,1,1,0,+0.0%,2026-12-03,BREAKOUT_READY (Swing High),131.9,136.3,3.34,126.08,76,No,C,1.28x,54.0
+MCK,McKesson,—,38,📉 Fading,3,3,-11,+1.0%,2026-12-01,PULLBACK_ENTRY (21 EMA),1055.26,1120.52,6.18,1036.48,83,No,C,1.01x,52.6
+BAX,Baxter International,—,38,📉 Fading,1,7,-47,-5.4%,2026-11-25,PULLBACK_ENTRY (21 EMA),25.8,27.58,6.9,25.51,75,No,D,1.00x,49.8
+CAH,Cardinal Health,—,32,🆕 New Watch,1,1,0,+0.0%,2026-12-03,PULLBACK_ENTRY (21 EMA),268.85,286.29,6.49,264.82,79,No,C,1.29x,50.1
+KO,Coca-Cola Company (The),—,32,🆕 New Watch,1,1,0,+0.0%,2026-12-03,PULLBACK_ENTRY (21 EMA),94.58,100.0,5.73,92.5,78,No,C,1.21x,48.1
