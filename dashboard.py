@@ -219,7 +219,7 @@ def load_csv_safe(fname: str) -> pd.DataFrame:
 
 
 def attach_history_columns(df: pd.DataFrame, hist_df: pd.DataFrame, list_name: str = None) -> pd.DataFrame:
-    """Restores historical persistence metrics from scan_history.csv without changing primary column order."""
+    """Computes and attaches Trend_Status, Streak_Days, Days_On_List, Score_Delta_5D & Chg_Since_First from scan_history.csv."""
     if df is None or df.empty or hist_df is None or hist_df.empty:
         return df
     if "Ticker" not in df.columns or "Ticker" not in hist_df.columns:
@@ -231,33 +231,63 @@ def attach_history_columns(df: pd.DataFrame, hist_df: pd.DataFrame, list_name: s
         if not filtered_hist.empty:
             sub_hist = filtered_hist
 
-    if "Scan_Date" in sub_hist.columns:
-        sub_hist = sub_hist.sort_values("Scan_Date")
-
-    latest_hist = sub_hist.drop_duplicates(subset=["Ticker"], keep="last").copy()
-
-    # Compute Days_On_List and First_Seen_Date directly from scan_history if not already stored
-    if "Scan_Date" in sub_hist.columns:
-        counts = sub_hist.groupby("Ticker")["Scan_Date"].nunique().rename("Days_On_List")
-        first_seen = sub_hist.groupby("Ticker")["Scan_Date"].min().rename("First_Seen_Date")
-        if "Days_On_List" not in latest_hist.columns:
-            latest_hist = latest_hist.merge(counts, on="Ticker", how="left")
-        if "First_Seen_Date" not in latest_hist.columns:
-            latest_hist = latest_hist.merge(first_seen, on="Ticker", how="left")
-
-    hist_cols = [
-        "Trend_Status",
-        "Streak_Days",
-        "Days_On_List",
-        "Score_Delta_5D",
-        "Chg_Since_First",
-        "First_Seen_Date",
-    ]
-    available_hist_cols = [c for c in hist_cols if c in latest_hist.columns and c not in df.columns]
-    if not available_hist_cols:
+    if "Scan_Date" not in sub_hist.columns:
         return df
 
-    return df.merge(latest_hist[["Ticker"] + available_hist_cols], on="Ticker", how="left")
+    sub_hist = sub_hist.sort_values("Scan_Date").drop_duplicates(subset=["Ticker", "Scan_Date"], keep="last")
+    all_dates = sorted(sub_hist["Scan_Date"].dropna().unique())
+    latest_date = all_dates[-1] if all_dates else None
+
+    records = []
+    for ticker, grp in sub_hist.groupby("Ticker"):
+        grp = grp.sort_values("Scan_Date")
+        days_on_list = len(grp)
+        first_date = grp["Scan_Date"].iloc[0]
+
+        t_dates = set(grp["Scan_Date"])
+        streak = 0
+        for d in reversed(all_dates):
+            if d in t_dates:
+                streak += 1
+            else:
+                break
+
+        scores = pd.to_numeric(grp["Score"], errors="coerce").dropna()
+        score_delta_5d = round(float(scores.iloc[-1] - scores.iloc[max(0, len(scores) - 5)]), 1) if len(scores) >= 2 else 0.0
+
+        prices = pd.to_numeric(grp["Price"], errors="coerce").dropna() if "Price" in grp.columns else pd.Series(dtype=float)
+        chg_since_first = (
+            round(((float(prices.iloc[-1]) / float(prices.iloc[0])) - 1.0) * 100.0, 1)
+            if len(prices) >= 2 and float(prices.iloc[0]) > 0
+            else 0.0
+        )
+
+        if days_on_list == 1 and grp["Scan_Date"].iloc[-1] == latest_date:
+            trend = "🆕 NEW"
+        elif score_delta_5d >= 3 or chg_since_first >= 3.0:
+            trend = "🔥 HEATING UP"
+        elif score_delta_5d <= -3 or chg_since_first <= -3.0:
+            trend = "❄️ COOLING"
+        else:
+            trend = "➡️ STEADY"
+
+        records.append({
+            "Ticker": ticker,
+            "Trend_Status": trend,
+            "Streak_Days": streak,
+            "Days_On_List": days_on_list,
+            "Score_Delta_5D": score_delta_5d,
+            "Chg_Since_First": chg_since_first,
+            "First_Seen_Date": first_date,
+        })
+
+    if not records:
+        return df
+
+    metrics_df = pd.DataFrame(records)
+    drop_existing = [c for c in metrics_df.columns if c != "Ticker" and c in df.columns]
+    base_df = df.drop(columns=drop_existing) if drop_existing else df
+    return base_df.merge(metrics_df, on="Ticker", how="left")
 
 
 df_all = load_csv_safe("marketsurge_rankings.csv")
@@ -283,14 +313,42 @@ def render_setup_trajectory(symbol: str):
     if sub.empty:
         st.caption("No multi-day scan history logged for this ticker yet.")
         return
+
     sub = sub.sort_values("Scan_Date").drop_duplicates(subset=["Scan_Date"], keep="last")
+    sub["Score"] = pd.to_numeric(sub["Score"], errors="coerce")
+    sub = sub.dropna(subset=["Score"])
+    if sub.empty:
+        return
+
     fig_t = make_subplots(specs=[[{"secondary_y": True}]])
-    fig_t.add_trace(go.Bar(x=sub["Scan_Date"], y=sub["Score"], name="Setup / RS Score", marker_color="#2563EB", opacity=0.75), secondary_y=False)
-    if "Pct_To_Pivot" in sub.columns and sub["Pct_To_Pivot"].notna().any():
-        fig_t.add_trace(go.Scatter(x=sub["Scan_Date"], y=sub["Pct_To_Pivot"], name="% Dist to Pivot", mode="lines+markers", line=dict(color="#EA580C", width=2.5)), secondary_y=True)
-    fig_t.update_layout(title=f"{symbol} — Scan Trajectory ({len(sub)} Scan Days Logged)", height=240, template="plotly_dark", margin=dict(l=10, r=10, t=38, b=10), legend=dict(orientation="h", y=1.15, x=0))
+    fig_t.add_trace(
+        go.Bar(x=sub["Scan_Date"], y=sub["Score"], name="Setup / RS Score", marker_color="#2563EB", opacity=0.75),
+        secondary_y=False,
+    )
+
+    if "Pct_To_Pivot" in sub.columns and pd.to_numeric(sub["Pct_To_Pivot"], errors="coerce").notna().any():
+        piv_series = pd.to_numeric(sub["Pct_To_Pivot"], errors="coerce")
+        fig_t.add_trace(
+            go.Scatter(x=sub["Scan_Date"], y=piv_series, name="% Dist to Pivot", mode="lines+markers", line=dict(color="#EA580C", width=2.5)),
+            secondary_y=True,
+        )
+        fig_t.update_yaxes(title_text="% to Pivot", showgrid=False, secondary_y=True)
+    elif "Price" in sub.columns and pd.to_numeric(sub["Price"], errors="coerce").notna().any():
+        price_series = pd.to_numeric(sub["Price"], errors="coerce")
+        fig_t.add_trace(
+            go.Scatter(x=sub["Scan_Date"], y=price_series, name="Close Price ($)", mode="lines+markers", line=dict(color="#F97316", width=2.5)),
+            secondary_y=True,
+        )
+        fig_t.update_yaxes(title_text="Price ($)", showgrid=False, secondary_y=True)
+
+    fig_t.update_layout(
+        title=f"{symbol} — Scan Trajectory ({len(sub)} Scan Days Logged)",
+        height=240,
+        template="plotly_dark",
+        margin=dict(l=10, r=10, t=38, b=10),
+        legend=dict(orientation="h", y=1.15, x=0),
+    )
     fig_t.update_yaxes(title_text="Score", range=[0, 105], secondary_y=False)
-    fig_t.update_yaxes(title_text="% to Pivot", showgrid=False, secondary_y=True)
     st.plotly_chart(fig_t, width="stretch")
 
 
