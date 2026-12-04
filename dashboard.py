@@ -182,6 +182,15 @@ def slice_by_timeframe(df: pd.DataFrame, tf: str) -> pd.DataFrame:
 
 
 # --- LOAD SAVED CSVs SAFELY ---
+
+def prioritize_columns(df, priority_cols):
+    if df is None or df.empty:
+        return df
+    ordered = [c for c in priority_cols if c in df.columns]
+    remaining = [c for c in df.columns if c not in ordered]
+    return df[ordered + remaining]
+
+
 def load_csv_safe(fname: str) -> pd.DataFrame:
     if os.path.exists(fname) and os.path.getsize(fname) > 5:
         try:
@@ -193,8 +202,11 @@ def load_csv_safe(fname: str) -> pd.DataFrame:
 
 df_all = load_csv_safe("marketsurge_rankings.csv")
 df_setups = load_csv_safe("marketsurge_actionable_setups.csv")
+df_setups = prioritize_columns(df_setups, ["Ticker", "Company", "Name", "RS_Rating", "Trend_Status", "Streak_Days", "Days_On_List", "Score_Delta_5D", "Pattern", "Base_Type", "Pivot_Price", "Pct_From_Pivot", "Vol_Ratio", "EPS_Growth"])
 df_hh_hl = load_csv_safe("marketsurge_hh_hl_setups.csv")
+df_hh_hl = prioritize_columns(df_hh_hl, ["Ticker", "Company", "Name", "Breakout_Score", "Trend_Status", "Streak_Days", "Days_On_List", "Score_Delta_5D", "Swing_Pivot", "Pct_To_Swing_High", "Stop_Loss", "Vol_5D_vs_50D", "RS_Rating"])
 df_best = load_csv_safe("josh_brown_best_stocks.csv")
+df_best = prioritize_columns(df_best, ["Ticker", "Company", "Name", "Best_Stock_Score", "Trend_Status", "Streak_Days", "Days_On_List", "Score_Delta_5D", "RS_Rating", "Close", "Pct_From_High", "Vol_Ratio", "EPS_Growth"])
 df_history = load_csv_safe("scan_history.csv")
 
 
