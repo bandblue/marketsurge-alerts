@@ -55,7 +55,7 @@ jobs:
           if [ -n "$NTFY_TOPIC" ]; then
             COUNT_CS=$(($(wc -l < marketsurge_actionable_setups.csv) - 1))
             COUNT_HH=$(($(wc -l < marketsurge_hh_hl_setups.csv) - 1))
-            COUNT_JB=$(($(wc -l < josh_brown_best_stocks.csv scan_history.csv) - 1))
+            COUNT_JB=$(($(wc -l < josh_brown_best_stocks.csv) - 1))
             curl -s \
               -H "Title: MarketSurge Pre-Market Scan Complete" \
               -H "Priority: default" \
@@ -68,7 +68,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add marketsurge_rankings.csv marketsurge_actionable_setups.csv marketsurge_hh_hl_setups.csv josh_brown_best_stocks.csv
+          git add scan_history.csv marketsurge_rankings.csv marketsurge_actionable_setups.csv marketsurge_hh_hl_setups.csv josh_brown_best_stocks.csv
           git commit -m "Auto-update daily watchlist" || exit 0
           git pull --rebase origin main
           git push
