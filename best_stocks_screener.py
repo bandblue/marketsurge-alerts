@@ -242,10 +242,10 @@ def main():
         if not df_ms.empty and "Ticker" in df_ms.columns:
             cached_ms_map = df_ms.set_index("Ticker").to_dict("index")
 
-    spy_df = yf.download("SPY", period="15mo", interval="1d", progress=False).dropna(subset=["Close"])
+    spy_df = yf.download("SPY", period="15mo", interval="1d", progress=False)
     if isinstance(spy_df.columns, pd.MultiIndex):
         spy_df.columns = spy_df.columns.get_level_values(0)
-    spy_close = spy_df["Close"].dropna()
+    spy_close = spy_df["Close"].dropna() if (not spy_df.empty and "Close" in spy_df.columns) else pd.Series(dtype=float)
     spy_6m = ((float(spy_close.iloc[-1]) / float(spy_close.iloc[-126])) - 1.0) * 100.0 if len(spy_close) >= 126 else 0.0
     spy_12m = ((float(spy_close.iloc[-1]) / float(spy_close.iloc[-252])) - 1.0) * 100.0 if len(spy_close) >= 252 else 0.0
     if pd.isna(spy_6m): spy_6m = 0.0
