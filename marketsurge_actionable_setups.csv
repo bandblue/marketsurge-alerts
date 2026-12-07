@@ -1,7 +1,7 @@
 Ticker,Company,Alert_Status,RS_Rating,Blue_Dot,MACD_Signal,Acc_Dist,ATR_Pct,Vol_vs_50D_Pct,EPS_YoY_Pct,Sales_YoY_Pct,Pattern,Price,Pivot_Buy,Pct_From_Pivot,Buy_Zone_Max,Stop_Loss_7.5Pct
 MRNA,Moderna,⏳ Watching,99,—,🟢 Bullish,A,7.16,-46.4,,30.9,Extended / No Base,253.34,280.8,-9.78,294.84,259.74
 OKTA,"Okta, Inc.",⏳ Watching,98,🔵 YES,🟢 Bullish,A,7.16,-22.0,,10.6,Extended / No Base,228.41,244.99,-6.77,257.24,226.62
-SN,SharkNinja,⏳ Watching,98,🔵 YES,🟢 Bullish,A,3.55,-17.2,,21.2,Extended / No Base,262.71,264.04,-0.5,277.24,244.24
+SN,SharkNinja,🚀 TIER 2: BREAKOUT,98,🔵 YES,🟢 Bullish,A,3.55,-17.2,,21.2,Extended / No Base,262.71,264.04,-0.5,277.24,244.24
 PANW,Palo Alto Networks,⏳ Watching,98,🔵 YES,🟢 Bullish,B,5.38,33.7,,39.2,Extended / No Base,466.61,474.29,-1.62,498.0,438.72
 CRWD,CrowdStrike,⏳ Watching,98,🔵 YES,🟢 Bullish,C,6.1,12.2,,25.8,Extended / No Base,267.31,286.99,-6.86,301.34,265.47
 BIIB,Biogen,⏳ Watching,97,—,🟢 Bullish Cross,B,3.72,49.1,,10.6,Extended / No Base,301.54,310.84,-2.99,326.38,287.53
@@ -31,7 +31,7 @@ LH,Labcorp,⏳ Watching,90,—,🟡 Turning Up,B,2.08,-32.4,,6.9,Cup / Handle Ba
 MAS,Masco,⏳ Watching,90,🔵 YES,🟡 Turning Up,C,2.54,-13.8,,2.6,Cup / Handle Base (Vol Dry-Up),87.93,88.51,-0.66,92.94,81.87
 MO,Altria,👀 TIER 1: EARLY SETUP,89,🔵 YES,🟢 Bullish Cross,B,2.16,6.2,,3.6,Cup / Handle Base (Vol Dry-Up),79.28,79.97,-0.86,83.97,73.97
 CDW,CDW Corporation,⏳ Watching,89,🔵 YES,🟢 Bullish,C,4.52,-29.9,,17.7,Extended / No Base,183.99,188.86,-2.58,198.3,174.7
-DGX,Quest Diagnostics,⏳ Watching,89,—,🟢 Bullish Cross,C,2.13,-9.7,,10.0,Cup / Handle Base,270.37,271.38,-0.37,284.95,251.03
+DGX,Quest Diagnostics,🚀 TIER 2: BREAKOUT,89,—,🟢 Bullish Cross,C,2.13,-9.7,,10.0,Cup / Handle Base,270.37,271.38,-0.37,284.95,251.03
 HLT,Hilton Worldwide,⏳ Watching,88,—,🟡 Turning Up,A,2.05,-25.2,,6.6,Cup / Handle Base (Vol Dry-Up),369.84,381.18,-2.97,400.24,352.6
 CPAY,Corpay,⏳ Watching,88,🔵 YES,🟢 Bullish Cross,B,2.74,7.6,,17.9,Cup / Handle Base,465.63,479.53,-2.9,503.51,443.57
 A,Agilent Technologies,⏳ Watching,88,—,🟢 Bullish,C,2.78,-35.0,,8.1,Extended / No Base,184.37,188.99,-2.44,198.44,174.82
