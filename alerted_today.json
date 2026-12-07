@@ -1,9 +1,12 @@
 {
   "date": "2026-12-07",
   "sent": [
+    "BBY_BREAKOUT",
     "DGX_BREAKOUT",
     "MO_APPROACHING",
     "REGN_BREAKOUT",
-    "SN_BREAKOUT"
+    "SN_BREAKOUT",
+    "TRGP_APPROACHING",
+    "TRV_APPROACHING"
   ]
 }
