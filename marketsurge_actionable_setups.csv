@@ -13,7 +13,7 @@ RVTY,Revvity,⏳ Watching,96,🔵 YES,🟢 Bullish,B,3.77,-53.7,,4.3,Extended / 
 TGT,Target Corporation,⏳ Watching,96,🔵 YES,🟢 Bullish,C,2.91,-13.8,,5.3,Cup / Handle Base (Vol Dry-Up),178.7,180.86,-1.19,189.9,167.3
 FTNT,Fortinet,⏳ Watching,96,—,🟢 Bullish,C,5.44,49.3,,20.5,Extended / No Base,168.39,197.13,-14.58,206.99,182.35
 MAR,Marriott International,⏳ Watching,95,🔵 YES,🟡 Turning Up,A,1.93,6.6,,11.4,Cup / Handle Base (Vol Dry-Up),425.82,432.56,-1.56,454.19,400.12
-REGN,Regeneron Pharmaceuticals,⏳ Watching,95,🔵 YES,🟢 Bullish Cross,B,2.67,32.5,,35.1,Extended / No Base,1035.23,1037.96,-0.26,1089.86,960.11
+REGN,Regeneron Pharmaceuticals,🚀 TIER 2: BREAKOUT,95,🔵 YES,🟢 Bullish Cross,B,2.67,32.5,,35.1,Extended / No Base,1035.23,1037.96,-0.26,1089.86,960.11
 HST,Host Hotels & Resorts,⏳ Watching,94,🔵 YES,🟢 Bullish Cross,A,2.17,-12.6,,2.1,Cup / Handle Base (Vol Dry-Up),25.85,26.19,-1.3,27.5,24.23
 HAS,Hasbro,⏳ Watching,94,—,🟡 Turning Up,A,2.72,26.5,,15.0,Extended / No Base,114.04,123.88,-7.94,130.08,114.59
 AMGN,Amgen,⏳ Watching,94,🔵 YES,🟢 Bullish,C,2.59,-7.0,,8.2,Cup / Handle Base,481.26,488.53,-1.49,512.96,451.89
@@ -39,7 +39,7 @@ LMT,Lockheed Martin,⏳ Watching,89,—,🟢 Bullish,B,2.57,-43.1,,11.3,Cup / Ha
 MCK,McKesson,⏳ Watching,89,—,🟡 Turning Up,B,2.17,10.7,,7.6,Cup / Handle Base,1080.1,1120.52,-3.61,1176.55,1036.48
 PG,Procter & Gamble,⏳ Watching,88,🔵 YES,🟡 Turning Up,A,1.57,-31.3,,4.0,Cup / Handle Base (Vol Dry-Up),176.77,178.24,-0.82,187.15,164.87
 CCEP,Coca-Cola Europacific Partners,⏳ Watching,88,🔵 YES,🟢 Bullish Cross,A,1.96,-12.4,5.9,4.4,Cup / Handle Base (Vol Dry-Up),122.21,122.61,-0.33,128.74,113.41
-HLT,Hilton Worldwide,⏳ Watching,88,—,🟡 Turning Up,A,1.96,-21.7,,5.5,Cup / Handle Base (Vol Dry-Up),370.13,381.18,-2.9,400.24,352.6
+HLT,Hilton Worldwide,👀 TIER 1: EARLY SETUP,88,—,🟡 Turning Up,A,1.96,-21.7,,5.5,Cup / Handle Base (Vol Dry-Up),370.13,381.18,-2.9,400.24,352.6
 URI,United Rentals,⏳ Watching,88,🔵 YES,🟢 Bullish,B,4.18,25.0,,15.7,Cup / Handle Base,1135.06,1200.02,-5.41,1260.02,1110.02
 RCL,Royal Caribbean Group,⏳ Watching,88,—,🟢 Bullish Cross,C,3.54,-40.5,,8.8,Extended / No Base,324.76,342.32,-5.13,359.44,316.65
 TRV,Travelers Companies (The),⏳ Watching,87,—,🟢 Bullish,B,2.0,-29.9,,-0.5,Cup / Handle Base (Vol Dry-Up),408.73,418.0,-2.22,438.9,386.65
