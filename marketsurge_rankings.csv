@@ -1,516 +1,516 @@
 Ticker,Company,RS_Rating,Blue_Dot,MACD_Signal,Acc_Dist,Price,52W_High_Pivot,Pct_Off_52W_High,Stage2_Trend,Up_Down_Vol,Vol_vs_50D_Pct,Raw_RS
-MRNA,Moderna,99,False,🟢 Bullish,A,253.34,280.8,-9.78,True,1.38,-46.4,88.5
-MU,Micron Technology,99,False,🟢 Bullish,D,727.08,1254.61,-42.05,False,0.82,14.0,31.78
-SNDK,Sandisk,99,False,🟢 Bullish,E,102.46,294.3,-65.19,False,0.7,65.5,47.35
-OKTA,"Okta, Inc.",98,True,🟢 Bullish,A,228.41,244.99,-6.77,True,1.72,-22.0,31.08
-SN,SharkNinja,98,True,🟢 Bullish,A,262.71,264.04,-0.5,True,1.64,-17.2,31.42
-PANW,Palo Alto Networks,98,True,🟢 Bullish,B,466.61,474.29,-1.62,True,1.19,33.7,29.56
-DELL,Dell Technologies,98,False,🟢 Bullish,C,355.17,594.69,-40.28,False,1.07,-17.1,29.4
-CRWD,CrowdStrike,98,True,🟢 Bullish,C,267.31,286.99,-6.86,True,0.94,12.2,23.72
-AMD,Advanced Micro Devices,97,False,🟢 Bullish Cross,B,451.14,658.52,-31.49,False,1.18,9.9,23.29
-BIIB,Biogen,97,False,🟢 Bullish Cross,B,301.54,310.84,-2.99,True,1.18,49.1,20.06
-MRVL,Marvell Technology,97,False,🟢 Bullish,C,151.91,329.73,-53.93,False,1.08,3.9,23.71
-HPE,Hewlett Packard Enterprise,97,False,🟢 Bullish,C,46.22,73.56,-37.17,False,1.07,-19.4,20.45
-FTNT,Fortinet,97,False,🟢 Bullish,C,178.25,197.13,-9.58,True,0.99,88.4,20.71
-CRL,Charles River Laboratories,97,True,🟢 Bullish Cross,D,363.49,379.63,-4.25,True,0.84,-45.2,22.18
-VTRS,Viatris,96,False,🟡 Turning Up,B,20.46,21.07,-2.9,True,1.16,-27.3,19.4
-TGT,Target Corporation,96,False,🟢 Bullish,C,176.84,180.86,-2.22,True,0.99,-28.8,17.39
-STX,Seagate Technology,96,False,🟢 Bullish,C,543.12,1143.27,-52.49,False,0.97,-25.8,18.54
-HUM,Humana,96,False,🟢 Bullish Cross,C,429.61,462.87,-7.19,True,0.92,-31.9,19.4
-ALAB,Astera Labs,96,False,🟢 Bullish,D,201.43,499.48,-59.67,False,0.87,17.3,16.38
-RVTY,Revvity,95,True,🟢 Bullish Cross,B,157.53,171.74,-8.27,True,1.15,-44.0,15.05
-MPC,Marathon Petroleum,95,False,🟢 Bullish Cross,C,376.21,492.61,-23.63,False,1.02,-27.3,15.44
-VLO,Valero Energy,95,False,🟢 Bullish,C,356.38,459.84,-22.5,False,1.01,-37.6,16.12
-WDC,Western Digital,95,False,🟢 Bullish,D,315.64,799.19,-60.5,False,0.84,-38.4,15.86
-ARM,Arm Holdings,95,False,🟢 Bullish,D,161.39,452.7,-64.35,False,0.83,50.3,15.33
-HST,Host Hotels & Resorts,94,True,🟢 Bullish Cross,A,25.8,26.19,-1.49,True,1.6,-18.0,14.35
-MAR,Marriott International,94,False,🔴 Bearish,A,423.03,432.56,-2.2,True,1.41,-15.3,14.76
-MSI,Motorola Solutions,94,True,🟢 Bullish,B,566.97,574.52,-1.31,True,1.33,2.4,14.3
-REGN,Regeneron Pharmaceuticals,94,True,🟢 Bullish Cross,B,1018.84,1022.69,-0.38,True,1.18,13.1,14.34
-NUE,Nucor,94,True,🟢 Bullish,C,274.16,287.7,-4.71,True,1.03,-19.9,14.5
-PTC,PTC Inc.,93,False,🟡 Turning Up,A,196.5,197.08,-0.29,True,1.64,-61.7,14.06
-GNRC,Generac,93,False,🟢 Bullish,A,227.56,296.44,-23.24,False,1.48,-24.1,13.36
-CBOE,Cboe Global Markets,93,False,🟡 Turning Up,A,371.25,378.83,-2.0,True,1.42,-46.8,14.25
-TRGP,Targa Resources,93,True,🟢 Bullish,C,312.09,316.6,-1.42,True,1.05,5.4,13.7
-AMGN,Amgen,93,True,🟢 Bullish,C,485.35,488.53,-0.65,True,1.0,-17.5,14.03
-PSX,Phillips 66,93,False,🟢 Bullish,E,251.83,297.86,-15.45,False,0.66,-27.1,13.73
-P,Everpure,92,False,🟢 Bullish,A,112.41,157.57,-28.66,False,2.39,-42.9,13.2
-HAS,Hasbro,92,False,🟡 Turning Up,B,112.62,123.88,-9.09,True,1.29,15.5,13.33
-LLY,Lilly (Eli),92,True,🟡 Turning Up,B,1424.07,1475.25,-3.47,True,1.28,5.9,13.16
-TXN,Texas Instruments,92,False,🔴 Bearish,B,282.19,330.71,-14.67,False,1.24,-9.4,13.14
-SWK,Stanley Black & Decker,92,False,🔴 Bearish,C,109.58,121.74,-9.99,True,1.0,-24.2,13.28
-LMT,Lockheed Martin,91,False,🟢 Bullish,B,627.11,679.24,-7.68,True,1.24,-30.7,13.1
-BDX,Becton Dickinson,91,False,🟡 Turning Up,C,217.58,222.78,-2.33,True,1.01,-30.4,13.0
-BBY,Best Buy,91,True,🟢 Bullish Cross,C,105.61,106.92,-1.23,True,1.01,-7.7,13.05
-CNC,Centene Corporation,91,False,🟡 Turning Up,C,65.27,78.08,-16.41,False,0.93,-35.2,12.91
-GILD,Gilead Sciences,91,False,🟡 Turning Up,D,174.92,179.68,-2.65,True,0.78,24.4,12.95
-GWW,W. W. Grainger,90,True,🟡 Turning Up,A,1480.64,1518.78,-2.51,True,1.46,-23.0,12.17
-LH,Labcorp,90,False,🟡 Turning Up,B,381.83,385.51,-0.95,True,1.22,-32.4,12.39
-APA,APA Corporation,90,False,🟢 Bullish,C,45.36,52.96,-14.35,False,1.06,8.3,12.71
-MAS,Masco,90,True,🟡 Turning Up,C,87.93,88.51,-0.66,True,0.93,-13.8,12.43
-LITE,Lumentum,90,False,🟢 Bullish,C,577.87,1143.0,-49.44,False,0.9,-31.4,12.09
-MO,Altria,89,True,🟢 Bullish Cross,B,79.28,79.97,-0.86,True,1.16,6.2,11.84
-ON,ON Semiconductor,89,False,🟢 Bullish,B,66.39,134.92,-50.79,False,1.16,17.2,11.58
-CDW,CDW Corporation,89,True,🟢 Bullish,C,183.99,188.86,-2.58,True,0.98,-29.9,11.75
-DGX,Quest Diagnostics,89,False,🟢 Bullish Cross,C,270.37,271.38,-0.37,True,0.97,-9.7,11.92
-BE,Bloom Energy,89,False,🟢 Bullish,D,215.51,351.28,-38.65,False,0.76,-10.8,11.87
-INTC,Intel,89,False,🟢 Bullish,E,58.51,142.35,-58.9,False,0.7,-11.0,11.75
-HLT,Hilton Worldwide,88,False,🟡 Turning Up,A,369.84,381.18,-2.98,True,1.42,-25.2,11.26
-CPAY,Corpay,88,True,🟢 Bullish Cross,B,465.63,479.53,-2.9,True,1.2,7.6,11.48
-A,Agilent Technologies,88,False,🟢 Bullish,C,184.37,188.99,-2.44,True,1.14,-35.0,11.34
-MPWR,Monolithic Power Systems,88,False,🟢 Bullish,C,1339.74,1708.95,-21.6,False,1.08,-7.2,11.21
-ILMN,"Illumina, Inc.",88,False,🟢 Bullish,E,210.75,309.35,-31.87,False,0.71,-38.1,11.36
-ACN,Accenture,87,False,🟢 Bullish Cross,A,256.63,282.94,-9.3,True,1.54,-10.2,11.08
-MCK,McKesson,87,False,🟡 Turning Up,C,1073.8,1120.52,-4.17,True,1.13,-28.6,11.18
-DD,DuPont,87,False,🟢 Bullish,C,160.72,162.6,-1.16,True,1.06,-9.5,11.14
-RCL,Royal Caribbean Group,87,False,🟢 Bullish Cross,C,329.62,350.59,-5.98,True,1.03,-41.4,11.16
-FFIV,"F5, Inc.",87,False,🟢 Bullish,D,395.9,483.3,-18.08,False,0.8,140.1,11.08
-VRSN,Verisign,86,True,🟢 Bullish,A,337.42,343.88,-1.88,True,2.09,15.0,10.87
-CHD,Church & Dwight,86,False,🟡 Turning Up,A,114.27,115.46,-1.03,True,1.45,-7.6,10.77
-MTD,Mettler Toledo,86,False,🟡 Turning Up,A,1711.17,1806.58,-5.28,True,1.45,-36.1,10.81
-URI,United Rentals,86,False,🟢 Bullish Cross,B,1137.73,1200.02,-5.19,True,1.22,-5.2,10.78
-TRV,Travelers Companies (The),86,False,🟢 Bullish Cross,C,407.72,418.0,-2.46,True,1.09,-4.5,10.82
-COST,Costco,85,False,🟡 Turning Up,A,1105.04,1118.45,-1.2,True,1.63,-2.9,10.63
-UPS,United Parcel Service,85,False,🟢 Bullish,B,119.1,121.3,-1.81,True,1.24,-11.1,10.35
-AIZ,Assurant,85,False,🔴 Bearish,B,315.97,330.0,-4.25,True,1.22,-3.8,10.16
-CSCO,Cisco,85,False,🟢 Bullish,C,109.46,129.38,-15.4,False,1.09,16.4,10.33
-DRI,Darden Restaurants,85,False,🟢 Bullish,C,243.13,246.83,-1.5,True,1.08,1.0,10.4
-NXPI,NXP Semiconductors,85,False,🟢 Bullish,C,268.6,337.28,-20.36,False,0.99,27.5,10.71
-LUV,Southwest Airlines,84,False,🟡 Turning Up,A,47.23,54.38,-13.15,True,1.63,-39.2,9.86
-DLTR,Dollar Tree,84,False,🟢 Bullish Cross,B,152.82,156.99,-2.66,True,1.22,-5.2,9.83
-NTAP,NetApp,84,False,🟢 Bullish,B,172.42,240.87,-28.42,False,1.2,-12.3,10.1
-ALLE,Allegion,84,False,🟡 Turning Up,B,192.37,195.51,-1.61,True,1.17,2.4,9.98
-FLEX,Flex Ltd.,84,False,🟢 Bullish,E,73.98,166.86,-55.66,False,0.69,-26.9,9.89
-EW,Edwards Lifesciences,83,True,🟡 Turning Up,A,107.67,108.94,-1.17,True,1.56,29.3,9.8
-DIS,Walt Disney Company (The),83,True,🟢 Bullish,A,130.03,131.64,-1.22,True,1.43,-0.5,9.81
-CCEP,Coca-Cola Europacific Partners,83,False,🟢 Bullish Cross,A,121.01,122.32,-1.07,True,1.42,-29.4,9.8
-BALL,Ball Corporation,83,False,🟢 Bullish Cross,A,66.95,69.37,-3.49,True,1.36,-36.2,9.74
-FDX,FedEx,83,False,🟢 Bullish Cross,C,324.28,342.73,-5.38,False,1.08,-41.0,9.82
-FTV,Fortive,82,True,🟡 Turning Up,A,68.43,68.88,-0.65,True,1.46,5.9,9.71
-WAT,Waters Corporation,82,True,🟢 Bullish,C,486.44,492.17,-1.16,True,1.14,-6.9,9.73
-ADP,Automatic Data Processing,82,False,🟢 Bullish Cross,C,320.06,324.46,-1.36,True,1.07,-17.1,9.53
-SJM,J.M. Smucker Company (The),82,False,🟡 Turning Up,C,136.16,138.68,-1.82,True,1.04,16.1,9.67
-OMC,Omnicom Group,82,True,🟢 Bullish,D,93.47,95.15,-1.77,True,0.83,-7.1,9.56
-PG,Procter & Gamble,81,False,🟡 Turning Up,A,175.88,178.24,-1.32,True,1.6,-7.7,9.49
-VLTO,Veralto,81,False,🟡 Turning Up,A,120.33,122.0,-1.37,True,1.57,-23.2,9.51
-IDXX,Idexx Laboratories,81,False,🟡 Turning Up,A,721.02,734.13,-1.79,True,1.55,-33.0,9.46
-COP,ConocoPhillips,81,False,🟢 Bullish,C,137.33,153.27,-10.4,False,1.02,-32.9,9.46
-CAH,Cardinal Health,81,False,🟡 Turning Up,C,270.11,286.29,-5.65,True,0.97,-23.3,9.46
-BAX,Baxter International,81,False,🟡 Turning Up,D,26.57,29.98,-11.37,True,0.82,-13.3,9.45
-ABBV,AbbVie,80,False,🟡 Turning Up,A,289.55,302.98,-4.43,True,1.37,16.1,9.37
-EG,Everest Group,80,False,🔴 Bearish,B,416.28,435.67,-4.45,True,1.29,-16.3,9.44
-V,Visa Inc.,80,True,🟢 Bullish Cross,C,430.97,441.41,-2.37,True,1.08,-26.1,9.35
-LYV,Live Nation Entertainment,80,True,🟢 Bullish,C,191.65,192.93,-0.66,True,1.07,-30.1,9.39
-CSX,CSX Corporation,80,True,🟢 Bullish Cross,C,52.36,53.31,-1.78,True,1.05,-28.4,9.44
-EXPD,Expeditors International,79,True,🟢 Bullish,A,206.97,209.38,-1.15,True,1.57,-45.9,9.26
-EXR,Extra Space Storage,79,False,🟡 Turning Up,B,161.63,163.18,-0.95,True,1.26,-33.1,9.32
-ANET,Arista Networks,79,False,🟢 Bullish,C,196.05,217.41,-9.82,True,1.1,-17.3,9.29
-BEN,Franklin Resources,79,False,🔴 Bearish,E,34.14,36.79,-7.2,True,0.74,30.6,9.16
-GRMN,Garmin,79,False,🟢 Bullish,E,290.02,313.07,-7.36,True,0.6,-13.1,9.19
-MSCI,MSCI,78,True,🟢 Bullish Cross,A,660.72,678.9,-2.68,True,1.35,-37.5,8.93
-KO,Coca-Cola Company (The),78,False,🟡 Turning Up,C,95.72,100.0,-4.28,True,1.14,14.8,9.01
-LIN,Linde plc,78,False,🟢 Bullish Cross,C,528.92,544.73,-2.9,True,0.96,-12.8,9.13
-CF,CF Industries,78,False,🟢 Bullish,D,120.31,140.98,-14.66,False,0.86,-29.8,9.13
-ABNB,Airbnb,78,False,🟢 Bullish Cross,D,180.46,197.87,-8.8,True,0.82,-35.0,8.95
-TMO,Thermo Fisher Scientific,77,True,🟢 Bullish Cross,B,705.92,727.56,-2.97,True,1.3,-15.0,8.82
-NDSN,Nordson Corporation,77,True,🟢 Bullish,B,336.23,340.68,-1.31,True,1.2,-4.7,8.75
-PWR,Quanta Services,77,False,🟢 Bullish,C,654.85,788.49,-16.95,False,0.98,-11.0,8.52
-CCL,Carnival Corporation,77,False,🔴 Bearish,C,29.02,33.32,-12.91,True,0.97,-38.9,8.65
-CVX,Chevron Corporation,77,False,🟢 Bullish,C,212.31,234.53,-9.48,False,0.91,-32.5,8.85
-ULTA,Ulta Beauty,77,False,🟡 Turning Up,C,673.89,714.97,-5.75,True,0.9,137.5,8.58
-KR,Kroger,76,False,🟡 Turning Up,B,70.3,75.24,-6.57,True,1.22,19.0,8.5
-NDAQ,"Nasdaq, Inc.",76,True,🟢 Bullish Cross,B,111.24,113.56,-2.04,True,1.17,1.9,8.38
-ROP,Roper Technologies,76,True,🟡 Turning Up,C,492.57,507.24,-2.89,True,0.93,-33.5,8.38
-MRK,Merck & Co.,76,False,🟢 Bullish Cross,D,144.56,156.0,-7.33,True,0.84,11.8,8.45
-STLD,Steel Dynamics,76,False,🟢 Bullish,D,232.91,287.4,-18.96,False,0.82,-19.2,8.42
-XOM,ExxonMobil,75,False,🟢 Bullish Cross,A,162.3,187.32,-13.36,False,1.48,-16.6,8.28
-MRSH,Marsh McLennan,75,False,🟡 Turning Up,A,215.28,219.9,-2.1,True,1.43,-20.5,8.37
-AKAM,Akamai Technologies,75,False,🟢 Bullish,B,108.82,165.45,-34.23,False,1.29,35.3,8.35
-ED,Consolidated Edison,75,False,🟡 Turning Up,C,121.69,122.51,-0.67,True,1.09,-37.7,8.37
-CL,Colgate-Palmolive,75,False,🟡 Turning Up,D,99.08,101.81,-2.68,True,0.79,-6.0,8.34
-CLX,Clorox,74,False,🟡 Turning Up,A,112.71,124.03,-9.12,False,1.72,-18.9,8.26
-CME,CME Group,74,False,🟡 Turning Up,B,319.43,324.28,-1.5,True,1.31,-15.7,8.18
-SPG,Simon Property Group,74,False,🟡 Turning Up,B,232.59,237.27,-1.97,True,1.28,-32.6,8.18
-FAST,Fastenal,74,True,🟡 Turning Up,B,54.33,56.27,-3.45,True,1.27,-13.9,8.26
-MA,Mastercard,74,True,🟢 Bullish Cross,B,668.06,681.99,-2.04,True,1.23,-25.2,8.23
-PSA,Public Storage,74,False,🟡 Turning Up,C,338.2,345.89,-2.22,True,0.98,-25.3,8.17
-TWLO,Twilio,73,False,🟢 Bullish,A,188.73,308.4,-38.8,False,1.42,-62.6,8.13
-CIEN,Ciena,73,False,🟢 Bullish,B,278.01,637.51,-56.39,False,1.2,-5.1,8.09
-PPG,PPG Industries,73,False,🟡 Turning Up,C,125.44,130.22,-3.67,True,1.14,-36.7,8.11
-WST,West Pharmaceutical Services,73,False,🟡 Turning Up,C,366.83,437.99,-16.25,False,1.04,-12.6,8.13
-DOW,Dow Inc.,73,False,🟡 Turning Up,D,29.44,41.34,-28.79,False,0.82,-10.6,8.16
-TDY,Teledyne Technologies,72,False,🟢 Bullish,A,673.8,697.67,-3.42,False,1.48,-7.3,8.08
-TSN,Tyson Foods,72,False,🟡 Turning Up,B,63.52,67.7,-6.17,False,1.21,-8.4,7.99
-WAB,Wabtec,72,False,🟢 Bullish,B,298.66,307.63,-2.92,True,1.15,-20.5,8.04
-CB,Chubb Limited,72,False,🟡 Turning Up,C,377.29,384.26,-1.81,True,0.92,35.3,7.84
-AJG,Arthur J. Gallagher & Co.,72,False,🟡 Turning Up,D,290.77,296.0,-1.77,True,0.85,-29.0,7.79
-EOG,EOG Resources,71,False,🔴 Bearish,A,149.91,165.93,-9.65,False,1.35,-12.5,7.58
-SBUX,Starbucks,71,True,🔴 Bearish,C,109.37,112.12,-2.45,True,1.01,-28.1,7.49
-Q,Qnity Electronics,71,False,🟢 Bullish,C,115.47,177.03,-34.78,False,0.93,-14.3,7.74
-DE,Deere & Company,71,False,🟢 Bullish,D,670.16,719.5,-6.86,True,0.85,-32.3,7.78
-HPQ,HP Inc.,71,False,🟢 Bullish,D,31.5,36.23,-13.06,True,0.83,-16.6,7.71
-ALL,Allstate,71,False,🟡 Turning Up,D,267.39,280.0,-4.5,True,0.79,-35.5,7.49
-IEX,IDEX Corporation,70,True,🟢 Bullish,B,236.56,243.03,-2.66,True,1.32,-25.1,7.32
-FDS,FactSet,70,False,🟢 Bullish Cross,B,332.06,346.75,-4.24,True,1.17,-50.8,7.36
-KIM,Kimco Realty,70,False,🟡 Turning Up,C,25.38,26.08,-2.68,True,1.08,16.7,7.47
-EQIX,Equinix,70,False,🟢 Bullish Cross,C,1014.52,1113.08,-8.85,False,1.05,-31.2,7.09
-AWK,American Water Works,70,True,🟢 Bullish Cross,D,157.04,158.66,-1.02,True,0.83,-20.4,7.42
-MET,MetLife,69,False,🔴 Bearish,B,99.53,106.72,-6.74,True,1.29,-9.5,6.86
-PM,Philip Morris International,69,False,🟢 Bullish Cross,C,190.62,214.35,-11.07,False,1.04,-11.2,6.95
-COHR,Coherent Corp.,69,False,🟢 Bullish,C,244.3,440.0,-44.48,False,1.02,10.0,7.01
-ECL,Ecolab,69,False,🟢 Bullish Cross,C,313.33,318.93,-1.76,True,1.0,-28.7,6.93
-SWKS,Skyworks Solutions,69,False,🟡 Turning Up,C,81.69,93.24,-12.39,False,0.91,-46.8,7.0
-KDP,Keurig Dr Pepper,68,False,🟡 Turning Up,B,35.16,38.29,-8.17,True,1.26,-23.4,6.67
-DVA,DaVita,68,False,🟢 Bullish Cross,C,165.51,247.49,-33.12,False,1.0,-22.4,6.69
-ZBH,Zimmer Biomet,68,False,🟡 Turning Up,C,109.18,112.55,-2.99,True,0.99,-25.2,6.73
-EBAY,eBay Inc.,68,False,🟡 Turning Up,D,108.01,127.37,-15.2,False,0.88,-6.9,6.79
-JNJ,Johnson & Johnson,68,False,🟡 Turning Up,E,268.29,288.81,-7.1,True,0.69,-6.9,6.78
-UNP,Union Pacific Corporation,67,True,🟢 Bullish Cross,A,302.24,313.05,-3.45,True,1.42,-6.4,6.65
-PKG,Packaging Corporation of America,67,False,🟡 Turning Up,B,247.32,262.59,-5.82,True,1.26,-7.9,6.61
-DDOG,Datadog,67,False,🟢 Bullish,C,186.54,300.68,-37.96,False,1.02,45.1,6.66
-GPN,Global Payments,67,False,🟢 Bullish,C,94.57,102.91,-8.1,True,0.91,-60.2,6.6
-AAPL,Apple Inc.,67,False,🔴 Bearish,D,345.87,360.83,-4.15,True,0.85,-20.9,6.66
-HON,Honeywell Technologies,66,False,🟢 Bullish,A,232.74,257.28,-9.54,False,1.42,0.4,6.54
-CTAS,Cintas,66,False,🟡 Turning Up,B,222.38,232.93,-4.53,True,1.15,2.6,6.52
-WELL,Welltower,66,True,🟢 Bullish Cross,C,254.11,254.99,-0.35,True,1.12,-23.8,6.53
-DAL,Delta Air Lines,66,False,🟡 Turning Up,C,83.38,95.18,-12.39,True,1.05,-58.7,6.59
-WMT,Walmart,66,False,🔴 Bearish,C,126.76,134.84,-5.99,True,1.02,-11.6,6.55
-NOC,Northrop Grumman,66,False,🟢 Bullish,C,586.8,763.74,-23.17,False,0.91,-39.0,6.58
-YUM,Yum! Brands,65,False,🟢 Bullish Cross,B,168.6,170.24,-0.96,True,1.15,-27.6,6.51
-MMM,3M,65,True,🟢 Bullish,C,192.04,196.08,-2.06,True,1.09,-25.0,6.51
-STZ,Constellation Brands,65,False,🟡 Turning Up,C,147.31,164.86,-10.65,False,1.07,-37.0,6.51
-RKLB,Rocket Lab,65,False,🟢 Bullish,C,55.93,151.0,-62.96,False,0.98,-38.8,6.5
-MDLZ,Mondelez International,65,False,🔴 Bearish,D,66.53,68.92,-3.47,True,0.88,-1.0,6.48
-PNW,Pinnacle West Capital,64,False,🟡 Turning Up,B,105.32,109.2,-3.55,True,1.19,-13.8,6.26
-EMR,Emerson Electric,64,False,🟢 Bullish,C,166.98,172.29,-3.08,True,1.11,13.0,6.42
-RSG,Republic Services,64,False,🟡 Turning Up,C,251.3,256.79,-2.14,True,0.92,-34.5,6.37
-VEEV,Veeva Systems,64,False,🟡 Turning Up,D,274.73,325.99,-15.72,False,0.86,87.0,6.43
-GEN,Gen Digital,64,True,🟢 Bullish Cross,E,32.27,32.46,-0.59,True,0.73,-17.1,6.43
-BRK-B,Berkshire Hathaway,63,False,🟡 Turning Up,A,581.95,596.92,-2.51,True,1.73,-16.3,6.1
-EVRG,Evergy,63,False,🟡 Turning Up,A,88.15,89.08,-1.04,True,1.69,-5.2,6.21
-WM,Waste Management,63,False,🟡 Turning Up,B,244.42,248.94,-1.82,True,1.26,-32.3,6.19
-APD,Air Products,63,False,🟢 Bullish,D,318.48,325.29,-2.09,True,0.89,-19.6,6.22
-BMY,Bristol Myers Squibb,63,False,🟢 Bullish,D,64.88,67.94,-4.5,True,0.85,8.8,6.12
-EIX,Edison International,62,False,🟢 Bullish Cross,A,64.37,80.3,-19.84,False,1.38,-42.2,6.04
-IR,Ingersoll Rand,62,False,🟢 Bullish,B,87.87,100.86,-12.88,True,1.17,-37.0,5.98
-GEHC,GE HealthCare,62,False,🟡 Turning Up,C,84.09,89.59,-6.14,True,1.12,-27.4,5.88
-DOC,Healthpeak Properties,62,False,🟢 Bullish,C,20.7,22.49,-7.94,True,0.98,-3.9,5.99
-ZBRA,Zebra Technologies,62,False,🟢 Bullish,D,332.15,392.78,-15.44,False,0.88,-29.2,5.89
-CINF,Cincinnati Financial,62,False,🟡 Turning Up,D,188.6,195.72,-3.64,True,0.87,-35.8,6.04
-WEC,WEC Energy Group,61,False,🟡 Turning Up,C,119.32,121.5,-1.79,True,1.06,-28.5,5.83
-IFF,International Flavors & Fragrances,61,False,🟢 Bullish,C,85.72,95.27,-10.02,False,1.05,-0.5,5.83
-KMI,Kinder Morgan,61,False,🟢 Bullish,D,33.23,34.44,-3.53,True,0.89,-12.2,5.75
-HII,Huntington Ingalls Industries,61,False,🟢 Bullish Cross,D,315.12,453.75,-30.55,False,0.83,-20.8,5.76
-LYB,LyondellBasell,61,False,🟡 Turning Up,E,55.38,81.24,-31.83,False,0.68,75.3,5.66
-RTX,RTX Corporation,60,False,🟢 Bullish,B,206.26,225.56,-8.55,False,1.3,-21.9,5.64
-DUK,Duke Energy,60,False,🟡 Turning Up,B,132.17,132.88,-0.53,True,1.18,-13.8,5.49
-WRB,W. R. Berkley Corporation,60,False,🔴 Bearish,C,76.89,79.78,-3.62,True,0.99,-37.1,5.61
-IQV,IQVIA,60,False,🟢 Bullish Cross,C,265.18,284.5,-6.79,True,0.92,-33.9,5.53
-ICE,Intercontinental Exchange,60,False,🔴 Bearish,C,176.49,181.57,-2.8,True,0.9,-20.4,5.57
-RL,Ralph Lauren Corporation,59,False,🟢 Bullish,A,399.97,419.38,-4.63,True,1.56,-19.6,5.34
-ITW,Illinois Tool Works,59,False,🟢 Bullish Cross,A,288.23,299.98,-3.92,True,1.37,-10.1,5.27
-D,Dominion Energy,59,True,🟢 Bullish Cross,C,69.17,71.57,-3.35,True,0.97,5.3,5.38
-MNST,Monster Beverage,59,False,🟢 Bullish Cross,C,45.15,50.17,-10.01,True,0.95,1.0,5.27
-KEYS,Keysight Technologies,59,False,🟢 Bullish,C,291.74,389.93,-25.18,False,0.94,-38.3,5.42
-ELV,Elevance Health,59,False,🟡 Turning Up,E,388.96,448.69,-13.31,False,0.74,-27.6,5.3
-EL,Estée Lauder Companies (The),58,False,🟢 Bullish,B,114.03,120.01,-4.98,True,1.26,-6.6,5.13
-ACGL,Arch Capital Group,58,False,🔴 Bearish,C,105.36,113.63,-7.28,True,1.07,-41.0,4.99
-CASY,Casey's,58,False,🟢 Bullish Cross,C,722.52,926.27,-22.0,False,1.02,-6.6,5.07
-TPR,"Tapestry, Inc.",58,False,🔴 Bearish,C,128.29,163.6,-21.58,False,0.91,-35.6,5.06
-WTW,Willis Towers Watson,58,False,🟢 Bullish,D,355.61,361.84,-1.72,True,0.83,-22.8,5.17
-JCI,Johnson Controls,57,False,🟢 Bullish,C,144.29,160.41,-10.05,False,1.14,-36.0,4.94
-NCLH,Norwegian Cruise Line Holdings,57,False,🟢 Bullish Cross,C,18.64,25.13,-25.83,False,0.95,-40.6,4.85
-NEM,Newmont,57,False,🟢 Bullish Cross,C,114.43,134.66,-15.02,False,0.9,18.9,4.92
-HCA,HCA Healthcare,57,False,🟡 Turning Up,E,470.63,553.56,-14.98,True,0.71,-28.6,4.92
-ADI,Analog Devices,56,False,🟡 Turning Up,B,350.09,444.56,-21.25,False,1.26,-13.4,4.81
-LNT,Alliant Energy,56,False,🟡 Turning Up,B,73.59,77.62,-5.2,False,1.22,-29.9,4.73
-SO,Southern Company,56,False,🟢 Bullish Cross,C,95.82,97.65,-1.87,False,1.04,-16.0,4.73
-ODFL,Old Dominion,56,False,🟢 Bullish,C,181.92,251.24,-27.59,False,1.0,-16.4,4.68
-VRTX,Vertex Pharmaceuticals,56,False,🟡 Turning Up,C,547.34,571.75,-4.27,True,0.97,-13.3,4.73
-PFG,Principal Financial Group,56,False,🟢 Bullish Cross,D,109.73,120.24,-8.74,False,0.83,-26.2,4.81
-AEE,Ameren,55,False,🔴 Bearish,B,113.76,117.49,-3.17,False,1.16,22.6,4.67
-SYY,Sysco,55,False,🟢 Bullish,C,83.38,89.92,-7.28,True,1.07,-8.3,4.63
-PFE,Pfizer,55,False,🟢 Bullish Cross,C,28.86,30.99,-6.87,True,1.01,-1.0,4.59
-AFL,Aflac,55,False,🔴 Bearish,C,123.9,130.56,-5.1,True,0.94,44.3,4.63
-STT,State Street Corporation,55,False,🟢 Bullish,E,163.19,194.9,-16.27,False,0.69,-43.1,4.61
-AME,Ametek,54,False,🟢 Bullish,A,241.52,260.42,-7.26,False,1.74,-40.0,4.47
-CMG,Chipotle Mexican Grill,54,False,🟢 Bullish,A,38.65,41.42,-6.69,False,1.37,-40.5,4.47
-IRM,Iron Mountain,54,False,🟡 Turning Up,C,105.56,133.64,-21.01,False,1.06,9.7,4.51
-STE,Steris,54,False,🟡 Turning Up,D,260.36,266.68,-2.37,True,0.89,-42.0,4.51
-VZ,Verizon,54,False,🟢 Bullish,D,48.45,50.88,-4.78,False,0.85,-7.1,4.51
-SHW,Sherwin-Williams,54,False,🟢 Bullish,D,362.5,374.24,-3.14,True,0.84,-28.2,4.47
-COR,Cencora,54,False,🟢 Bullish Cross,D,358.81,374.62,-4.22,True,0.81,-30.5,4.55
-OXY,Occidental Petroleum,53,False,🟢 Bullish,B,54.56,66.83,-18.36,False,1.3,-16.2,4.43
-FERG,Ferguson Enterprises,53,False,🔴 Bearish,C,258.83,267.63,-3.29,True,1.13,-30.1,4.41
-J,Jacobs Solutions,53,False,🟡 Turning Up,C,155.44,161.62,-3.82,True,1.03,-42.7,4.44
-LOW,Lowe's,53,False,🟢 Bullish,D,239.53,288.04,-16.84,False,0.89,-22.7,4.38
-DOV,Dover Corporation,52,False,🟢 Bullish Cross,B,211.12,235.19,-10.24,False,1.19,-39.2,4.21
-BF-B,Brown–Forman,52,False,🟡 Turning Up,B,30.45,31.64,-3.76,True,1.18,15.1,4.23
-HWM,Howmet Aerospace,52,False,🟢 Bullish,C,228.64,309.63,-26.16,False,0.97,-59.1,4.36
-DG,Dollar General,52,False,🟡 Turning Up,C,138.17,155.91,-11.38,True,0.93,53.6,4.33
-NBIS,Nebius Group,52,False,🟢 Bullish,D,101.65,299.86,-66.1,False,0.76,6.3,4.34
-OKE,Oneok,51,False,🟢 Bullish,B,92.16,98.75,-6.67,True,1.23,7.4,4.2
-AMCR,Amcor,51,False,🟢 Bullish,C,45.38,48.98,-7.34,True,0.92,-13.6,4.17
-XYZ,"Block, Inc.",51,False,🔴 Bearish,C,76.94,89.39,-13.93,False,0.91,-17.2,4.12
-GLW,Corning Inc.,51,False,🟢 Bullish,D,112.93,270.63,-58.27,False,0.87,-39.6,4.2
-BNY,BNY Mellon,51,False,🔴 Bearish,D,146.14,165.12,-11.5,False,0.77,-37.3,4.15
-NSC,Norfolk Southern,50,False,🟢 Bullish,B,338.91,355.72,-4.73,True,1.17,-2.6,3.99
-NTRS,Northern Trust,50,False,🟢 Bullish Cross,B,168.4,193.85,-13.13,False,1.15,-8.7,4.04
-GD,General Dynamics,50,False,🟢 Bullish,C,377.11,398.07,-5.27,False,1.09,-34.2,3.99
-TYL,Tyler Technologies,50,False,🟡 Turning Up,C,426.19,472.0,-9.71,True,1.06,-22.8,4.11
-KMB,Kimberly-Clark,50,False,🟢 Bullish Cross,D,109.77,114.09,-3.78,True,0.83,-15.7,3.97
-ETR,Entergy,50,False,🟢 Bullish Cross,D,109.97,117.03,-6.03,False,0.79,1.7,4.11
-DHR,Danaher Corporation,49,False,🟡 Turning Up,B,232.6,241.35,-3.63,True,1.18,-30.1,3.93
-CCI,Crown Castle,49,False,🟡 Turning Up,C,85.9,93.5,-8.13,True,1.13,-40.6,3.69
-GE,GE Aerospace,49,False,🟢 Bullish,C,336.82,388.25,-13.25,False,1.11,-24.2,3.86
-HD,Home Depot (The),49,False,🔴 Bearish,C,356.79,386.64,-7.72,False,0.9,-32.1,3.91
-FRT,Federal Realty Investment Trust,49,False,🟡 Turning Up,E,113.18,126.84,-10.77,False,0.73,-24.3,3.75
-AEP,American Electric Power,48,False,🟢 Bullish Cross,B,129.68,138.46,-6.34,False,1.28,-28.8,3.59
-AVY,Avery Dennison,48,False,🟡 Turning Up,B,186.44,195.1,-4.44,True,1.24,-25.7,3.6
-AMT,American Tower,48,False,🟡 Turning Up,C,187.78,202.5,-7.27,True,0.99,-19.2,3.51
-NI,NiSource,48,False,🔴 Bearish,C,44.69,48.55,-7.96,False,0.95,-0.0,3.52
-AOS,A. O. Smith,48,False,🟡 Turning Up,C,66.97,80.43,-16.74,False,0.9,-29.2,3.64
-WMB,Williams Companies,47,False,🟢 Bullish,C,73.1,78.92,-7.37,False,1.13,-4.8,3.38
-CNP,CenterPoint Energy,47,False,🟢 Bullish Cross,C,41.88,44.72,-6.35,False,1.03,-30.9,3.4
-VTR,Ventas,47,False,🟢 Bullish Cross,C,90.74,100.99,-10.15,False,0.93,-33.9,3.45
-SW,Smurfit Westrock,47,False,🟢 Bullish,C,42.02,50.98,-17.58,False,0.91,-27.6,3.46
-REG,Regency Centers,47,False,🟡 Turning Up,E,76.22,82.82,-7.97,False,0.66,64.8,3.38
-ES,Eversource Energy,46,False,🔴 Bearish,B,72.25,75.68,-4.53,False,1.28,-30.6,3.17
-XEL,Xcel Energy,46,False,🔴 Bearish,C,81.76,82.96,-1.45,False,1.07,32.3,3.33
-KHC,Kraft Heinz,46,False,🟡 Turning Up,C,25.54,27.21,-6.15,True,1.01,14.2,3.23
-JBHT,J.B. Hunt,46,False,🟢 Bullish,C,237.04,298.64,-20.63,False,0.99,-15.2,3.36
-PGR,Progressive Corporation,46,False,🟡 Turning Up,C,229.16,241.02,-4.92,True,0.99,-34.6,3.26
-SLB,Schlumberger,46,False,🟢 Bullish,E,48.43,59.79,-19.0,False,0.61,-38.4,3.21
-EXC,Exelon,45,False,🟡 Turning Up,A,45.96,49.25,-6.69,False,1.68,-18.5,3.05
-AIG,American International Group,45,False,🔴 Bearish,C,80.25,85.64,-6.29,True,1.06,-32.8,3.02
-UDR,"UDR, Inc.",45,False,🟢 Bullish Cross,C,37.37,41.18,-9.25,False,0.97,24.9,3.16
-PRU,Prudential Financial,45,False,🔴 Bearish,D,119.21,127.27,-6.33,True,0.89,-1.6,3.03
-INCY,Incyte,45,False,🟡 Turning Up,E,120.37,132.6,-9.22,True,0.57,-26.0,3.1
-ECHO,EchoStar,44,False,🔴 Bearish,B,90.59,147.25,-38.48,False,1.22,-36.7,2.84
-VMRK,Vivmark Residential,44,False,🟢 Bullish Cross,B,66.39,70.66,-6.04,False,1.22,-1.8,2.98
-VMC,Vulcan Materials Company,44,False,🟢 Bullish,C,292.15,328.59,-11.09,False,1.08,-27.8,2.86
-JKHY,Jack Henry & Associates,44,False,🔴 Bearish,C,174.54,191.13,-8.68,True,1.01,-36.3,2.82
-NEE,NextEra Energy,44,False,🟢 Bullish Cross,C,87.44,96.59,-9.47,False,0.98,-34.0,2.82
-PPL,PPL Corporation,43,False,🟢 Bullish Cross,B,35.82,39.46,-9.23,False,1.15,0.2,2.6
-BLK,BlackRock,43,False,🔴 Bearish,C,1144.7,1242.12,-7.84,True,1.07,-13.7,2.79
-FE,FirstEnergy,43,False,🟡 Turning Up,C,47.35,50.79,-6.77,False,1.04,-18.7,2.74
-ERIE,Erie Indemnity,43,False,🟡 Turning Up,C,277.7,294.07,-5.57,True,0.91,-43.1,2.77
-ESS,Essex Property Trust,43,False,🟢 Bullish,D,276.45,300.48,-8.0,True,0.84,-12.4,2.61
-IBM,IBM,42,False,🟢 Bullish,C,270.61,327.83,-17.45,False,1.09,48.8,2.49
-SPGI,S&P Global,42,False,🟡 Turning Up,C,469.16,517.78,-9.39,True,1.07,-24.1,2.3
-LHX,L3Harris,42,False,🟢 Bullish Cross,C,270.15,372.86,-27.55,False,1.04,-55.8,2.56
-TKO,TKO Group Holdings,42,False,🟢 Bullish,C,208.37,224.23,-7.07,False,1.02,58.6,2.4
-APH,Amphenol,42,False,🟢 Bullish,C,79.33,89.93,-11.79,False,0.9,-29.3,2.39
-BRO,Brown & Brown,42,False,🔴 Bearish,D,75.26,81.75,-7.94,True,0.83,-27.2,2.38
-DVN,Devon Energy,41,False,🟢 Bullish,C,43.59,52.28,-16.62,False,1.0,-9.1,2.18
-DTE,DTE Energy,41,False,🔴 Bearish,C,138.06,154.34,-10.55,False,0.96,-30.8,2.21
-AMZN,Amazon,41,False,🔴 Bearish,D,254.52,287.2,-11.38,False,0.84,-15.2,2.15
-PAYX,Paychex,41,False,🟡 Turning Up,D,116.29,126.69,-8.21,True,0.84,-25.4,2.19
-UNH,UnitedHealth Group,41,False,🟢 Bullish Cross,D,362.16,458.79,-21.06,False,0.82,-7.9,2.19
-VRSK,Verisk Analytics,40,False,🟡 Turning Up,C,202.52,225.48,-10.18,True,1.11,18.7,2.06
-HSIC,Henry Schein,40,False,🟡 Turning Up,C,84.75,92.18,-8.06,False,0.99,-11.6,2.12
-OTIS,Otis Worldwide,40,False,🟡 Turning Up,C,79.24,92.9,-14.7,False,0.99,-22.3,2.1
-GM,General Motors,40,False,🟡 Turning Up,D,84.39,93.49,-9.74,True,0.85,-18.5,2.13
-FANG,Diamondback Energy,40,False,🟢 Bullish,E,182.37,215.49,-15.37,False,0.65,-46.3,2.03
-PYPL,PayPal,39,False,🟢 Bullish,B,57.51,62.42,-7.87,True,1.29,-28.3,2.01
-HSY,Hershey Company (The),39,False,🔴 Bearish,C,178.56,233.83,-23.64,False,1.08,5.6,1.94
-GEV,GE Vernova,39,False,🟢 Bullish,C,785.17,1195.24,-34.31,False,0.99,-2.8,2.0
-KLAC,KLA Corporation,39,False,🟢 Bullish,C,145.65,306.56,-52.49,False,0.9,14.2,1.93
-O,Realty Income,39,False,🟢 Bullish,D,60.25,65.63,-8.2,False,0.86,-22.8,1.89
-CVS,CVS Health,39,False,🟢 Bullish Cross,D,86.05,109.22,-21.21,False,0.82,-15.7,1.89
-CMS,CMS Energy,38,False,🟡 Turning Up,A,71.28,78.46,-9.16,False,1.39,-47.0,1.74
-PHM,PulteGroup,38,False,🔴 Bearish,C,128.16,143.57,-10.74,False,0.94,-30.9,1.85
-PH,Parker Hannifin,38,False,🟢 Bullish,C,951.1,1095.44,-13.18,False,0.9,-31.6,1.79
-GL,Globe Life,38,False,🟢 Bullish Cross,D,154.41,191.17,-19.23,False,0.82,5.7,1.87
-LRCX,Lam Research,38,False,🟢 Bullish,E,196.5,437.34,-55.07,False,0.73,-9.6,1.73
-MCD,McDonald's,37,False,🟡 Turning Up,C,284.64,332.86,-14.49,False,0.97,-33.1,1.65
-RMD,ResMed,37,False,🟡 Turning Up,C,239.68,274.65,-12.73,True,0.9,-23.0,1.53
-IVZ,Invesco,37,False,🟢 Bullish,D,29.09,33.41,-12.92,True,0.79,-19.4,1.49
-FOX,Fox Corporation (Class B),37,False,🟢 Bullish,D,61.31,67.48,-9.14,True,0.77,43.8,1.68
-FOXA,Fox Corporation (Class A),37,False,🟢 Bullish,E,68.37,75.68,-9.66,True,0.56,-2.2,1.53
-ATO,Atmos Energy,36,False,🟡 Turning Up,C,172.64,189.05,-8.68,False,1.1,-1.3,1.48
-PLTR,Palantir Technologies,36,False,🟢 Bullish,D,177.92,212.94,-16.45,False,0.84,-36.4,1.41
-INVH,Invitation Homes,36,False,🟢 Bullish,D,27.75,30.55,-9.16,False,0.79,-12.3,1.44
-L,Loews Corporation,36,False,🟡 Turning Up,D,109.17,120.87,-9.68,False,0.79,12.6,1.48
-USB,U.S. Bancorp,36,False,🔴 Bearish,E,56.72,65.47,-13.36,False,0.67,-10.6,1.41
-TXT,Textron,35,False,🟡 Turning Up,C,83.29,101.5,-17.94,False,1.11,-31.6,1.29
-QCOM,Qualcomm,35,False,🟢 Bullish,C,161.97,256.14,-36.76,False,0.96,-12.4,1.05
-HIG,Hartford (The),35,False,🔴 Bearish,D,134.47,144.72,-7.08,False,0.84,-15.1,1.2
-ROST,Ross Stores,35,False,🔴 Bearish,E,205.03,256.5,-20.07,False,0.72,10.2,1.4
-CI,Cigna,35,False,🟡 Turning Up,E,273.82,316.21,-13.41,False,0.7,29.9,1.13
-TRI,Thomson Reuters,34,False,🟢 Bullish Cross,B,110.27,130.18,-15.29,False,1.23,-46.7,0.94
-SYK,Stryker Corporation,34,False,🔴 Bearish,C,316.29,386.02,-18.06,False,0.9,-24.5,0.98
-AMAT,Applied Materials,34,False,🟢 Bullish,D,321.6,737.77,-56.41,False,0.88,-11.3,0.89
-DHI,D. R. Horton,34,False,🟡 Turning Up,D,149.62,169.71,-11.84,False,0.88,-20.6,0.89
-FITB,Fifth Third Bancorp,34,False,🔴 Bearish,D,49.58,59.01,-15.98,False,0.87,-6.6,1.0
-FIX,Comfort Systems USA,34,False,🟢 Bullish,D,1183.17,2070.32,-42.85,False,0.81,-25.0,0.97
-TTWO,Take-Two Interactive,33,False,🟢 Bullish,B,232.38,265.94,-12.62,False,1.19,-25.2,0.77
-IBKR,Interactive Brokers,33,False,🟢 Bullish,D,75.04,98.47,-23.8,False,0.89,-19.1,0.77
-HAL,Halliburton,33,False,🟢 Bullish,D,31.66,42.98,-26.34,False,0.88,-18.8,0.8
-AON,Aon plc,33,False,🔴 Bearish,D,333.37,380.5,-12.39,False,0.84,-16.6,0.68
-ASML,ASML Holding,33,False,🟢 Bullish Cross,D,1323.35,1994.75,-33.66,False,0.78,17.7,0.79
-PEG,Public Service Enterprise Group,32,False,🟢 Bullish Cross,B,76.26,85.4,-10.71,False,1.17,37.3,0.67
-JBL,Jabil,32,False,🟢 Bullish,C,245.68,428.7,-42.69,False,1.12,-32.0,0.56
-FER,Ferrovial,32,False,🔴 Bearish,C,61.12,72.89,-16.14,False,0.98,-16.9,0.6
-TSLA,"Tesla, Inc.",32,False,🟢 Bullish,C,410.65,498.83,-17.68,False,0.94,-13.8,0.66
-MCO,Moody's Corporation,32,False,🟡 Turning Up,D,491.57,542.07,-9.32,True,0.88,-38.5,0.59
-SOLV,Solventum,31,False,🟡 Turning Up,C,86.69,94.16,-7.93,False,1.07,-3.9,0.39
-SNA,Snap-on,31,False,🟢 Bullish,C,360.88,417.18,-13.49,False,1.05,-0.5,0.55
-GPC,Genuine Parts Company,31,False,🟢 Bullish,D,125.25,146.15,-14.3,True,0.85,32.4,0.41
-TROW,T. Rowe Price,31,False,🟡 Turning Up,D,104.38,120.5,-13.38,False,0.85,-33.0,0.47
-CARR,Carrier Global,31,False,🟢 Bullish,E,56.04,76.16,-26.42,False,0.74,-4.5,0.45
-PEP,PepsiCo,30,False,🔴 Bearish,C,138.17,164.65,-16.08,False,1.08,-24.4,0.32
-TT,Trane Technologies,30,False,🟢 Bullish,C,422.35,503.45,-16.11,False,1.07,-29.3,0.32
-UAL,United Airlines Holdings,30,False,🟡 Turning Up,C,106.96,138.77,-22.92,False,1.05,-45.1,0.38
-TJX,TJX Companies,30,False,🟡 Turning Up,C,138.83,168.87,-17.79,False,1.03,2.4,0.38
-FCX,Freeport-McMoRan,30,False,🟢 Bullish,D,54.06,80.07,-32.48,False,0.77,28.9,0.33
-CMCSA,Comcast,30,False,🔴 Bearish,E,24.45,31.56,-22.52,False,0.74,9.1,0.21
-MDT,Medtronic,29,False,🟡 Turning Up,C,94.06,106.2,-11.43,False,1.06,-59.6,0.13
-ALGN,Align Technology,29,False,🔴 Bearish,C,154.88,200.44,-22.73,False,0.9,-51.2,0.13
-TER,Teradyne,29,False,🟢 Bullish,D,235.6,487.41,-51.66,False,0.84,-6.4,0.04
-PNC,PNC Financial Services,29,False,🔴 Bearish,D,212.82,256.6,-17.06,False,0.77,-19.6,0.14
-TEL,TE Connectivity,29,False,🟢 Bullish,D,216.61,249.68,-13.25,True,0.75,-28.1,0.11
-PCG,PG&E Corporation,28,False,🟢 Bullish,B,14.57,18.97,-23.2,False,1.21,-5.7,-0.24
-CDNS,Cadence Design Systems,28,False,🔴 Bearish,C,292.62,416.69,-29.78,False,1.14,6.9,-0.27
-MLM,Martin Marietta Materials,28,False,🟢 Bullish,C,555.99,706.84,-21.34,False,1.04,-23.6,-0.22
-C,Citigroup,28,False,🟢 Bullish,D,116.59,146.41,-20.37,False,0.76,-18.9,-0.28
-PCAR,Paccar,28,False,🟢 Bullish,E,113.69,138.41,-17.86,False,0.63,10.7,-0.11
-ORLY,O'Reilly Automotive,27,False,🔴 Bearish,C,91.07,102.11,-10.81,False,1.11,-4.3,-0.34
-CTSH,Cognizant,27,False,🟢 Bullish,C,66.02,85.04,-22.37,False,1.07,-0.9,-0.34
-DXCM,Dexcom,27,False,🔴 Bearish,C,72.52,92.59,-21.68,False,1.0,47.1,-0.33
-AMP,Ameriprise Financial,27,False,🔴 Bearish,D,497.53,570.62,-12.81,False,0.82,-31.1,-0.32
-ADM,Archer Daniels Midland,27,False,🟢 Bullish,E,66.02,88.09,-25.05,False,0.54,14.4,-0.34
-HUBB,Hubbell Incorporated,26,False,🟢 Bullish,C,442.85,560.1,-20.93,False,1.12,-43.7,-0.38
-ROK,Rockwell Automation,26,False,🟢 Bullish,C,402.62,494.05,-18.51,False,1.02,-37.6,-0.5
-DPZ,Domino's,26,False,🟡 Turning Up,C,357.7,434.73,-17.72,False,0.96,-45.4,-0.35
-SHOP,Shopify,26,False,🟢 Bullish,C,141.67,180.88,-21.68,False,0.94,-28.9,-0.36
-MTB,M&T Bank,26,False,🔴 Bearish,E,206.98,252.17,-17.92,False,0.65,-4.7,-0.4
-PLD,Prologis,26,False,🟢 Bullish,E,128.37,152.14,-15.62,False,0.58,-29.6,-0.5
-TDG,TransDigm Group,25,False,🟢 Bullish Cross,B,1216.82,1463.03,-16.83,False,1.26,-44.1,-0.65
-DLR,Digital Realty,25,False,🟡 Turning Up,C,169.42,206.06,-17.78,False,1.12,-43.0,-0.65
-CHRW,C.H. Robinson,25,False,🟢 Bullish,C,147.1,208.52,-29.46,False,1.02,-40.9,-0.63
-EME,Emcor,25,False,🟢 Bullish,D,669.82,950.96,-29.56,False,0.84,-45.2,-0.55
-BXP,"BXP, Inc.",25,False,🔴 Bearish,D,62.71,74.09,-15.36,False,0.78,-9.2,-0.58
-CFG,Citizens Financial Group,25,False,🔴 Bearish,E,59.25,74.73,-20.72,False,0.67,-12.7,-0.57
-IT,Gartner,24,False,🟢 Bullish Cross,C,189.74,256.9,-26.14,False,0.98,-14.6,-0.74
-WSM,"Williams-Sonoma, Inc.",24,False,🟡 Turning Up,C,193.32,274.45,-29.56,False,0.92,-12.2,-0.72
-CPT,Camden Property Trust,24,False,🟢 Bullish,D,99.46,118.52,-16.08,False,0.83,48.8,-0.71
-EXPE,Expedia Group,24,False,🟢 Bullish,E,258.23,340.83,-24.24,False,0.73,-30.9,-0.84
-ISRG,Intuitive Surgical,23,False,🟡 Turning Up,C,421.63,603.88,-30.18,False,1.13,-34.5,-0.99
-ARES,Ares Management,23,False,🟢 Bullish,C,137.75,173.99,-20.83,False,0.98,-35.1,-0.89
-JPM,JPMorgan Chase,23,False,🔴 Bearish,C,317.85,364.68,-12.84,False,0.98,-11.6,-0.97
-SBAC,SBA Communications,23,False,🟢 Bullish Cross,D,181.7,220.13,-17.46,False,0.89,-25.1,-0.88
-META,Meta Platforms,23,False,🟢 Bullish,D,625.7,779.82,-19.76,False,0.88,-30.4,-0.85
-VICI,Vici Properties,23,False,🟡 Turning Up,E,24.68,28.95,-14.74,False,0.69,-30.4,-0.93
-TFC,Truist Financial,22,False,🔴 Bearish,D,46.1,53.95,-14.55,False,0.89,-20.6,-1.25
-KEY,KeyCorp,22,False,🔴 Bearish,D,19.22,23.6,-18.56,False,0.84,-10.9,-1.17
-ADSK,Autodesk,22,False,🟡 Turning Up,D,241.85,309.22,-21.79,False,0.82,-29.6,-1.29
-RJF,Raymond James Financial,22,False,🔴 Bearish,D,161.64,182.11,-11.24,True,0.8,12.9,-1.12
-RF,Regions Financial Corporation,22,False,🔴 Bearish,D,26.43,31.8,-16.88,False,0.77,4.0,-1.08
-PNR,Pentair,21,False,🔴 Bearish,B,71.2,107.49,-33.76,False,1.21,-37.2,-1.43
-TPL,Texas Pacific Land Corporation,21,False,🟢 Bullish,D,279.7,543.64,-48.55,False,0.89,19.2,-1.58
-SNPS,Synopsys,21,False,🔴 Bearish,D,406.45,539.48,-24.66,False,0.87,9.5,-1.58
-RKT,Rocket Companies,21,False,🟢 Bullish,D,15.22,24.36,-37.52,False,0.84,7.5,-1.32
-MCHP,Microchip Technology,21,False,🟢 Bullish,D,62.5,103.89,-39.84,False,0.78,13.5,-1.36
-GDDY,GoDaddy,20,False,🟡 Turning Up,C,100.62,131.52,-23.5,False,1.01,-14.3,-1.77
-CVNA,Carvana,20,False,🟢 Bullish Cross,C,73.18,97.38,-24.85,False,0.94,-25.9,-1.73
-NWS,News Corp (Class B),20,False,🟢 Bullish,D,29.43,35.65,-17.45,False,0.82,30.2,-1.89
-EFX,Equifax,20,False,🟡 Turning Up,D,178.77,225.92,-20.87,False,0.81,-37.2,-1.83
-NWSA,News Corp (Class A),20,False,🟢 Bullish,E,26.2,31.55,-16.97,False,0.7,-13.3,-1.7
-LDOS,Leidos,19,False,🟢 Bullish Cross,C,140.67,203.11,-30.74,False,1.1,17.6,-2.22
-T,AT&T,19,False,🟢 Bullish,C,22.9,28.43,-19.45,False,0.97,-17.9,-2.2
-AZO,AutoZone,19,False,🔴 Bearish,C,3145.99,3887.03,-19.06,False,0.94,-10.2,-2.21
-BR,Broadridge Financial Solutions,19,False,🟡 Turning Up,D,180.62,228.65,-21.01,False,0.88,23.4,-2.01
-SRE,Sempra,19,False,🟢 Bullish,D,81.83,99.49,-17.75,False,0.78,54.8,-2.09
-FDXF,FedEx Freight,19,False,🟢 Bullish Cross,D,128.96,200.0,-35.52,False,0.76,-33.7,-1.92
-CRH,CRH plc,18,False,🟢 Bullish,C,96.07,129.55,-25.84,False,1.03,-19.0,-2.47
-APP,AppLovin,18,False,🔴 Bearish,C,387.49,738.01,-47.5,False,0.9,-8.9,-2.51
-MSFT,Microsoft,18,False,🔴 Bearish,D,450.0,558.07,-19.37,False,0.75,9.9,-2.31
-WY,Weyerhaeuser,18,False,🟢 Bullish,E,20.21,26.76,-24.47,False,0.67,-24.0,-2.41
-MAA,Mid-America Apartment Communities,18,False,🟢 Bullish,E,118.38,140.87,-15.96,False,0.58,-29.8,-2.3
-UHS,Universal Health Services,17,False,🟡 Turning Up,C,178.05,242.74,-26.65,False,1.08,-36.9,-2.91
-ABT,Abbott Laboratories,17,False,🔴 Bearish,D,103.81,126.5,-17.93,False,0.88,-10.2,-2.65
-FISV,Fiserv,17,False,🔴 Bearish,D,54.01,70.41,-23.29,False,0.87,-8.2,-2.53
-ETN,Eaton Corporation,17,False,🟢 Bullish,D,342.78,476.54,-28.07,False,0.86,-17.2,-2.55
-F,Ford Motor Company,17,False,🟢 Bullish,E,11.98,17.38,-31.07,False,0.69,66.8,-2.65
-WFC,Wells Fargo,16,False,🔴 Bearish,C,80.59,95.61,-15.71,False,1.12,-15.0,-2.99
-ZTS,Zoetis,16,False,🟡 Turning Up,C,81.5,130.12,-37.37,False,1.11,24.9,-2.93
-TSCO,Tractor Supply,16,False,🔴 Bearish,C,37.39,54.85,-31.83,False,0.95,-11.9,-2.96
-HRL,Hormel Foods,16,False,🔴 Bearish,E,20.3,26.03,-22.01,False,0.64,64.4,-3.01
-MS,Morgan Stanley,16,False,🔴 Bearish,E,169.9,229.58,-26.0,False,0.56,2.3,-3.01
-SCHW,Charles Schwab Corporation,16,False,🔴 Bearish,E,89.89,114.13,-21.24,False,0.53,18.3,-2.98
-CHTR,Charter Communications,15,False,🟢 Bullish,D,150.29,254.11,-40.86,False,0.78,-25.1,-3.11
-BKR,Baker Hughes,15,False,🟢 Bullish,E,48.91,69.59,-29.71,False,0.74,-42.5,-3.29
-APO,Apollo Global Management,15,False,🟢 Bullish,E,120.51,150.66,-20.01,False,0.68,-26.2,-3.09
-MOS,Mosaic Company (The),15,False,🟢 Bullish,E,21.41,31.34,-31.68,False,0.63,-45.2,-3.26
-GS,Goldman Sachs,15,False,🟢 Bullish Cross,E,819.5,1141.6,-28.21,False,0.57,-9.1,-3.45
-IP,International Paper,14,False,🟢 Bullish,C,32.73,47.82,-31.55,False,0.97,19.5,-3.94
-VRT,Vertiv,14,False,🟢 Bullish,D,191.54,379.56,-49.54,False,0.79,-12.5,-3.56
-BG,Bunge Global,14,False,🟢 Bullish Cross,D,91.01,133.05,-31.6,False,0.77,-47.9,-3.76
-CBRE,CBRE Group,14,False,🟢 Bullish,D,136.08,174.27,-21.91,False,0.76,-18.9,-3.87
-WDAY,"Workday, Inc.",14,False,🟡 Turning Up,D,173.52,227.49,-23.72,False,0.75,-14.6,-3.95
-MGM,MGM Resorts,13,False,🔴 Bearish,D,32.77,51.59,-36.48,False,0.78,-29.8,-4.3
-AXP,American Express,13,False,🔴 Bearish,D,309.04,383.18,-19.35,False,0.77,-10.0,-3.99
-CAT,Caterpillar Inc.,13,False,🟢 Bullish,D,586.44,1068.93,-45.14,False,0.77,-11.3,-3.96
-BX,Blackstone Inc.,13,False,🟢 Bullish,E,121.88,158.6,-23.15,False,0.69,-34.8,-4.01
-DECK,Deckers Brands,13,False,🔴 Bearish,E,80.31,122.29,-34.33,False,0.59,-23.1,-4.09
-TMUS,T-Mobile US,12,False,🟢 Bullish,A,168.17,219.64,-23.44,False,1.36,-39.1,-4.89
-PDD,PDD Holdings,12,False,🟢 Bullish,C,83.94,125.36,-33.04,False,0.96,-11.3,-5.04
-GOOGL,Alphabet Inc. (Class A),12,False,🟢 Bullish,D,285.39,408.1,-30.07,False,0.88,-17.9,-4.79
-EQT,EQT Corporation,12,False,🟢 Bullish,D,50.19,67.62,-25.78,False,0.81,24.7,-4.95
-MKC,McCormick & Company,12,False,🟢 Bullish,D,49.14,70.38,-30.18,False,0.78,-23.3,-4.34
-GOOG,Alphabet Inc. (Class C),11,False,🟢 Bullish,D,281.75,403.96,-30.25,False,0.88,-13.8,-5.17
-CMI,Cummins,11,False,🟢 Bullish,D,444.05,731.18,-39.27,False,0.88,-23.5,-5.3
-GIS,General Mills,11,False,🔴 Bearish,D,33.51,47.04,-28.77,False,0.8,-4.1,-5.93
-SYF,Synchrony Financial,11,False,🔴 Bearish,E,66.01,87.28,-24.37,False,0.7,-35.7,-6.0
-ARE,Alexandria Real Estate Equities,11,False,🔴 Bearish,E,39.62,57.21,-30.74,False,0.66,14.8,-5.06
-HBAN,Huntington Bancshares,11,False,🔴 Bearish,E,14.3,18.9,-24.36,False,0.52,19.0,-5.11
-AVGO,Broadcom,10,False,🟢 Bullish,C,317.18,493.32,-35.7,False,1.07,7.9,-6.15
-LII,Lennox International,10,False,🟢 Bullish,D,368.14,585.05,-37.08,False,0.83,58.9,-6.4
-KKR,KKR & Co.,10,False,🟢 Bullish,D,94.77,143.72,-34.06,False,0.75,-35.4,-6.72
-BAC,Bank of America,10,False,🟢 Bullish,E,46.8,64.46,-27.4,False,0.69,9.1,-6.04
-DASH,DoorDash,10,False,🟢 Bullish,E,171.39,239.0,-28.29,False,0.68,-44.4,-6.54
-ROL,"Rollins, Inc.",9,False,🔴 Bearish,C,37.16,65.06,-42.88,False,0.93,-49.3,-7.12
-XYL,Xylem Inc.,9,False,🟢 Bullish,C,100.37,144.29,-30.44,False,0.91,-27.9,-7.36
-COF,Capital One,9,False,🔴 Bearish,D,177.09,255.59,-30.71,False,0.78,-21.9,-7.28
-BA,Boeing,9,False,🟢 Bullish,E,169.49,254.35,-33.36,False,0.64,-33.6,-6.83
-NVR,"NVR, Inc.",9,False,🔴 Bearish,E,5667.34,8200.0,-30.89,False,0.61,-13.6,-6.93
-VST,Vistra Corp.,8,False,🟢 Bullish,C,129.05,181.76,-29.0,False,0.95,-50.6,-7.65
-LEN,Lennar,8,False,🟡 Turning Up,C,79.67,125.4,-36.47,False,0.92,-25.4,-7.81
-CPRT,Copart,8,False,🔴 Bearish,E,28.38,41.79,-32.09,False,0.69,-0.7,-8.22
-COO,Cooper Companies (The),8,False,🟡 Turning Up,E,61.06,89.83,-32.03,False,0.61,54.6,-7.4
-UBER,Uber,8,False,🔴 Bearish,E,64.56,92.78,-30.42,False,0.58,-4.7,-8.66
-TRMB,Trimble Inc.,7,False,🟢 Bullish,C,54.4,84.42,-35.56,False,0.99,0.8,-8.96
-CSGP,CoStar Group,7,False,🟢 Bullish,D,33.43,70.57,-52.63,False,0.86,-36.2,-9.72
-WYNN,Wynn Resorts,7,False,🔴 Bearish,D,82.85,131.44,-36.97,False,0.77,-14.8,-9.4
-EXE,Expand Energy,7,False,🟢 Bullish,D,84.7,123.62,-31.48,False,0.75,-18.4,-8.9
-BKNG,Booking Holdings,7,False,🟢 Bullish Cross,E,150.5,219.22,-31.35,False,0.74,-5.8,-8.86
-CEG,Constellation Energy,7,False,🟢 Bullish Cross,E,248.05,378.52,-34.47,False,0.74,-24.8,-9.35
-ADBE,Adobe Inc.,6,False,🔴 Bearish,D,218.6,362.71,-39.73,False,0.81,12.2,-11.35
-MELI,Mercado Libre,6,False,🟢 Bullish,E,1479.54,2342.0,-36.83,False,0.71,-29.5,-10.03
-LULU,Lululemon Athletica,6,False,🔴 Bearish,E,102.56,225.98,-54.62,False,0.66,-33.2,-10.97
-NVDA,Nvidia,6,False,🟢 Bullish,E,138.81,242.98,-42.87,False,0.5,55.4,-10.8
-CRM,Salesforce,6,False,🔴 Bearish,E,180.23,267.8,-32.7,False,0.45,34.4,-9.95
-NRG,NRG Energy,5,False,🟢 Bullish,C,99.39,187.78,-47.07,False,0.94,92.2,-12.19
-SMCI,Supermicro,5,False,🟢 Bullish,D,24.53,51.4,-52.28,False,0.86,-31.7,-11.38
-AXON,Axon Enterprise,5,False,🟢 Bullish,D,367.14,665.07,-44.8,False,0.77,-17.6,-12.34
-NKE,"Nike, Inc.",5,False,🔴 Bearish,E,34.74,66.6,-47.84,False,0.69,-43.8,-12.58
-ALB,Albemarle Corporation,5,False,🟢 Bullish Cross,E,84.76,219.7,-61.42,False,0.55,-39.8,-11.52
-PODD,Insulet Corporation,4,False,🟡 Turning Up,C,133.11,315.99,-57.88,False,1.02,12.4,-15.4
-FSLR,First Solar,4,False,🟢 Bullish Cross,C,149.66,320.95,-53.37,False,0.93,-26.1,-13.08
-BSX,Boston Scientific,4,False,🟢 Bullish,D,44.97,100.9,-55.43,False,0.77,-14.3,-13.24
-NFLX,Netflix,4,False,🟢 Bullish,E,57.98,108.95,-46.78,False,0.64,-1.6,-14.78
-HOOD,Robinhood Markets,4,False,🟢 Bullish,E,69.06,139.75,-50.58,False,0.61,-3.2,-15.4
-LVS,Las Vegas Sands,4,False,🔴 Bearish,E,36.36,66.65,-45.44,False,0.56,48.7,-13.92
-INTU,Intuit,3,False,🟡 Turning Up,D,276.65,671.73,-58.82,False,0.82,43.2,-17.14
-CRWV,CoreWeave,3,False,🟢 Bullish,D,47.94,138.25,-65.32,False,0.81,-11.0,-16.92
-ORCL,Oracle Corporation,3,False,🔴 Bearish,E,97.52,248.46,-60.75,False,0.66,62.4,-18.49
-APTV,Aptiv,3,False,🟢 Bullish,E,37.98,88.93,-57.29,False,0.61,19.1,-15.48
-NOW,ServiceNow,3,False,🟢 Bullish,E,84.46,175.0,-51.74,False,0.52,9.6,-18.32
-ALNY,Alnylam Pharmaceuticals,2,False,🟢 Bullish,D,176.68,473.5,-62.69,False,0.78,14.8,-22.84
-SKYD,Skydance,2,False,🟢 Bullish Cross,D,6.41,15.02,-57.33,False,0.75,-49.4,-19.79
-FICO,Fair Isaac,2,False,🔴 Bearish,E,653.46,1858.91,-64.85,False,0.74,-31.3,-23.75
-FIS,Fidelity National Information Services,2,False,🟢 Bullish,E,26.39,66.26,-60.17,False,0.6,5.1,-21.71
-RDDT,Reddit,2,False,🟢 Bullish,E,97.39,263.5,-63.04,False,0.56,-26.6,-19.95
-COIN,Coinbase,1,False,🟢 Bullish,E,91.32,284.74,-67.93,False,0.6,75.1,-26.47
-MSTR,MicroStrategy,1,False,🔴 Bearish,E,64.4,198.4,-67.54,False,0.49,181.3,-25.83
+SN,SharkNinja,99,True,🟢 Bullish,A,264.23,269.33,-1.89,True,1.72,-20.5,32.24
+MRNA,Moderna,99,True,🟢 Bullish,A,258.39,280.8,-7.98,True,1.45,-60.9,89.72
+SNDK,Sandisk,99,False,🟢 Bullish,E,90.83,294.3,-69.14,False,0.64,24.4,46.01
+OKTA,"Okta, Inc.",98,False,🟢 Bullish,A,208.74,244.99,-14.8,True,1.62,10.8,25.51
+PANW,Palo Alto Networks,98,False,🟢 Bullish,C,455.14,476.0,-4.38,True,1.11,32.5,28.47
+DELL,Dell Technologies,98,False,🟢 Bullish,C,334.14,594.69,-43.81,False,1.0,-1.2,26.93
+HUM,Humana,98,False,🟢 Bullish,C,427.56,462.87,-7.63,True,0.92,-30.0,20.56
+MU,Micron Technology,98,False,🟢 Bullish,D,678.12,1254.61,-45.95,False,0.76,-4.0,27.48
+VTRS,Viatris,97,True,🟡 Turning Up,B,20.5,21.07,-2.71,True,1.21,-38.9,19.32
+BIIB,Biogen,97,False,🟢 Bullish Cross,B,294.99,310.84,-5.1,True,1.15,4.8,19.18
+AMD,Advanced Micro Devices,97,False,🟢 Bullish Cross,C,428.69,658.52,-34.9,False,1.13,-30.3,20.0
+MRVL,Marvell Technology,97,False,🟢 Bullish,C,146.71,329.73,-55.51,False,1.03,-13.9,20.13
+CRWD,CrowdStrike,97,False,🟢 Bullish,C,245.47,286.99,-14.47,True,0.92,30.1,19.53
+CRL,Charles River Laboratories,97,False,🟢 Bullish,D,344.0,379.63,-9.39,True,0.81,84.0,19.33
+CBOE,Cboe Global Markets,96,True,🟡 Turning Up,A,383.52,383.8,-0.07,True,1.48,-35.2,15.84
+RVTY,Revvity,96,True,🟢 Bullish,B,157.26,171.74,-8.43,True,1.16,-53.7,15.81
+HPE,Hewlett Packard Enterprise,96,False,🟢 Bullish,C,43.97,73.56,-40.23,False,1.09,3.4,18.25
+TGT,Target Corporation,96,True,🟢 Bullish,C,178.7,180.86,-1.19,True,1.0,-13.8,18.15
+FTNT,Fortinet,96,False,🟢 Bullish,C,168.39,197.13,-14.58,True,0.96,49.3,18.6
+PTC,PTC Inc.,95,False,🟡 Turning Up,A,196.12,197.08,-0.49,True,1.66,-43.9,15.15
+MAR,Marriott International,95,True,🟡 Turning Up,A,425.82,432.56,-1.56,True,1.42,6.6,15.24
+REGN,Regeneron Pharmaceuticals,95,True,🟢 Bullish Cross,B,1035.23,1037.96,-0.26,True,1.25,32.5,15.54
+MPC,Marathon Petroleum,95,False,🟢 Bullish,C,370.3,492.61,-24.83,False,0.97,-16.2,15.11
+VLO,Valero Energy,95,False,🟢 Bullish,C,350.93,459.84,-23.68,False,0.96,-15.7,15.65
+HST,Host Hotels & Resorts,94,True,🟢 Bullish Cross,A,25.85,26.19,-1.3,True,1.61,-12.6,14.69
+HAS,Hasbro,94,False,🟡 Turning Up,A,114.04,123.88,-7.95,True,1.36,26.5,14.32
+AMGN,Amgen,94,True,🟢 Bullish,C,481.26,488.53,-1.49,True,0.99,-7.0,14.36
+STX,Seagate Technology,94,False,🟢 Bullish,C,509.63,1143.27,-55.42,False,0.94,-47.3,15.09
+ALAB,Astera Labs,94,False,🟢 Bullish,D,186.61,499.48,-62.64,False,0.81,-15.6,14.35
+MSI,Motorola Solutions,93,False,🟢 Bullish,B,554.73,574.52,-3.44,True,1.31,11.7,13.62
+TRGP,Targa Resources,93,True,🟢 Bullish,C,309.38,316.71,-2.31,True,1.03,7.9,13.74
+SWK,Stanley Black & Decker,93,False,🟡 Turning Up,C,109.94,121.74,-9.7,True,1.0,-23.1,13.98
+CNC,Centene Corporation,93,False,🔴 Bearish,C,62.65,78.08,-19.76,False,0.91,21.8,14.07
+WDC,Western Digital,93,False,🟢 Bullish,D,298.83,799.19,-62.61,False,0.81,-51.9,13.71
+PSX,Phillips 66,93,False,🟢 Bullish,E,250.15,297.86,-16.02,False,0.62,-6.6,13.61
+LLY,Lilly (Eli),92,True,🟡 Turning Up,A,1428.54,1475.25,-3.17,True,1.36,4.3,13.57
+LH,Labcorp,92,True,🟡 Turning Up,B,384.33,388.33,-1.03,True,1.27,-26.7,12.67
+BDX,Becton Dickinson,92,False,🟡 Turning Up,C,219.91,222.78,-1.29,True,1.08,37.4,13.54
+NUE,Nucor,92,False,🟢 Bullish,C,266.56,287.7,-7.35,True,1.02,-23.1,13.19
+GILD,Gilead Sciences,92,False,🔴 Bearish,D,173.35,179.68,-3.52,True,0.78,14.8,12.91
+P,Everpure,91,False,🟢 Bullish,A,108.2,157.57,-31.33,False,2.33,-55.5,12.44
+GWW,W. W. Grainger,91,True,🟡 Turning Up,A,1467.9,1518.78,-3.35,True,1.37,24.5,12.47
+A,Agilent Technologies,91,True,🟢 Bullish,C,184.95,188.99,-2.14,True,1.14,-30.6,12.36
+BBY,Best Buy,91,False,🔴 Bearish,C,102.68,107.54,-4.52,True,0.93,16.0,12.53
+ILMN,"Illumina, Inc.",91,False,🟢 Bullish,E,212.25,309.35,-31.39,False,0.74,-57.5,12.42
+CPAY,Corpay,90,True,🟢 Bullish Cross,B,464.62,479.53,-3.11,True,1.19,-11.2,11.88
+MO,Altria,90,True,🟢 Bullish Cross,B,79.22,80.31,-1.36,True,1.15,18.9,11.88
+APA,APA Corporation,90,False,🔴 Bearish,C,44.37,52.96,-16.22,False,1.05,0.7,12.19
+CDW,CDW Corporation,90,True,🟢 Bullish,C,184.04,188.86,-2.55,True,1.04,-5.9,12.33
+DGX,Quest Diagnostics,90,True,🟢 Bullish Cross,C,270.64,274.88,-1.54,True,1.03,13.4,11.92
+MAS,Masco,90,False,🔴 Bearish,D,85.7,88.6,-3.27,True,0.88,-1.9,12.18
+MTD,Mettler Toledo,89,False,🟡 Turning Up,A,1703.96,1806.58,-5.68,True,1.44,-33.9,11.73
+CHD,Church & Dwight,89,False,🟡 Turning Up,A,113.58,115.5,-1.66,True,1.43,-4.6,11.66
+LMT,Lockheed Martin,89,False,🟢 Bullish,B,618.24,679.24,-8.98,True,1.24,-43.1,11.86
+MCK,McKesson,89,False,🟡 Turning Up,B,1080.1,1120.52,-3.61,True,1.21,10.7,11.46
+TXN,Texas Instruments,89,False,🔴 Bearish,B,274.31,330.71,-17.06,False,1.18,-14.2,11.72
+PG,Procter & Gamble,88,True,🟡 Turning Up,A,176.77,178.24,-0.82,True,1.66,-31.3,11.15
+CCEP,Coca-Cola Europacific Partners,88,True,🟢 Bullish Cross,A,122.21,122.61,-0.33,True,1.52,-12.4,11.06
+HLT,Hilton Worldwide,88,False,🟡 Turning Up,A,370.13,381.18,-2.9,True,1.5,-21.7,11.28
+URI,United Rentals,88,True,🟢 Bullish,B,1135.06,1200.02,-5.41,True,1.15,25.0,11.12
+RCL,Royal Caribbean Group,88,False,🟢 Bullish Cross,C,324.76,350.59,-7.37,True,1.03,-40.5,11.4
+GNRC,Generac,87,False,🟢 Bullish,A,214.94,296.44,-27.49,False,1.42,-7.3,10.86
+TRV,Travelers Companies (The),87,False,🟢 Bullish,B,408.73,418.0,-2.22,True,1.15,-29.9,10.89
+DD,DuPont,87,False,🟢 Bullish,C,157.46,162.6,-3.16,True,0.98,-25.7,10.93
+OMC,Omnicom Group,87,True,🟢 Bullish,D,94.44,95.75,-1.37,True,0.89,17.0,10.89
+BE,Bloom Energy,87,False,🟢 Bullish,E,195.27,351.28,-44.41,False,0.71,-13.1,11.02
+DIS,Walt Disney Company (The),86,True,🟢 Bullish,A,132.94,133.08,-0.11,True,1.51,5.9,10.74
+NTAP,NetApp,86,False,🟢 Bullish,B,172.51,240.87,-28.38,False,1.2,-1.1,10.7
+ABNB,Airbnb,86,False,🟢 Bullish,D,184.18,197.87,-6.92,True,0.87,-7.2,10.8
+BAX,Baxter International,86,False,🟡 Turning Up,D,26.98,29.98,-10.0,True,0.83,-5.4,10.82
+ARM,Arm Holdings,86,False,🟢 Bullish,D,153.85,452.7,-66.02,False,0.79,-13.9,10.7
+CLX,Clorox,85,False,🟡 Turning Up,A,113.67,124.03,-8.35,False,1.8,-42.2,10.31
+COST,Costco,85,False,🔴 Bearish,A,1096.73,1118.45,-1.94,True,1.64,-25.8,10.67
+EW,Edwards Lifesciences,85,True,🟡 Turning Up,A,107.88,108.94,-0.97,True,1.57,-10.0,10.52
+DLTR,Dollar Tree,85,False,🟢 Bullish Cross,B,150.17,156.99,-4.34,True,1.17,-2.3,10.47
+WST,West Pharmaceutical Services,85,False,🟡 Turning Up,C,373.77,437.99,-14.66,False,1.11,41.0,10.59
+FFIV,"F5, Inc.",85,False,🟢 Bullish,D,395.88,483.3,-18.09,False,0.76,117.1,10.29
+BALL,Ball Corporation,84,False,🟢 Bullish Cross,A,66.59,69.37,-4.01,True,1.35,3.1,10.25
+EXR,Extra Space Storage,84,False,🟡 Turning Up,B,161.2,163.74,-1.55,True,1.26,-37.9,10.15
+AIZ,Assurant,84,False,🔴 Bearish,B,314.34,329.0,-4.46,True,1.22,-4.9,10.21
+ADP,Automatic Data Processing,84,True,🟢 Bullish,C,320.56,327.22,-2.04,True,1.14,-9.6,10.14
+LITE,Lumentum,84,False,🟢 Bullish,D,552.29,1143.0,-51.68,False,0.87,-36.7,10.1
+ACN,Accenture,83,False,🟢 Bullish Cross,A,247.95,282.94,-12.37,True,1.55,-27.5,9.87
+IDXX,Idexx Laboratories,83,False,🔴 Bearish,A,718.38,734.13,-2.15,True,1.48,-23.1,9.86
+V,Visa Inc.,83,True,🟢 Bullish,C,433.56,441.41,-1.78,True,1.13,-39.2,9.94
+ALLE,Allegion,83,False,🔴 Bearish,C,190.48,195.51,-2.57,True,1.12,-17.7,10.05
+INTC,Intel,83,False,🟢 Bullish,E,55.64,142.35,-60.91,False,0.66,-30.2,9.99
+EXPD,Expeditors International,82,True,🟢 Bullish,A,207.56,209.38,-0.87,True,1.59,-17.1,9.66
+VLTO,Veralto,82,False,🔴 Bearish,A,119.25,122.0,-2.25,True,1.56,-17.9,9.7
+CSCO,Cisco,82,False,🟢 Bullish,C,110.64,129.38,-14.49,True,1.11,23.9,9.81
+DRI,Darden Restaurants,82,False,🔴 Bearish,C,238.34,246.83,-3.44,True,1.06,13.4,9.6
+MPWR,Monolithic Power Systems,82,False,🟢 Bullish,C,1307.28,1708.95,-23.5,False,1.03,-16.2,9.83
+ABBV,AbbVie,81,False,🟡 Turning Up,A,289.37,302.98,-4.49,True,1.37,-12.1,9.37
+EG,Everest Group,81,False,🔴 Bearish,B,415.75,435.67,-4.57,True,1.26,30.0,9.48
+KO,Coca-Cola Company (The),81,False,🟡 Turning Up,B,96.34,100.0,-3.66,True,1.22,4.7,9.39
+WAT,Waters Corporation,81,True,🟢 Bullish,C,481.65,492.17,-2.14,True,1.12,-32.0,9.44
+LYV,Live Nation Entertainment,81,True,🟢 Bullish,C,191.37,193.93,-1.32,True,1.06,7.9,9.56
+FTV,Fortive,80,False,🔴 Bearish,A,67.41,68.88,-2.13,True,1.46,-21.2,9.33
+NDAQ,"Nasdaq, Inc.",80,True,🟢 Bullish,B,112.36,113.67,-1.15,True,1.23,-11.7,9.16
+UPS,United Parcel Service,80,False,🟢 Bullish,B,116.07,121.3,-4.31,True,1.23,-17.3,9.33
+LIN,Linde plc,80,False,🔴 Bearish,C,522.16,544.73,-4.14,True,0.97,-20.8,9.32
+BEN,Franklin Resources,80,False,🔴 Bearish,E,33.6,36.79,-8.67,True,0.69,-22.3,9.17
+GRMN,Garmin,80,False,🟢 Bullish,E,286.69,313.07,-8.43,True,0.6,-19.3,9.15
+MRSH,Marsh McLennan,79,False,🟡 Turning Up,A,215.99,219.9,-1.78,True,1.49,-12.1,9.01
+SJM,J.M. Smucker Company (The),79,False,🟢 Bullish Cross,C,135.16,138.68,-2.54,True,1.04,-1.3,9.08
+COP,ConocoPhillips,79,False,🟢 Bullish,C,136.01,153.27,-11.26,False,1.02,-0.9,9.03
+CSX,CSX Corporation,79,True,🟢 Bullish,C,51.68,53.31,-3.06,True,1.01,-33.5,9.14
+PSA,Public Storage,79,False,🟡 Turning Up,C,338.05,345.89,-2.27,True,0.97,-30.6,9.06
+VRSN,Verisign,78,False,🟢 Bullish,A,326.41,343.88,-5.08,True,2.04,-7.0,8.84
+TMO,Thermo Fisher Scientific,78,True,🟢 Bullish Cross,A,709.34,727.56,-2.5,True,1.35,-18.3,8.82
+TSN,Tyson Foods,78,False,🟡 Turning Up,B,64.0,67.7,-5.46,False,1.32,17.5,8.9
+MA,Mastercard,78,True,🟢 Bullish,B,674.55,682.16,-1.12,True,1.29,-16.4,8.93
+CAH,Cardinal Health,78,False,🔴 Bearish,C,268.01,286.29,-6.39,True,0.97,3.0,8.92
+CL,Colgate-Palmolive,78,False,🟡 Turning Up,D,98.69,101.81,-3.06,True,0.79,10.9,8.82
+MSCI,MSCI,77,True,🟢 Bullish Cross,A,659.6,678.9,-2.84,True,1.35,-23.4,8.79
+SPG,Simon Property Group,77,False,🔴 Bearish,B,230.74,237.27,-2.75,True,1.27,-7.9,8.79
+CASY,Casey's,77,False,🟢 Bullish Cross,C,718.55,926.27,-22.43,False,1.02,-21.7,8.74
+NXPI,NXP Semiconductors,77,False,🟢 Bullish,C,258.26,337.28,-23.43,False,0.94,-7.9,8.79
+AJG,Arthur J. Gallagher & Co.,77,False,🟡 Turning Up,D,291.02,297.22,-2.09,True,0.89,-35.5,8.77
+KR,Kroger,76,False,🟡 Turning Up,B,70.32,75.24,-6.54,True,1.23,-13.2,8.6
+ON,ON Semiconductor,76,False,🟢 Bullish,C,63.94,134.92,-52.61,False,1.09,7.0,8.57
+ED,Consolidated Edison,76,False,🟡 Turning Up,C,121.15,122.64,-1.21,True,1.08,12.0,8.58
+ROP,Roper Technologies,76,True,🟡 Turning Up,C,489.66,507.24,-3.47,True,0.94,-52.9,8.52
+CVX,Chevron Corporation,76,False,🟢 Bullish,C,212.02,234.53,-9.6,False,0.91,-20.3,8.62
+PPG,PPG Industries,75,False,🔴 Bearish,C,123.77,130.22,-4.95,True,1.09,-31.0,8.35
+ANET,Arista Networks,75,False,🟢 Bullish,C,191.2,217.41,-12.06,True,1.05,-24.0,8.42
+SBUX,Starbucks,75,True,🔴 Bearish,C,109.24,112.12,-2.57,True,1.0,-14.3,8.36
+CCL,Carnival Corporation,75,False,🔴 Bearish,C,28.42,33.32,-14.71,True,0.93,-35.7,8.33
+MRK,Merck & Co.,75,False,🟢 Bullish,D,143.05,156.0,-8.3,False,0.82,28.0,8.32
+LUV,Southwest Airlines,74,False,🔴 Bearish,A,45.46,54.38,-16.4,False,1.55,-22.9,8.01
+CME,CME Group,74,False,🟡 Turning Up,A,320.22,324.49,-1.32,True,1.38,-21.1,8.3
+FDS,FactSet,74,False,🟢 Bullish Cross,B,327.52,346.75,-5.55,True,1.18,-27.1,8.06
+NDSN,Nordson Corporation,74,False,🟢 Bullish,C,328.0,340.68,-3.72,True,1.11,30.3,8.31
+CF,CF Industries,74,False,🟢 Bullish,D,117.76,140.98,-16.47,False,0.88,-27.1,8.29
+XOM,ExxonMobil,73,False,🟢 Bullish,A,162.15,187.32,-13.44,False,1.51,-27.2,7.9
+WAB,Wabtec,73,False,🟢 Bullish,C,293.59,307.63,-4.56,True,1.1,-21.6,7.9
+FDX,FedEx,73,False,🔴 Bearish,C,309.15,342.73,-9.8,False,1.09,10.9,8.0
+KIM,Kimco Realty,73,False,🟡 Turning Up,C,25.21,26.08,-3.33,True,1.08,4.3,7.87
+APD,Air Products,73,False,🟢 Bullish,D,314.03,325.29,-3.46,True,0.89,-35.1,8.0
+AWK,American Water Works,73,True,🟢 Bullish Cross,D,159.0,159.14,-0.09,True,0.88,-19.0,7.96
+FAST,Fastenal,72,False,🔴 Bearish,B,53.04,56.27,-5.74,True,1.2,-11.6,7.82
+CB,Chubb Limited,72,False,🟡 Turning Up,C,378.46,384.26,-1.51,True,0.99,-1.8,7.74
+VEEV,Veeva Systems,72,False,🟢 Bullish Cross,C,280.92,325.99,-13.83,False,0.92,40.3,7.74
+DE,Deere & Company,72,False,🟢 Bullish,D,661.22,719.5,-8.1,True,0.85,-19.1,7.71
+ULTA,Ulta Beauty,72,False,🟡 Turning Up,D,654.76,714.97,-8.42,True,0.84,48.8,7.74
+TDY,Teledyne Technologies,71,False,🟢 Bullish,A,649.61,697.67,-6.89,False,1.42,-25.4,7.29
+EOG,EOG Resources,71,False,🔴 Bearish,B,149.61,165.93,-9.84,False,1.34,-0.2,7.54
+EIX,Edison International,71,False,🟢 Bullish Cross,B,63.88,80.3,-20.45,False,1.31,-34.7,7.57
+ALL,Allstate,71,False,🟡 Turning Up,D,267.9,280.0,-4.32,True,0.83,-7.0,7.68
+DOW,Dow Inc.,71,False,🔴 Bearish,D,28.77,41.34,-30.41,False,0.82,-10.2,7.31
+IEX,IDEX Corporation,70,True,🟢 Bullish,B,233.68,243.03,-3.85,True,1.26,-35.6,7.1
+GEHC,GE HealthCare,70,False,🟡 Turning Up,B,84.25,89.59,-5.96,True,1.18,-0.4,7.17
+YUM,Yum! Brands,70,False,🔴 Bearish,B,167.26,170.24,-1.75,True,1.15,-36.6,7.13
+EBAY,eBay Inc.,70,False,🟡 Turning Up,C,109.52,127.37,-14.02,False,0.93,-4.4,7.28
+AAPL,Apple Inc.,70,False,🟡 Turning Up,D,349.46,360.83,-3.15,True,0.89,-31.0,7.18
+HPQ,HP Inc.,70,False,🟢 Bullish,D,31.23,36.23,-13.8,True,0.79,-3.8,7.26
+WELL,Welltower,69,True,🟢 Bullish Cross,B,254.49,258.23,-1.45,True,1.18,-14.3,6.94
+MMM,3M,69,True,🟢 Bullish,C,191.08,196.08,-2.55,True,1.04,-4.1,7.08
+ECL,Ecolab,69,False,🔴 Bearish,C,309.36,318.93,-3.0,True,0.95,-17.4,7.02
+GPN,Global Payments,69,False,🔴 Bearish,D,93.75,102.91,-8.9,True,0.87,-39.1,6.95
+STLD,Steel Dynamics,69,False,🟢 Bullish,D,224.76,287.4,-21.8,False,0.83,-29.6,7.03
+PKG,Packaging Corporation of America,68,False,🔴 Bearish,B,245.61,262.59,-6.47,True,1.19,16.8,6.93
+IR,Ingersoll Rand,68,False,🟢 Bullish,B,88.21,100.86,-12.54,True,1.18,-4.1,6.79
+EQIX,Equinix,68,False,🟢 Bullish Cross,C,1007.85,1113.08,-9.45,False,1.03,-3.8,6.88
+ZBH,Zimmer Biomet,68,False,🟡 Turning Up,C,109.16,112.55,-3.01,True,0.99,-32.9,6.87
+JNJ,Johnson & Johnson,68,False,🟡 Turning Up,E,267.91,288.81,-7.24,True,0.69,-27.3,6.84
+MET,MetLife,67,False,🔴 Bearish,B,98.98,106.72,-7.25,False,1.27,4.8,6.76
+WMT,Walmart,67,False,🔴 Bearish,C,125.72,134.84,-6.76,True,1.01,-4.3,6.52
+DG,Dollar General,67,False,🟡 Turning Up,C,139.56,155.91,-10.49,True,0.95,49.4,6.58
+PWR,Quanta Services,67,False,🟢 Bullish,C,622.69,788.49,-21.03,False,0.93,10.5,6.76
+RSG,Republic Services,67,False,🟡 Turning Up,C,251.01,256.79,-2.25,True,0.92,-8.8,6.57
+HON,Honeywell Technologies,66,False,🟢 Bullish,A,230.25,257.28,-10.51,False,1.35,-43.6,6.47
+UNP,Union Pacific Corporation,66,True,🟢 Bullish,A,299.25,313.05,-4.41,True,1.35,-10.2,6.49
+WM,Waste Management,66,False,🟡 Turning Up,B,244.42,248.94,-1.82,True,1.31,-17.3,6.46
+KDP,Keurig Dr Pepper,66,False,🟡 Turning Up,B,34.78,38.29,-9.17,True,1.23,-11.8,6.36
+PM,Philip Morris International,66,False,🟢 Bullish Cross,C,188.94,214.35,-11.85,False,1.02,-3.8,6.39
+FLEX,Flex Ltd.,66,False,🟢 Bullish,E,69.55,166.86,-58.32,False,0.65,-26.2,6.37
+CTAS,Cintas,65,False,🔴 Bearish,C,220.14,232.93,-5.49,True,1.12,40.3,6.3
+IFF,International Flavors & Fragrances,65,False,🟢 Bullish,C,84.95,95.27,-10.83,False,1.04,-26.7,6.22
+KMI,Kinder Morgan,65,False,🟢 Bullish,D,33.03,34.44,-4.11,True,0.88,-11.8,6.25
+MDLZ,Mondelez International,65,False,🔴 Bearish,D,66.4,68.92,-3.66,True,0.88,8.4,6.22
+TWLO,Twilio,64,False,🟢 Bullish,A,182.08,308.4,-40.96,False,1.41,-23.0,6.2
+PNW,Pinnacle West Capital,64,False,🔴 Bearish,B,103.82,109.2,-4.93,True,1.16,-8.2,6.08
+STZ,Constellation Brands,64,False,🟡 Turning Up,C,146.41,164.86,-11.19,False,1.08,-36.9,6.13
+WEC,WEC Energy Group,64,False,🔴 Bearish,C,119.22,121.5,-1.88,True,1.04,4.7,6.2
+ICE,Intercontinental Exchange,64,False,🔴 Bearish,C,178.01,181.57,-1.96,True,0.97,43.0,6.04
+BMY,Bristol Myers Squibb,64,False,🟢 Bullish,D,64.69,67.94,-4.78,True,0.84,-7.8,6.18
+BRK-B,Berkshire Hathaway,63,False,🟡 Turning Up,A,576.28,596.92,-3.46,True,1.72,-25.8,5.89
+EVRG,Evergy,63,False,🔴 Bearish,A,87.11,89.08,-2.21,True,1.69,-15.8,5.95
+EMR,Emerson Electric,63,False,🟢 Bullish,C,163.09,172.29,-5.34,True,1.05,-6.6,5.84
+WTW,Willis Towers Watson,63,True,🟢 Bullish,D,356.67,361.84,-1.43,True,0.88,-4.5,5.97
+GEN,Gen Digital,63,False,🟢 Bullish Cross,E,31.55,32.9,-4.1,True,0.73,-22.2,5.89
+DUK,Duke Energy,62,False,🟡 Turning Up,B,132.09,133.12,-0.77,True,1.18,-30.1,5.83
+EL,Estée Lauder Companies (The),62,False,🟢 Bullish,B,113.44,120.01,-5.47,True,1.17,15.9,5.82
+WRB,W. R. Berkley Corporation,62,False,🟡 Turning Up,C,77.16,79.78,-3.28,True,1.04,-5.4,5.74
+DOC,Healthpeak Properties,62,False,🟢 Bullish,C,20.33,22.49,-9.59,True,0.97,-22.4,5.83
+VRTX,Vertex Pharmaceuticals,62,False,🟡 Turning Up,C,546.05,571.75,-4.49,True,0.97,-35.1,5.74
+CINF,Cincinnati Financial,62,False,🔴 Bearish,D,187.03,195.72,-4.44,True,0.87,-36.5,5.77
+RL,Ralph Lauren Corporation,61,False,🔴 Bearish,A,387.79,419.38,-7.53,True,1.43,53.0,5.69
+AKAM,Akamai Technologies,61,False,🟢 Bullish,B,107.22,165.45,-35.19,False,1.27,-14.9,5.67
+DAL,Delta Air Lines,61,False,🔴 Bearish,C,80.61,95.18,-15.3,False,1.01,-28.4,5.66
+D,Dominion Energy,61,True,🟢 Bullish,C,68.82,71.57,-3.84,True,0.96,-2.1,5.58
+IQV,IQVIA,61,False,🟢 Bullish Cross,C,263.74,284.5,-7.3,False,0.92,-35.7,5.73
+MNST,Monster Beverage,60,False,🟢 Bullish Cross,C,45.19,50.17,-9.93,True,1.02,3.7,5.46
+DVA,DaVita,60,False,🟢 Bullish Cross,C,159.57,247.49,-35.52,False,0.95,3.4,5.39
+NOC,Northrop Grumman,60,False,🟢 Bullish,C,575.09,763.74,-24.7,False,0.92,-32.2,5.33
+KEYS,Keysight Technologies,60,False,🟢 Bullish,C,290.51,389.93,-25.5,False,0.9,-6.9,5.54
+ZBRA,Zebra Technologies,60,False,🟢 Bullish,D,325.83,392.78,-17.05,False,0.84,-45.0,5.36
+CIEN,Ciena,59,False,🟢 Bullish,C,270.39,637.51,-57.59,False,1.13,-17.3,5.12
+AFL,Aflac,59,False,🟡 Turning Up,C,124.88,130.56,-4.35,True,1.0,22.8,5.29
+STE,Steris,59,False,🟡 Turning Up,C,261.08,266.68,-2.1,True,0.94,-3.3,5.21
+VZ,Verizon,59,False,🟢 Bullish,D,48.72,50.88,-4.25,False,0.89,1.7,5.2
+ELV,Elevance Health,59,False,🟡 Turning Up,E,384.33,448.69,-14.34,False,0.73,-19.6,5.09
+RTX,RTX Corporation,58,False,🟢 Bullish,B,203.16,225.56,-9.93,False,1.29,-23.2,4.96
+LNT,Alliant Energy,58,False,🔴 Bearish,B,73.27,77.62,-5.61,False,1.22,-37.2,5.05
+ACGL,Arch Capital Group,58,False,🟡 Turning Up,C,105.11,113.63,-7.5,True,1.08,-26.3,4.96
+Q,Qnity Electronics,58,False,🟢 Bullish,D,110.45,177.03,-37.61,False,0.88,3.0,5.05
+KMB,Kimberly-Clark,58,False,🟢 Bullish Cross,D,109.4,114.09,-4.11,True,0.82,11.1,4.99
+LYB,LyondellBasell,58,False,🔴 Bearish,E,53.38,81.24,-34.29,False,0.66,117.2,5.0
+PFE,Pfizer,57,False,🟢 Bullish Cross,C,28.92,30.99,-6.67,True,1.07,-2.8,4.92
+SO,Southern Company,57,False,🟢 Bullish Cross,C,95.52,97.65,-2.18,False,1.05,-19.0,4.92
+TPR,"Tapestry, Inc.",57,False,🔴 Bearish,D,125.17,163.6,-23.49,False,0.86,-16.0,4.92
+SHW,Sherwin-Williams,57,False,🟢 Bullish,D,360.26,374.24,-3.74,True,0.81,-39.4,4.83
+ITW,Illinois Tool Works,56,False,🔴 Bearish,A,282.31,299.98,-5.89,True,1.36,-1.3,4.82
+OXY,Occidental Petroleum,56,False,🟢 Bullish,B,54.56,66.83,-18.36,False,1.34,-17.1,4.8
+OKE,Oneok,56,False,🟢 Bullish,B,92.0,98.75,-6.83,True,1.23,8.4,4.82
+XYZ,"Block, Inc.",56,False,🟡 Turning Up,C,77.87,89.39,-12.89,False,0.95,-26.2,4.8
+ODFL,Old Dominion,56,False,🟢 Bullish,C,176.31,251.24,-29.82,False,0.94,-35.5,4.76
+SWKS,Skyworks Solutions,56,False,🔴 Bearish,D,78.2,93.24,-16.13,False,0.87,-26.3,4.76
+CMG,Chipotle Mexican Grill,55,False,🟢 Bullish,A,38.46,41.42,-7.15,False,1.35,-16.5,4.69
+AEE,Ameren,55,False,🔴 Bearish,C,113.31,117.49,-3.55,True,1.07,43.6,4.72
+TYL,Tyler Technologies,55,False,🟡 Turning Up,C,425.26,472.0,-9.9,True,1.06,-11.2,4.66
+NCLH,Norwegian Cruise Line Holdings,55,False,🟢 Bullish,C,18.24,25.13,-27.42,False,0.96,-48.7,4.74
+NEM,Newmont,55,False,🟢 Bullish,C,112.52,134.66,-16.44,False,0.91,-25.5,4.62
+DHR,Danaher Corporation,54,False,🟢 Bullish Cross,B,233.3,241.35,-3.34,True,1.23,-30.7,4.19
+IRM,Iron Mountain,54,False,🟡 Turning Up,C,105.11,133.64,-21.35,False,0.99,10.0,4.56
+RKLB,Rocket Lab,54,False,🟢 Bullish,C,54.49,151.0,-63.91,False,0.94,-40.6,4.35
+PFG,Principal Financial Group,54,False,🔴 Bearish,D,107.19,120.24,-10.86,False,0.82,57.9,4.27
+COR,Cencora,54,False,🟢 Bullish Cross,D,357.88,374.62,-4.47,True,0.81,15.9,4.33
+FRT,Federal Realty Investment Trust,54,False,🔴 Bearish,E,112.15,126.84,-11.58,False,0.73,-34.8,4.23
+FERG,Ferguson Enterprises,53,False,🔴 Bearish,C,253.37,267.63,-5.33,True,1.06,-7.3,4.03
+SYY,Sysco,53,False,🟢 Bullish,C,83.22,89.92,-7.45,True,1.06,-2.3,4.17
+NI,NiSource,53,False,🔴 Bearish,C,44.66,48.55,-8.02,False,0.94,23.0,3.99
+AMCR,Amcor,53,False,🟢 Bullish,C,44.72,48.98,-8.69,True,0.92,-4.0,4.06
+STT,State Street Corporation,53,False,🟢 Bullish,E,160.74,194.9,-17.53,False,0.66,-11.7,4.01
+DOV,Dover Corporation,52,False,🟢 Bullish,C,206.97,235.19,-12.0,False,1.12,-24.1,3.84
+NSC,Norfolk Southern,52,False,🟢 Bullish,C,334.78,355.72,-5.89,True,1.12,-29.2,3.86
+COHR,Coherent Corp.,52,False,🟢 Bullish,C,238.95,440.0,-45.69,False,0.98,-15.8,3.91
+HCA,HCA Healthcare,52,False,🟡 Turning Up,D,475.12,553.56,-14.17,True,0.75,-9.4,3.85
+INCY,Incyte,52,False,🟡 Turning Up,E,120.11,132.6,-9.42,True,0.57,-32.5,3.9
+ADI,Analog Devices,51,False,🔴 Bearish,B,339.26,443.16,-23.45,False,1.19,-15.8,3.76
+BF-B,Brown–Forman,51,False,🟡 Turning Up,B,29.73,31.39,-5.3,True,1.17,5.6,3.79
+GD,General Dynamics,51,False,🟢 Bullish,C,372.52,398.07,-6.42,False,1.09,-32.6,3.74
+HWM,Howmet Aerospace,51,False,🟢 Bullish,C,227.48,309.63,-26.53,False,0.98,-47.3,3.75
+HD,Home Depot (The),51,False,🔴 Bearish,D,352.2,386.64,-8.91,False,0.87,-8.0,3.81
+AME,Ametek,50,False,🟢 Bullish,A,235.81,260.42,-9.45,False,1.63,-2.8,3.69
+SPGI,S&P Global,50,False,🟢 Bullish Cross,C,475.33,517.78,-8.2,True,1.12,-32.9,3.71
+GE,GE Aerospace,50,False,🟢 Bullish,C,332.61,388.25,-14.33,False,1.06,-27.8,3.7
+CNP,CenterPoint Energy,50,False,🟢 Bullish,C,41.83,44.72,-6.46,False,1.0,35.8,3.73
+DDOG,Datadog,50,False,🟢 Bullish,C,174.64,300.68,-41.92,False,1.0,26.6,3.73
+ETR,Entergy,50,False,🔴 Bearish,D,107.33,117.03,-8.29,False,0.79,3.2,3.72
+AEP,American Electric Power,49,False,🟢 Bullish,B,128.36,138.46,-7.3,False,1.28,-14.0,3.66
+CCI,Crown Castle,49,False,🟡 Turning Up,C,85.85,93.5,-8.18,True,1.13,-41.4,3.67
+WMB,Williams Companies,49,False,🟢 Bullish,C,72.59,78.92,-8.02,False,1.05,22.9,3.63
+LOW,Lowe's,49,False,🔴 Bearish,D,233.35,288.04,-18.99,False,0.84,-13.4,3.68
+HII,Huntington Ingalls Industries,49,False,🟢 Bullish,D,306.53,453.75,-32.44,False,0.82,-15.3,3.66
+AVY,Avery Dennison,48,False,🔴 Bearish,B,184.93,195.1,-5.21,True,1.18,-36.1,3.62
+J,Jacobs Solutions,48,False,🟡 Turning Up,C,151.86,161.62,-6.04,True,1.04,-33.8,3.57
+NEE,NextEra Energy,48,False,🟢 Bullish,C,87.03,96.59,-9.9,False,0.98,-23.3,3.62
+UDR,"UDR, Inc.",48,False,🟢 Bullish Cross,C,37.14,41.18,-9.81,False,0.93,-18.1,3.61
+SW,Smurfit Westrock,48,False,🟢 Bullish,D,41.25,50.98,-19.09,False,0.87,-11.5,3.6
+KHC,Kraft Heinz,47,False,🟢 Bullish Cross,C,25.68,27.21,-5.63,True,1.1,56.1,3.54
+NTRS,Northern Trust,47,False,🔴 Bearish,C,166.17,193.85,-14.28,False,1.09,-11.5,3.56
+XEL,Xcel Energy,47,False,🔴 Bearish,C,80.91,82.96,-2.47,False,1.04,41.0,3.49
+AOS,A. O. Smith,47,False,🔴 Bearish,C,66.02,80.43,-17.92,False,0.91,-36.0,3.55
+REG,Regency Centers,47,False,🟢 Bullish Cross,E,75.66,82.82,-8.65,False,0.65,22.6,3.54
+EXC,Exelon,46,False,🟡 Turning Up,A,45.96,49.25,-6.69,False,1.76,-32.7,3.41
+ES,Eversource Energy,46,False,🔴 Bearish,B,72.17,75.68,-4.64,False,1.26,0.1,3.4
+VMRK,Vivmark Residential,46,False,🟢 Bullish,B,65.86,70.66,-6.79,False,1.15,-5.1,3.23
+AMT,American Tower,46,False,🟡 Turning Up,C,188.84,202.5,-6.75,True,1.03,-28.4,3.31
+ERIE,Erie Indemnity,46,False,🔴 Bearish,C,276.3,294.07,-6.04,True,0.92,-39.4,3.4
+BNY,BNY Mellon,46,False,🔴 Bearish,E,143.59,165.12,-13.04,False,0.73,11.0,3.47
+TKO,TKO Group Holdings,45,False,🟢 Bullish,C,210.28,224.23,-6.22,False,1.07,-6.5,3.18
+JCI,Johnson Controls,45,False,🟢 Bullish,C,137.04,160.41,-14.57,False,1.06,31.5,3.03
+PGR,Progressive Corporation,45,False,🟡 Turning Up,C,229.26,241.02,-4.88,True,1.04,-15.6,3.2
+BRO,Brown & Brown,45,False,🔴 Bearish,D,75.65,81.75,-7.46,True,0.87,-24.0,3.16
+CMCSA,Comcast,45,False,🟡 Turning Up,D,25.16,31.56,-20.27,False,0.79,54.3,3.17
+PYPL,PayPal,44,False,🔴 Bearish,A,57.84,62.42,-7.34,True,1.37,-26.8,2.94
+HSY,Hershey Company (The),44,False,🟢 Bullish,B,182.16,233.83,-22.1,False,1.15,7.0,2.98
+BLK,BlackRock,44,False,🔴 Bearish,C,1134.03,1242.12,-8.7,False,1.06,-12.8,2.97
+UNH,UnitedHealth Group,44,False,🟢 Bullish Cross,D,358.6,455.86,-21.33,False,0.82,-23.3,2.94
+FOX,Fox Corporation (Class B),44,False,🟢 Bullish,D,62.41,67.48,-7.51,True,0.81,-2.6,2.93
+HSIC,Henry Schein,43,False,🟡 Turning Up,C,85.62,92.18,-7.12,True,1.04,7.1,2.84
+VTR,Ventas,43,False,🟢 Bullish Cross,C,89.85,100.99,-11.03,False,0.92,22.7,2.92
+PRU,Prudential Financial,43,False,🔴 Bearish,D,117.89,127.27,-7.37,True,0.88,-12.8,2.92
+ESS,Essex Property Trust,43,False,🔴 Bearish,D,274.35,300.48,-8.7,True,0.84,-39.7,2.82
+FOXA,Fox Corporation (Class A),43,False,🟢 Bullish,E,69.8,75.68,-7.77,True,0.58,-36.2,2.88
+JKHY,Jack Henry & Associates,42,False,🔴 Bearish,C,173.63,191.13,-9.16,True,1.01,-15.3,2.73
+SHOP,Shopify,42,False,🟢 Bullish,C,147.02,180.88,-18.72,False,1.01,77.8,2.75
+JBHT,J.B. Hunt,42,False,🟢 Bullish,C,231.23,298.64,-22.57,False,0.94,8.7,2.73
+AMZN,Amazon,42,False,🔴 Bearish,D,255.26,287.2,-11.12,False,0.88,-32.0,2.8
+GM,General Motors,42,False,🟡 Turning Up,D,84.35,93.49,-9.78,True,0.82,-37.9,2.66
+PPL,PPL Corporation,41,False,🟢 Bullish Cross,C,35.62,39.46,-9.74,False,1.1,9.4,2.62
+AIG,American International Group,41,False,🔴 Bearish,C,79.05,85.64,-7.69,False,1.05,-20.5,2.47
+FE,FirstEnergy,41,False,🔴 Bearish,C,47.03,50.79,-7.4,False,1.04,0.5,2.62
+DTE,DTE Energy,41,False,🔴 Bearish,C,138.06,154.34,-10.55,False,0.98,-29.2,2.6
+PAYX,Paychex,41,False,🟡 Turning Up,D,115.92,126.69,-8.5,True,0.83,-8.3,2.39
+SLB,Schlumberger,41,False,🟢 Bullish,E,47.35,59.79,-20.81,False,0.59,-32.1,2.58
+CMS,CMS Energy,40,False,🟡 Turning Up,A,71.67,78.46,-8.66,False,1.48,19.8,2.31
+ECHO,EchoStar,40,False,🟡 Turning Up,B,92.55,147.25,-37.15,False,1.22,-38.5,2.29
+PHM,PulteGroup,40,False,🟡 Turning Up,C,128.21,143.57,-10.7,False,0.94,-21.8,2.38
+O,Realty Income,40,False,🟢 Bullish,D,59.83,65.63,-8.84,False,0.86,-23.5,2.34
+NBIS,Nebius Group,40,False,🟢 Bullish,E,93.71,299.86,-68.75,False,0.73,-22.1,2.31
+ATO,Atmos Energy,39,False,🔴 Bearish,C,172.23,189.05,-8.9,False,1.08,41.2,2.08
+VMC,Vulcan Materials Company,39,False,🔴 Bearish,C,280.97,328.59,-14.49,False,1.02,15.2,1.99
+MCD,McDonald's,39,False,🟡 Turning Up,C,284.07,332.86,-14.66,False,0.97,-25.0,1.85
+AON,Aon plc,39,False,🟡 Turning Up,D,337.24,380.5,-11.37,False,0.88,-24.1,2.22
+GL,Globe Life,39,False,🟢 Bullish Cross,D,155.11,191.17,-18.86,False,0.87,3.6,1.84
+TRI,Thomson Reuters,38,False,🟢 Bullish,B,109.88,128.45,-14.46,True,1.24,-44.3,1.68
+SOLV,Solventum,38,False,🟢 Bullish Cross,C,87.98,94.16,-6.56,True,1.14,39.1,1.69
+VRSK,Verisk Analytics,38,False,🟡 Turning Up,C,202.48,225.48,-10.2,True,1.08,39.3,1.79
+PH,Parker Hannifin,38,False,🟢 Bullish,C,948.06,1095.44,-13.45,False,0.91,-3.6,1.78
+RMD,ResMed,38,False,🟡 Turning Up,C,238.91,274.65,-13.01,True,0.91,-37.9,1.77
+PLTR,Palantir Technologies,38,False,🟢 Bullish,D,177.56,212.94,-16.62,False,0.85,-38.6,1.7
+LHX,L3Harris,37,False,🟢 Bullish,C,264.15,372.86,-29.16,False,1.04,-37.3,1.6
+DVN,Devon Energy,37,False,🟢 Bullish,C,43.31,52.28,-17.16,False,0.99,28.6,1.67
+MCO,Moody's Corporation,37,False,🟢 Bullish Cross,C,496.95,542.07,-8.32,True,0.91,-32.4,1.67
+L,Loews Corporation,37,False,🟡 Turning Up,D,108.89,120.87,-9.91,False,0.78,37.0,1.58
+INVH,Invitation Homes,37,False,🟢 Bullish,D,27.56,30.55,-9.78,False,0.76,44.1,1.63
+DXCM,Dexcom,36,False,🔴 Bearish,C,76.23,92.59,-17.67,False,1.08,79.6,1.54
+OTIS,Otis Worldwide,36,False,🔴 Bearish,C,77.75,92.9,-16.3,False,0.99,-21.4,1.44
+DHI,D. R. Horton,36,False,🔴 Bearish,D,149.0,169.71,-12.2,False,0.87,-20.7,1.47
+GLW,Corning Inc.,36,False,🟢 Bullish,D,107.1,270.63,-60.43,False,0.83,-40.0,1.4
+FANG,Diamondback Energy,36,False,🟢 Bullish,E,180.17,215.49,-16.39,False,0.65,-36.4,1.46
+PEG,Public Service Enterprise Group,35,False,🟢 Bullish,B,76.3,85.4,-10.66,False,1.21,-43.1,1.21
+SYK,Stryker Corporation,35,False,🔴 Bearish,C,313.87,386.02,-18.69,False,0.9,-17.8,1.21
+FITB,Fifth Third Bancorp,35,False,🔴 Bearish,D,49.43,59.01,-16.23,False,0.85,36.8,1.11
+CHTR,Charter Communications,35,False,🟢 Bullish,D,160.02,254.11,-37.03,False,0.81,44.3,1.37
+IVZ,Invesco,35,False,🟢 Bullish,D,28.61,33.41,-14.36,False,0.76,-27.0,1.28
+TTWO,Take-Two Interactive,34,False,🟢 Bullish,C,232.03,265.94,-12.75,False,1.14,-45.1,1.07
+IBM,IBM,34,False,🟢 Bullish,C,268.08,327.83,-18.22,False,1.03,10.8,1.04
+DPZ,Domino's,34,False,🟡 Turning Up,C,363.24,434.73,-16.45,False,1.02,7.1,1.0
+KLAC,KLA Corporation,34,False,🟢 Bullish,D,140.18,306.56,-54.27,False,0.84,-16.2,1.07
+USB,U.S. Bancorp,34,False,🔴 Bearish,E,56.15,65.47,-14.23,False,0.67,-16.8,1.06
+FER,Ferrovial,33,False,🔴 Bearish,C,60.8,72.89,-16.58,False,0.96,-8.0,0.82
+IBKR,Interactive Brokers,33,False,🟢 Bullish,C,75.76,98.47,-23.07,False,0.93,-20.1,0.64
+HIG,Hartford (The),33,False,🔴 Bearish,D,134.3,144.72,-7.2,False,0.85,-26.2,0.93
+APH,Amphenol,33,False,🟢 Bullish,D,76.15,89.93,-15.32,False,0.84,11.6,0.8
+CVS,CVS Health,33,False,🟢 Bullish,D,83.77,109.22,-23.3,False,0.81,-21.1,0.93
+ASML,ASML Holding,33,False,🟢 Bullish,D,1333.57,1994.75,-33.15,False,0.8,19.4,0.87
+PCG,PG&E Corporation,32,False,🟢 Bullish,C,14.36,18.97,-24.31,False,1.13,-14.4,0.53
+TJX,TJX Companies,32,False,🔴 Bearish,C,137.27,168.87,-18.71,False,1.03,2.5,0.59
+ALGN,Align Technology,32,False,🟡 Turning Up,C,156.18,200.44,-22.08,False,0.95,-6.1,0.54
+TROW,T. Rowe Price,32,False,🔴 Bearish,D,102.76,120.5,-14.72,False,0.85,-48.1,0.6
+CI,Cigna,32,False,🟡 Turning Up,E,269.63,316.21,-14.73,False,0.69,30.6,0.6
+ORLY,O'Reilly Automotive,31,False,🟡 Turning Up,C,92.32,102.11,-9.59,False,1.13,29.9,0.34
+GEV,GE Vernova,31,False,🟢 Bullish,C,731.42,1195.24,-38.81,False,0.94,18.2,0.41
+HAL,Halliburton,31,False,🟢 Bullish,D,31.29,42.98,-27.2,False,0.89,-13.4,0.52
+BXP,"BXP, Inc.",31,False,🟡 Turning Up,D,63.26,74.09,-14.62,True,0.83,4.5,0.34
+FIX,Comfort Systems USA,31,False,🟢 Bullish,D,1138.7,2070.32,-45.0,False,0.77,5.9,0.34
+LRCX,Lam Research,31,False,🟢 Bullish,E,190.42,437.34,-56.46,False,0.69,-10.0,0.39
+PEP,PepsiCo,30,False,🔴 Bearish,C,137.65,164.65,-16.4,False,1.07,3.9,0.29
+SNA,Snap-on,30,False,🟢 Bullish Cross,C,357.18,417.18,-14.38,False,1.03,-9.0,0.27
+CARR,Carrier Global,30,False,🟢 Bullish,E,53.84,76.16,-29.31,False,0.71,-1.9,0.25
+ROST,Ross Stores,30,False,🔴 Bearish,E,196.77,256.5,-23.29,False,0.7,77.2,0.21
+MDT,Medtronic,29,False,🟡 Turning Up,C,94.12,106.2,-11.37,False,1.06,-66.8,0.2
+CHRW,C.H. Robinson,29,False,🟢 Bullish,C,146.99,208.52,-29.51,False,0.97,1.1,-0.11
+AMAT,Applied Materials,29,False,🟢 Bullish,D,312.06,737.77,-57.7,False,0.84,-18.9,0.2
+GPC,Genuine Parts Company,29,False,🟢 Bullish,D,124.66,146.15,-14.71,True,0.79,48.1,0.19
+PNC,PNC Financial Services,29,False,🔴 Bearish,E,210.85,256.6,-17.83,False,0.73,-8.2,-0.02
+PLD,Prologis,29,False,🟢 Bullish,E,127.59,152.14,-16.14,False,0.57,-24.3,-0.05
+TXT,Textron,28,False,🔴 Bearish,C,80.81,101.5,-20.38,False,1.1,20.1,-0.3
+BR,Broadridge Financial Solutions,28,False,🟡 Turning Up,C,186.75,228.65,-18.32,False,0.95,14.7,-0.22
+AZO,AutoZone,28,False,🟡 Turning Up,C,3237.06,3887.03,-16.72,False,0.92,49.1,-0.34
+META,Meta Platforms,28,False,🟢 Bullish,D,650.6,779.82,-16.57,False,0.88,-18.4,-0.25
+FCX,Freeport-McMoRan,28,False,🟢 Bullish,E,52.54,80.07,-34.38,False,0.74,-19.6,-0.14
+CDNS,Cadence Design Systems,27,False,🔴 Bearish,B,290.14,416.69,-30.37,False,1.17,4.5,-0.61
+HUBB,Hubbell Incorporated,27,False,🟢 Bullish,C,437.33,560.1,-21.92,False,1.06,-29.3,-0.53
+IT,Gartner,27,False,🟢 Bullish,C,187.01,256.9,-27.21,False,0.98,7.0,-0.57
+EFX,Equifax,27,False,🟡 Turning Up,D,181.88,225.92,-19.49,False,0.87,-37.3,-0.63
+AMP,Ameriprise Financial,27,False,🔴 Bearish,D,492.94,570.62,-13.61,False,0.82,-26.7,-0.54
+SBAC,SBA Communications,26,False,🟢 Bullish Cross,C,181.98,220.13,-17.33,False,0.94,-14.4,-0.7
+FISV,Fiserv,26,False,🟡 Turning Up,D,54.71,70.41,-22.3,False,0.88,2.5,-0.74
+CPT,Camden Property Trust,26,False,🟢 Bullish,D,98.27,118.52,-17.09,False,0.78,23.7,-0.72
+TEL,TE Connectivity,26,False,🟢 Bullish,D,211.74,249.68,-15.2,False,0.76,-26.2,-0.72
+PCAR,Paccar,26,False,🟢 Bullish,E,111.46,138.41,-19.47,False,0.6,7.6,-0.68
+ADM,Archer Daniels Midland,26,False,🟢 Bullish,E,64.76,88.09,-26.48,False,0.51,42.6,-0.72
+TT,Trane Technologies,25,False,🟢 Bullish,C,405.71,503.45,-19.41,False,1.01,7.5,-0.81
+UAL,United Airlines Holdings,25,False,🔴 Bearish,C,102.0,138.77,-26.5,False,1.01,-30.0,-0.87
+C,Citigroup,25,False,🟢 Bullish,D,115.24,146.41,-21.29,False,0.76,-16.1,-0.85
+NWSA,News Corp (Class A),25,False,🟢 Bullish,E,26.53,31.55,-15.92,False,0.74,-7.8,-0.9
+MTB,M&T Bank,25,False,🔴 Bearish,E,204.05,252.17,-19.08,False,0.64,6.6,-0.94
+TDG,TransDigm Group,24,False,🟢 Bullish,B,1193.88,1463.03,-18.4,False,1.22,-41.3,-1.01
+MLM,Martin Marietta Materials,24,False,🟢 Bullish,C,538.68,706.84,-23.79,False,1.0,-31.2,-1.07
+NWS,News Corp (Class B),24,False,🟢 Bullish,D,29.88,35.65,-16.19,False,0.89,32.8,-1.03
+ADSK,Autodesk,24,False,🔴 Bearish,D,237.82,309.22,-23.09,False,0.85,-23.0,-1.02
+RKT,Rocket Companies,24,False,🟢 Bullish,D,15.13,24.36,-37.89,False,0.83,-30.1,-1.07
+CTSH,Cognizant,23,False,🟢 Bullish,C,63.88,85.04,-24.88,False,1.07,-28.6,-1.14
+DLR,Digital Realty,23,False,🔴 Bearish,C,166.4,206.06,-19.25,False,1.06,-32.1,-1.12
+ABT,Abbott Laboratories,23,False,🟡 Turning Up,C,106.47,126.5,-15.83,False,0.92,-35.4,-1.24
+QCOM,Qualcomm,23,False,🔴 Bearish,C,155.93,256.14,-39.12,False,0.92,-14.4,-1.15
+CFG,Citizens Financial Group,23,False,🔴 Bearish,E,58.35,74.73,-21.92,False,0.66,-6.2,-1.09
+ISRG,Intuitive Surgical,22,False,🟡 Turning Up,C,419.33,603.88,-30.56,False,1.14,-33.1,-1.25
+JBL,Jabil,22,False,🟢 Bullish,C,236.45,428.7,-44.85,False,1.07,-11.9,-1.27
+ROK,Rockwell Automation,22,False,🟢 Bullish,C,390.82,494.05,-20.89,False,0.98,-19.4,-1.25
+JPM,JPMorgan Chase,22,False,🔴 Bearish,C,314.78,364.68,-13.68,False,0.97,-24.4,-1.36
+EME,Emcor,22,False,🟢 Bullish,D,651.76,950.96,-31.46,False,0.8,-11.3,-1.28
+RF,Regions Financial Corporation,22,False,🔴 Bearish,D,26.2,31.8,-17.6,False,0.76,10.8,-1.35
+T,AT&T,21,False,🟢 Bullish,C,22.98,28.43,-19.17,False,1.02,9.7,-1.46
+WSM,"Williams-Sonoma, Inc.",21,False,🟡 Turning Up,D,188.98,274.45,-31.14,False,0.86,21.7,-1.47
+SRE,Sempra,21,False,🟢 Bullish,D,81.79,99.49,-17.79,False,0.78,7.7,-1.42
+EXPE,Expedia Group,21,False,🟢 Bullish,E,254.49,340.83,-25.33,False,0.73,-1.0,-1.4
+VICI,Vici Properties,21,False,🔴 Bearish,E,24.47,28.95,-15.47,False,0.7,-9.1,-1.37
+PNR,Pentair,20,False,🔴 Bearish,B,70.13,107.49,-34.76,False,1.17,-60.1,-1.57
+APP,AppLovin,20,False,🔴 Bearish,C,389.04,738.01,-47.29,False,0.92,35.0,-1.61
+TFC,Truist Financial,20,False,🔴 Bearish,D,45.73,53.95,-15.23,False,0.85,-27.5,-1.48
+RJF,Raymond James Financial,20,False,🔴 Bearish,D,159.48,182.11,-12.42,False,0.8,-2.3,-1.64
+KEY,KeyCorp,20,False,🔴 Bearish,D,19.05,23.6,-19.28,False,0.79,46.7,-1.55
+GDDY,GoDaddy,19,False,🟡 Turning Up,C,100.47,129.12,-22.19,False,1.01,-1.1,-1.86
+ARES,Ares Management,19,False,🟢 Bullish,C,131.99,173.99,-24.14,False,0.97,-13.2,-1.83
+TPL,Texas Pacific Land Corporation,19,False,🟢 Bullish,D,273.29,543.64,-49.73,False,0.88,26.6,-1.8
+TER,Teradyne,19,False,🟢 Bullish,D,221.81,487.41,-54.49,False,0.8,-11.5,-1.86
+MSFT,Microsoft,19,False,🟡 Turning Up,D,458.57,558.07,-17.83,False,0.79,-13.0,-1.71
+F,Ford Motor Company,19,False,🟢 Bullish,E,12.11,17.38,-30.32,False,0.72,71.5,-1.79
+ZTS,Zoetis,18,False,🟡 Turning Up,B,83.32,130.12,-35.97,False,1.19,23.0,-2.08
+CVNA,Carvana,18,False,🟢 Bullish,C,74.48,97.38,-23.51,False,0.95,-18.9,-2.26
+SNPS,Synopsys,18,False,🔴 Bearish,D,399.9,539.48,-25.87,False,0.88,8.8,-2.33
+FDXF,FedEx Freight,18,False,🔴 Bearish,E,123.94,200.0,-38.03,False,0.73,-45.8,-2.07
+WY,Weyerhaeuser,18,False,🟢 Bullish,E,20.45,26.76,-23.57,False,0.67,-38.9,-2.47
+UHS,Universal Health Services,17,False,🟡 Turning Up,C,180.44,242.74,-25.67,False,1.08,-26.0,-2.63
+CBRE,CBRE Group,17,False,🟢 Bullish,D,136.76,174.27,-21.52,False,0.8,-14.3,-2.76
+MCHP,Microchip Technology,17,False,🟢 Bullish,E,60.56,103.89,-41.71,False,0.74,-1.2,-2.83
+MAA,Mid-America Apartment Communities,17,False,🟢 Bullish,E,116.85,140.87,-17.05,False,0.58,-41.9,-2.57
+SCHW,Charles Schwab Corporation,17,False,🔴 Bearish,E,91.2,114.13,-20.09,False,0.57,-0.6,-2.61
+LDOS,Leidos,16,False,🟢 Bullish,C,137.85,203.11,-32.13,False,1.02,32.8,-3.02
+PDD,PDD Holdings,16,False,🟢 Bullish,C,86.68,125.36,-30.86,False,0.98,27.6,-3.25
+TSLA,"Tesla, Inc.",16,False,🟢 Bullish,C,368.12,498.83,-26.2,False,0.93,100.1,-3.39
+BKR,Baker Hughes,16,False,🟢 Bullish,E,47.68,69.59,-31.48,False,0.74,-33.1,-3.16
+HRL,Hormel Foods,16,False,🔴 Bearish,E,19.84,26.03,-23.78,False,0.63,22.1,-3.21
+WFC,Wells Fargo,15,False,🔴 Bearish,C,79.85,95.61,-16.48,False,1.08,-34.7,-3.63
+GOOGL,Alphabet Inc. (Class A),15,False,🟢 Bullish,C,287.75,407.79,-29.44,False,0.92,-27.1,-3.67
+MGM,MGM Resorts,15,False,🔴 Bearish,D,32.85,51.59,-36.32,False,0.79,-37.9,-3.67
+AXP,American Express,15,False,🔴 Bearish,D,308.43,383.18,-19.51,False,0.77,-23.3,-3.43
+APO,Apollo Global Management,15,False,🟢 Bullish,E,117.95,150.66,-21.71,False,0.67,-13.2,-3.53
+MS,Morgan Stanley,15,False,🔴 Bearish,E,167.29,229.58,-27.13,False,0.53,15.8,-3.56
+TMUS,T-Mobile US,14,False,🟢 Bullish,A,168.87,219.64,-23.12,False,1.43,-21.5,-3.76
+IP,International Paper,14,False,🟢 Bullish Cross,D,32.05,47.82,-32.98,False,0.89,124.4,-3.73
+EQT,EQT Corporation,14,False,🟢 Bullish,D,50.23,67.62,-25.72,False,0.85,3.4,-4.07
+MKC,McCormick & Company,14,False,🟢 Bullish,D,49.73,70.38,-29.34,False,0.82,-13.2,-4.03
+BG,Bunge Global,14,False,🟢 Bullish,D,89.38,133.05,-32.82,False,0.77,-26.7,-3.73
+CRH,CRH plc,13,False,🔴 Bearish,C,93.65,129.55,-27.71,False,0.98,-17.3,-4.16
+GOOG,Alphabet Inc. (Class C),13,False,🟢 Bullish,C,283.98,403.65,-29.65,False,0.92,-22.5,-4.08
+ETN,Eaton Corporation,13,False,🟢 Bullish,D,328.21,476.54,-31.13,False,0.81,4.4,-4.15
+WDAY,"Workday, Inc.",13,False,🟡 Turning Up,D,171.19,227.49,-24.75,False,0.75,15.2,-4.08
+BX,Blackstone Inc.,13,False,🟢 Bullish,E,119.55,158.6,-24.62,False,0.69,-52.8,-4.14
+VRT,Vertiv,12,False,🟢 Bullish,D,174.77,379.56,-53.95,False,0.75,13.5,-4.68
+CAT,Caterpillar Inc.,12,False,🟢 Bullish,E,563.69,1068.93,-47.27,False,0.73,-16.8,-4.76
+DASH,DoorDash,12,False,🟢 Bullish,E,180.59,239.0,-24.44,False,0.72,-0.1,-4.64
+MOS,Mosaic Company (The),12,False,🟢 Bullish,E,20.81,31.34,-33.6,False,0.59,-12.9,-4.19
+GS,Goldman Sachs,12,False,🔴 Bearish,E,801.5,1141.6,-29.79,False,0.54,-13.2,-4.41
+TSCO,Tractor Supply,11,False,🔴 Bearish,C,34.79,54.85,-36.57,False,0.9,25.9,-5.0
+SYF,Synchrony Financial,11,False,🟡 Turning Up,E,66.47,87.28,-23.84,False,0.7,-2.1,-5.32
+COO,Cooper Companies (The),11,False,🟡 Turning Up,E,61.77,85.04,-27.36,False,0.65,14.5,-5.06
+DECK,Deckers Brands,11,False,🔴 Bearish,E,75.99,122.29,-37.86,False,0.55,67.6,-5.68
+HBAN,Huntington Bancshares,11,False,🔴 Bearish,E,14.06,18.9,-25.63,False,0.52,-3.4,-5.6
+ROL,"Rollins, Inc.",10,False,🟡 Turning Up,C,37.64,65.06,-42.15,False,0.93,-29.5,-5.98
+CMI,Cummins,10,False,🟢 Bullish,D,431.11,731.18,-41.04,False,0.83,-11.3,-6.0
+GIS,General Mills,10,False,🔴 Bearish,D,33.2,47.04,-29.43,False,0.8,-9.5,-6.26
+LII,Lennox International,10,False,🟢 Bullish,D,363.87,585.05,-37.81,False,0.79,-13.3,-5.76
+BAC,Bank of America,10,False,🔴 Bearish,E,46.54,64.46,-27.8,False,0.68,-8.5,-6.29
+ARE,Alexandria Real Estate Equities,10,False,🔴 Bearish,E,38.27,57.21,-33.1,False,0.64,87.5,-5.76
+AVGO,Broadcom,9,False,🟢 Bullish,C,310.22,493.32,-37.12,False,1.01,-14.4,-7.21
+VST,Vistra Corp.,9,False,🟢 Bullish,C,129.21,181.76,-28.91,False,0.95,-31.4,-7.41
+COF,Capital One,9,False,🟡 Turning Up,D,177.74,255.59,-30.46,False,0.82,7.1,-7.05
+KKR,KKR & Co.,9,False,🔴 Bearish,D,92.84,143.72,-35.4,False,0.75,-18.4,-7.3
+NVR,"NVR, Inc.",9,False,🔴 Bearish,E,5569.08,8200.0,-32.08,False,0.61,-34.9,-7.55
+TRMB,Trimble Inc.,8,False,🟢 Bullish,C,54.82,83.91,-34.67,False,1.06,12.2,-7.89
+LEN,Lennar,8,False,🔴 Bearish,C,78.57,121.98,-35.59,False,0.91,-32.2,-8.0
+XYL,Xylem Inc.,8,False,🟢 Bullish,C,99.06,144.29,-31.35,False,0.9,9.5,-7.59
+CPRT,Copart,8,False,🟡 Turning Up,E,28.61,41.79,-31.54,False,0.71,16.2,-7.66
+BA,Boeing,8,False,🟢 Bullish,E,164.99,254.35,-35.13,False,0.61,-31.1,-7.97
+CSGP,CoStar Group,7,False,🟢 Bullish,D,33.24,70.57,-52.9,False,0.86,-29.6,-9.0
+WYNN,Wynn Resorts,7,False,🔴 Bearish,D,83.33,131.44,-36.6,False,0.8,-22.0,-8.94
+EXE,Expand Energy,7,False,🟢 Bullish,E,83.54,119.5,-30.09,False,0.74,4.9,-8.55
+BKNG,Booking Holdings,7,False,🟢 Bullish,E,148.69,219.22,-32.17,False,0.73,0.9,-8.74
+UBER,Uber,7,False,🔴 Bearish,E,63.86,92.78,-31.17,False,0.57,22.9,-8.78
+CRM,Salesforce,7,False,🔴 Bearish,E,180.21,267.8,-32.71,False,0.45,-16.0,-9.42
+ADBE,Adobe Inc.,6,False,🔴 Bearish,D,214.91,362.71,-40.75,False,0.82,5.9,-11.32
+AXON,Axon Enterprise,6,False,🟢 Bullish,D,380.47,665.07,-42.79,False,0.81,0.5,-11.04
+MELI,Mercado Libre,6,False,🟢 Bullish,E,1467.1,2342.0,-37.36,False,0.71,-44.9,-10.33
+CEG,Constellation Energy,6,False,🟢 Bullish Cross,E,243.23,378.52,-35.74,False,0.7,-24.9,-9.8
+ALB,Albemarle Corporation,6,False,🟢 Bullish,E,84.42,219.7,-61.57,False,0.56,-11.6,-11.91
+NRG,NRG Energy,5,False,🟢 Bullish,D,98.69,187.78,-47.44,False,0.88,0.5,-12.02
+LULU,Lululemon Athletica,5,False,🔴 Bearish,D,96.89,225.98,-57.12,False,0.82,19.4,-11.93
+BSX,Boston Scientific,5,False,🟢 Bullish,E,44.2,100.9,-56.19,False,0.73,-26.9,-13.4
+NKE,"Nike, Inc.",5,False,🔴 Bearish,E,34.19,66.6,-48.66,False,0.69,-34.6,-12.22
+NVDA,Nvidia,5,False,🟢 Bullish,E,130.87,242.98,-46.14,False,0.46,46.3,-12.57
+PODD,Insulet Corporation,4,False,🟡 Turning Up,C,134.38,306.04,-56.09,False,1.07,-6.9,-14.26
+FSLR,First Solar,4,False,🟢 Bullish Cross,C,147.14,320.95,-54.15,False,0.93,-31.7,-13.56
+SMCI,Supermicro,4,False,🟢 Bullish,D,23.08,51.4,-55.1,False,0.8,-28.3,-13.58
+NFLX,Netflix,4,False,🟢 Bullish,E,58.98,108.95,-45.87,False,0.68,-10.9,-13.46
+LVS,Las Vegas Sands,4,False,🟡 Turning Up,E,36.64,66.65,-45.02,False,0.59,4.8,-13.61
+INTU,Intuit,3,False,🟡 Turning Up,D,273.77,671.73,-59.24,False,0.81,14.6,-16.64
+CRWV,CoreWeave,3,False,🟢 Bullish,D,45.23,138.25,-67.28,False,0.78,-3.3,-18.0
+HOOD,Robinhood Markets,3,False,🟢 Bullish,E,69.09,139.75,-50.56,False,0.66,-4.4,-15.66
+APTV,Aptiv,3,False,🟢 Bullish,E,36.78,88.93,-58.64,False,0.57,43.1,-16.24
+RDDT,Reddit,3,False,🟢 Bullish,E,96.57,263.5,-63.35,False,0.56,-13.7,-19.3
+NOW,ServiceNow,3,False,🟢 Bullish,E,83.49,175.0,-52.29,False,0.51,6.5,-18.01
+ALNY,Alnylam Pharmaceuticals,2,False,🟢 Bullish,D,177.53,449.78,-60.53,False,0.79,-11.6,-21.68
+SKYD,Skydance,2,False,🟢 Bullish,D,6.44,15.02,-57.13,False,0.77,-43.6,-20.46
+FICO,Fair Isaac,2,False,🔴 Bearish,D,653.25,1858.91,-64.86,False,0.76,-43.7,-23.71
+ORCL,Oracle Corporation,2,False,🔴 Bearish,E,94.8,248.46,-61.85,False,0.62,10.8,-19.46
+FIS,Fidelity National Information Services,2,False,🟢 Bullish,E,25.78,66.26,-61.09,False,0.6,17.0,-21.95
+COIN,Coinbase,1,False,🟢 Bullish,E,98.55,284.74,-65.39,False,0.65,67.8,-24.81
+MSTR,MicroStrategy,1,False,🔴 Bearish,E,65.07,198.4,-67.2,False,0.55,90.5,-25.73
