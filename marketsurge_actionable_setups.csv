@@ -2,7 +2,7 @@ Ticker,Company,Alert_Status,RS_Rating,Blue_Dot,MACD_Signal,Acc_Dist,ATR_Pct,Vol_
 SN,SharkNinja,⏳ Watching,99,🔵 YES,🟢 Bullish,A,3.49,-20.5,,21.2,Extended / No Base,264.23,269.33,-1.89,282.8,249.13
 MRNA,Moderna,⏳ Watching,99,🔵 YES,🟢 Bullish,A,6.88,-60.9,,31.8,Extended / No Base,258.39,280.8,-7.98,294.84,259.74
 OKTA,"Okta, Inc.",⏳ Watching,98,—,🟢 Bullish,A,8.19,10.8,,10.6,Extended / No Base,208.74,244.99,-14.8,257.24,226.62
-PANW,Palo Alto Networks,⏳ Watching,98,—,🟢 Bullish,C,5.61,32.5,,39.2,Extended / No Base,455.14,476.0,-4.38,499.8,440.3
+PANW,Palo Alto Networks,🚀 TIER 2: BREAKOUT,98,—,🟢 Bullish,C,5.61,32.5,,39.2,Extended / No Base,455.14,476.0,-4.38,499.8,440.3
 HUM,Humana,⏳ Watching,98,—,🟢 Bullish,C,4.25,-30.0,,26.1,Cup / Handle Base (Vol Dry-Up),427.56,462.87,-7.63,486.01,428.15
 VTRS,Viatris,⏳ Watching,97,🔵 YES,🟡 Turning Up,B,2.75,-38.9,,-5.6,Cup / Handle Base (Vol Dry-Up),20.5,21.07,-2.71,22.12,19.49
 BIIB,Biogen,⏳ Watching,97,—,🟢 Bullish Cross,B,3.76,4.8,,10.6,Extended / No Base,294.99,310.84,-5.1,326.38,287.53
