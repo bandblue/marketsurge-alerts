@@ -1,11 +1,6 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "sent": [
-    "CBOE_BREAKOUT",
-    "DIS_BREAKOUT",
-    "HLT_APPROACHING",
-    "LLY_APPROACHING",
-    "PANW_BREAKOUT",
-    "REGN_BREAKOUT"
+    "V_APPROACHING"
   ]
 }
