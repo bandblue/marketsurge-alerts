@@ -8,7 +8,7 @@ BIIB,Biogen,⏳ Watching,97,—,🟢 Bullish,B,3.73,8.7,,10.6,Extended / No Base
 CRWD,CrowdStrike,⏳ Watching,97,—,🟢 Bullish,C,6.63,26.4,,25.8,Extended / No Base,257.23,286.99,-10.37,301.34,265.47
 HUM,Humana,⏳ Watching,97,—,🟢 Bullish,D,4.4,-58.9,,26.1,Cup / Handle Base (Vol Dry-Up),421.05,462.87,-9.03,486.01,428.15
 CRL,Charles River Laboratories,⏳ Watching,97,—,🟢 Bullish,D,4.52,134.5,,-2.2,Extended / No Base,341.69,379.63,-9.99,398.61,351.16
-CBOE,Cboe Global Markets,⏳ Watching,96,🔵 YES,🟢 Bullish Cross,A,2.93,5.4,,19.0,Extended / No Base,388.74,389.27,-0.14,408.73,360.07
+CBOE,Cboe Global Markets,🚀 TIER 2: BREAKOUT,96,🔵 YES,🟢 Bullish Cross,A,2.93,5.4,,19.0,Extended / No Base,388.74,389.27,-0.14,408.73,360.07
 REGN,Regeneron Pharmaceuticals,⏳ Watching,96,🔵 YES,🟢 Bullish Cross,B,2.68,29.4,,35.1,Extended / No Base,1060.48,1061.95,-0.14,1115.05,982.3
 VTRS,Viatris,⏳ Watching,96,—,🟡 Turning Up,B,2.75,-17.5,,-5.6,Cup / Handle Base (Vol Dry-Up),20.21,21.07,-4.08,22.12,19.49
 TGT,Target Corporation,⏳ Watching,96,—,🟢 Bullish,C,2.99,-5.1,,5.3,Cup / Handle Base (Vol Dry-Up),173.68,180.86,-3.97,189.9,167.3
@@ -26,7 +26,7 @@ MAS,Masco,⏳ Watching,93,—,🔴 Bearish,D,2.65,2.1,,2.6,Cup / Handle Base (Vo
 BDX,Becton Dickinson,⏳ Watching,92,—,🔴 Bearish,C,2.16,-8.3,,5.4,Extended / No Base,214.56,222.78,-3.69,233.92,206.07
 GILD,Gilead Sciences,⏳ Watching,92,—,🔴 Bearish,D,2.44,72.9,,6.8,Cup / Handle Base,171.72,179.68,-4.43,188.66,166.2
 MTD,Mettler Toledo,⏳ Watching,91,—,🟡 Turning Up,A,2.39,-48.0,,6.3,Cup / Handle Base (Vol Dry-Up),1718.87,1806.58,-4.86,1896.91,1671.09
-DGX,Quest Diagnostics,⏳ Watching,91,🔵 YES,🟢 Bullish Cross,C,2.1,-2.9,,10.0,Cup / Handle Base,271.62,274.88,-1.19,288.62,254.26
+DGX,Quest Diagnostics,👀 TIER 1: EARLY SETUP,91,🔵 YES,🟢 Bullish Cross,C,2.1,-2.9,,10.0,Cup / Handle Base,271.62,274.88,-1.19,288.62,254.26
 RCL,Royal Caribbean Group,⏳ Watching,91,—,🟢 Bullish,C,3.38,-45.1,,8.8,Extended / No Base,329.88,342.32,-3.63,359.44,316.65
 NUE,Nucor,⏳ Watching,91,—,🟢 Bullish,C,3.52,-17.3,,32.0,Cup / Handle Base (Vol Dry-Up),263.76,287.7,-8.32,302.09,266.12
 GWW,W. W. Grainger,⏳ Watching,90,—,🔴 Bearish,A,2.28,-19.6,,11.3,Cup / Handle Base (Vol Dry-Up),1460.38,1518.78,-3.85,1594.72,1404.87
