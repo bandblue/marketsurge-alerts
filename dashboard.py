@@ -197,7 +197,7 @@ def order_display_df(df):
     # Primary columns stay upfront in exact order; history columns follow right after
     priority = [
         "Ticker", "Company", "Name", "Index",
-        "Breakout_Score", "Best_Stock_Score", "RS_Rating",
+        "Breakout_Score", "Best_Stock_Score", "RS_Rating", "Setup_Stage"
         "Pattern", "Base_Type", "Swing_Pivot", "Pivot_Price", "Pivot_Buy",
         "Pct_To_Swing_High", "Pct_From_Pivot", "Pct_From_High",
         "Stop_Loss", "Stop_Loss_7.5Pct", "Vol_5D_vs_50D", "Vol_Ratio",
@@ -947,10 +947,21 @@ with tab_hh_hl:
             ["All Setups", "PULLBACK_ENTRY (21 EMA)", "BREAKOUT_READY (Swing High)"],
             horizontal=True,
         )
+        hh_filter = st.radio(
+            "Filter by Setup Type:",
+            [
+                "All Setups",
+                "POCKET_PIVOT (Ignition)",
+                "COIL_21EMA (Early Base)",
+                "PULLBACK_ENTRY (21 EMA)",
+                "BREAKOUT_READY (Swing High)",
+            ],
+            horizontal=True,
+        )
         disp_hh = df_hh_hl.copy()
         if "Index" not in disp_hh.columns and not df_all.empty and "Index" in df_all.columns:
             disp_hh["Index"] = disp_hh["Ticker"].map(dict(zip(df_all["Ticker"], df_all["Index"]))).fillna("—")
-        pcols = ["Ticker", "Company", "Index", "Breakout_Score", "Swing_Pivot", "Pct_To_Swing_High", "Stop_Loss", "Vol_5D_vs_50D", "Trend_Status", "Streak_Days", "Days_On_List", "Score_Delta_5D", "Chg_Since_First", "First_Seen_Date"]
+        pcols = ["Ticker", "Company", "Index", "Breakout_Score", "Setup_Stage", "Swing_Pivot", "Pct_To_Swing_High", "Stop_Loss", "Vol_5D_vs_50D", "Trend_Status", "Streak_Days", "Days_On_List", "Score_Delta_5D", "Chg_Since_First", "First_Seen_Date"]
         disp_hh = disp_hh[[c for c in pcols if c in disp_hh.columns] + [c for c in disp_hh.columns if c not in pcols]]
         if hh_filter != "All Setups" and "Setup_Type" in disp_hh.columns:
             disp_hh = disp_hh[disp_hh["Setup_Type"] == hh_filter]

@@ -15,6 +15,91 @@ def compute_wilder_rsi(close: pd.Series, period: int = 14) -> pd.Series:
     return 100.0 - (100.0 / (1.0 + rs))
 
 
+def detect_early_breakout_signals(df: pd.DataFrame) -> dict | None:
+    """
+    Detects early right-side base coils (e.g., CACI Dec 1) and Pocket Pivot
+    ignition days (e.g., CACI Dec 2) before a stock clears its full 65-day / 52W pivot.
+    """
+    if df is None or len(df) < 65:
+        return None
+
+    close_s = df["Close"]
+    open_s = df["Open"]
+    high_s = df["High"]
+    low_s = df["Low"]
+    vol_s = df["Volume"]
+
+    c0 = float(close_s.iloc[-1])
+    o0 = float(open_s.iloc[-1])
+    h0 = float(high_s.iloc[-1])
+    l0 = float(low_s.iloc[-1])
+    v0 = float(vol_s.iloc[-1])
+    c_prev = float(close_s.iloc[-2])
+
+    ema21 = float(close_s.ewm(span=21, adjust=False).mean().iloc[-1])
+    sma50 = float(close_s.rolling(50).mean().iloc[-1])
+    sma200 = float(close_s.rolling(200).mean().iloc[-1]) if len(df) >= 200 else sma50
+    vol50_avg = float(vol_s.rolling(50).mean().iloc[-1])
+
+    if not (c0 > sma50 >= sma200):
+        return None
+
+    # Overhead swing/base pivot over the past ~3 months (65 trading days)
+    pivot_high = float(high_s.tail(65).max())
+    pct_to_pivot = ((pivot_high - c0) / c0) * 100.0
+    if pct_to_pivot < 0.0 or pct_to_pivot > 10.5:
+        return None
+
+    day_range = h0 - l0
+    close_pos = ((c0 - l0) / day_range) if day_range > 0 else 0.5
+    daily_pct_chg = ((c0 / c_prev) - 1.0) * 100.0
+
+    # --- SIGNAL A: POCKET PIVOT IGNITION (CACI Dec 2 style) ---
+    # Up day reclaiming/above 21 EMA, >= +2.5% gain, closing in top 25% of range,
+    # with volume > highest down-day volume over prior 10 sessions
+    prior_10 = df.iloc[-11:-1]
+    down_days = prior_10[prior_10["Close"] < prior_10["Close"].shift(1)]
+    max_down_vol_10d = float(down_days["Volume"].max()) if not down_days.empty else 0.0
+
+    is_pocket_pivot = (
+        c0 > o0
+        and c0 > c_prev
+        and c0 > ema21
+        and daily_pct_chg >= 2.5
+        and close_pos >= 0.75
+        and v0 > max_down_vol_10d
+    )
+
+    # --- SIGNAL B: 21-EMA RIGHT-SIDE COIL / VDU (CACI Dec 1 style) ---
+    # Holding 0% to +3.5% above 21 EMA, tight 3-day range, and 5D volume dry-up (< 85% of 50D avg)
+    vol5_avg = float(vol_s.tail(5).mean())
+    avg_3d_range_pct = float(((high_s.tail(3) - low_s.tail(3)) / close_s.tail(3)).mean() * 100.0)
+    dist_from_ema21_pct = ((c0 - ema21) / ema21) * 100.0
+
+    is_coil = (
+        0.0 <= dist_from_ema21_pct <= 3.5
+        and vol50_avg > 0
+        and vol5_avg < (vol50_avg * 0.85)
+        and avg_3d_range_pct <= 3.0
+    )
+
+    if not (is_pocket_pivot or is_coil):
+        return None
+
+    setup_stage = "🔥 POCKET_PIVOT" if is_pocket_pivot else "🌀 COIL_21EMA"
+    setup_type = "POCKET_PIVOT (Ignition)" if is_pocket_pivot else "COIL_21EMA (Early Base)"
+    stop_loss = round(min(float(low_s.tail(5).min()) * 0.99, c0 * 0.93), 2)
+
+    return {
+        "Setup_Stage": setup_stage,
+        "Setup_Type": setup_type,
+        "Swing_Pivot": round(pivot_high, 2),
+        "Pct_To_Swing_High": round(pct_to_pivot, 2),
+        "Stop_Loss": stop_loss,
+        "Daily_Chg_Pct": round(daily_pct_chg, 2),
+    }
+
+
 def score_breakout_readiness(
     pct_to_swing_high: float,
     rs_rating: float,
@@ -25,10 +110,11 @@ def score_breakout_readiness(
     sma50: float,
     sma200: float,
     rsi: float,
+    setup_stage: str = "",
 ) -> int:
     score = 0.0
 
-    # 1. Proximity to Swing High (0 to 35 pts) - tighter to overhead pivot scores highest
+    # 1. Proximity to Swing High (0 to 35 pts)
     dist = max(0.0, pct_to_swing_high)
     if dist <= 1.5:
         score += 35.0
@@ -39,7 +125,7 @@ def score_breakout_readiness(
     elif dist <= 8.0:
         score += 14.0
     else:
-        score += 6.0
+        score += 8.0
 
     # 2. Relative Strength Leadership (0 to 30 pts)
     if rs_rating >= 95:
@@ -56,8 +142,10 @@ def score_breakout_readiness(
     if blue_dot:
         score += 5.0
 
-    # 3. Volume Dry-Up / Seller Exhaustion (0 to 20 pts)
-    if vol_ratio_5d <= 0.70:
+    # 3. Volume Dry-Up or Pocket Pivot Ignition Bonus (0 to 20 pts)
+    if "POCKET_PIVOT" in setup_stage:
+        score += 18.0
+    elif vol_ratio_5d <= 0.70:
         score += 20.0
     elif vol_ratio_5d <= 0.85:
         score += 15.0
@@ -103,7 +191,7 @@ def main() -> None:
         pd.DataFrame().to_csv(OUTPUT_FILE, index=False)
         return
 
-    print(f"Scanning {len(tickers)} Stage 2 candidates for Higher Highs & Higher Lows...")
+    print(f"Scanning {len(tickers)} Stage 2 candidates for HH/HL, 21-EMA Coils & Pocket Pivots...")
     hist = yf.download(tickers, period="1y", interval="1d", group_by="ticker", progress=False, threads=True)
     is_multi = isinstance(hist.columns, pd.MultiIndex)
 
@@ -132,34 +220,57 @@ def main() -> None:
         if not (last_close > sma50 and sma50 >= sma200):
             continue
 
-        # Identify two consecutive swing windows (prior 20-45 bars vs recent 5-20 bars)
+        early_sig = detect_early_breakout_signals(df)
+
+        # Standard structural Higher High & Higher Low check
         prior_window = df.iloc[-45:-20]
         recent_window = df.iloc[-20:-2]
-        if prior_window.empty or recent_window.empty:
-            continue
+        hh_hl_matched = False
+        setup_type = ""
+        setup_stage = ""
+        swing_pivot = 0.0
+        pct_to_swing_high = 0.0
+        stop_loss = 0.0
+        daily_chg_pct = round(((last_close / float(close_s.iloc[-2])) - 1.0) * 100.0, 2)
 
-        prior_swing_high = float(prior_window["High"].max())
-        prior_swing_low = float(prior_window["Low"].min())
-        recent_swing_high = float(recent_window["High"].max())
-        recent_swing_low = float(recent_window["Low"].min())
+        if not prior_window.empty and not recent_window.empty:
+            prior_swing_high = float(prior_window["High"].max())
+            prior_swing_low = float(prior_window["Low"].min())
+            recent_swing_high = float(recent_window["High"].max())
+            recent_swing_low = float(recent_window["Low"].min())
 
-        # Structural Higher High & Higher Low confirmation
-        has_hh = recent_swing_high > prior_swing_high
-        has_hl = recent_swing_low > prior_swing_low and float(low_s.iloc[-5:].min()) >= recent_swing_low * 0.985
+            has_hh = recent_swing_high > prior_swing_high
+            has_hl = recent_swing_low > prior_swing_low and float(low_s.iloc[-5:].min()) >= recent_swing_low * 0.985
 
-        if not (has_hh and has_hl):
-            continue
+            if has_hh and has_hl:
+                swing_pivot = round(max(recent_swing_high, float(high_s.iloc[-15:].max())), 2)
+                pct_to_swing_high = round(((swing_pivot - last_close) / last_close) * 100.0, 2)
+                dist_from_21ema = ((last_close - ema21) / ema21) * 100.0
 
-        swing_pivot = round(max(recent_swing_high, float(high_s.iloc[-15:].max())), 2)
-        pct_to_swing_high = round(((swing_pivot - last_close) / last_close) * 100.0, 2)
-        dist_from_21ema = ((last_close - ema21) / ema21) * 100.0
+                if 0.0 <= pct_to_swing_high <= 3.5:
+                    setup_type = "BREAKOUT_READY (Swing High)"
+                    setup_stage = "🚀 BREAKOUT_READY"
+                    stop_loss = round(max(recent_swing_low * 0.99, swing_pivot * 0.925), 2)
+                    hh_hl_matched = True
+                elif -1.5 <= dist_from_21ema <= 2.5 and pct_to_swing_high <= 8.5:
+                    setup_type = "PULLBACK_ENTRY (21 EMA)"
+                    setup_stage = "📐 PULLBACK_21EMA"
+                    stop_loss = round(max(recent_swing_low * 0.99, swing_pivot * 0.925), 2)
+                    hh_hl_matched = True
 
-        # Classify setup type
-        if 0.0 <= pct_to_swing_high <= 3.5:
-            setup_type = "BREAKOUT_READY (Swing High)"
-        elif -1.5 <= dist_from_21ema <= 2.5 and pct_to_swing_high <= 8.5:
-            setup_type = "PULLBACK_ENTRY (21 EMA)"
-        else:
+        # Upgrade stage badge if a Pocket Pivot fired on an HH/HL setup, or capture standalone early base setups
+        if early_sig is not None:
+            if not hh_hl_matched:
+                setup_type = early_sig["Setup_Type"]
+                setup_stage = early_sig["Setup_Stage"]
+                swing_pivot = early_sig["Swing_Pivot"]
+                pct_to_swing_high = early_sig["Pct_To_Swing_High"]
+                stop_loss = early_sig["Stop_Loss"]
+                daily_chg_pct = early_sig["Daily_Chg_Pct"]
+            elif "POCKET_PIVOT" in early_sig["Setup_Stage"]:
+                setup_stage = "🔥 POCKET_PIVOT"
+
+        if not hh_hl_matched and early_sig is None:
             continue
 
         avg_vol_50d = float(vol_s.tail(50).mean())
@@ -184,19 +295,19 @@ def main() -> None:
             sma50=sma50,
             sma200=sma200,
             rsi=rsi_val,
+            setup_stage=setup_stage,
         )
-
-        stop_loss = round(max(recent_swing_low * 0.99, swing_pivot * 0.925), 2)
 
         results.append(
             {
                 "Ticker": ticker,
-                "Company": meta.get("Company", ticker),
-                "Index": meta.get("Index", "—"),
                 "Company": company,
+                "Index": meta.get("Index", "—"),
                 "Breakout_Score": readiness_score,
+                "Setup_Stage": setup_stage,
                 "Setup_Type": setup_type,
                 "Close": round(last_close, 2),
+                "Daily_Chg_Pct": daily_chg_pct,
                 "Swing_Pivot": swing_pivot,
                 "Pct_To_Swing_High": pct_to_swing_high,
                 "Stop_Loss": stop_loss,
@@ -216,7 +327,7 @@ def main() -> None:
         ).reset_index(drop=True)
 
     out_df.to_csv(OUTPUT_FILE, index=False)
-    print(f"Saved {len(out_df)} ranked Higher High / Higher Low setups to {OUTPUT_FILE}.")
+    print(f"Saved {len(out_df)} ranked HH/HL, 21-EMA Coil & Pocket Pivot setups to {OUTPUT_FILE}.")
 
 
 if __name__ == "__main__":
