@@ -2,7 +2,7 @@ Ticker,Company,Alert_Status,RS_Rating,Blue_Dot,MACD_Signal,Acc_Dist,ATR_Pct,Vol_
 MRNA,Moderna,⏳ Watching,99,—,🟢 Bullish,A,7.47,-66.1,,31.8,Extended / No Base,238.7,280.8,-14.99,294.84,259.74
 SN,SharkNinja,⏳ Watching,98,—,🟢 Bullish,A,3.77,-10.7,,21.2,Extended / No Base,246.83,269.33,-8.35,282.8,249.13
 PANW,Palo Alto Networks,⏳ Watching,98,—,🟢 Bullish,C,5.71,-8.5,,39.2,Extended / No Base,439.12,481.24,-8.75,505.3,445.15
-BIIB,Biogen,⏳ Watching,97,🔵 YES,🟢 Bullish,B,3.5,-29.0,,10.6,Extended / No Base,301.41,310.84,-3.03,326.38,287.53
+BIIB,Biogen,👀 TIER 1: EARLY SETUP,97,🔵 YES,🟢 Bullish,B,3.5,-29.0,,10.6,Extended / No Base,301.41,310.84,-3.03,326.38,287.53
 HUM,Humana,⏳ Watching,97,—,🟢 Bullish,C,4.3,28.1,,26.1,Cup / Handle Base (Vol Dry-Up),425.25,462.87,-8.13,486.01,428.15
 FTNT,Fortinet,⏳ Watching,97,—,🟢 Bullish,C,5.74,10.4,,20.5,Extended / No Base,171.39,197.13,-13.06,206.99,182.35
 CBOE,Cboe Global Markets,⏳ Watching,96,—,🟢 Bullish Cross,A,2.98,-37.0,,19.0,Extended / No Base,373.58,391.37,-4.55,410.94,362.02
