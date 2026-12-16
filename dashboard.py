@@ -48,7 +48,7 @@ if "initial_cloud_pull_done" not in st.session_state:
 def get_market_pulse():
     status_data = {}
     for idx in ["SPY", "QQQ"]:
-        df = yf.Ticker(idx).history(period="6mo")
+        df = yf.Ticker(idx).history(period="6mo").dropna(subset=["Close"])
         close = float(df["Close"].iloc[-1])
         ema21 = float(df["Close"].ewm(span=21).mean().iloc[-1])
         sma50 = float(df["Close"].rolling(50).mean().iloc[-1])
@@ -197,7 +197,7 @@ def order_display_df(df):
     # Primary columns stay upfront in exact order; history columns follow right after
     priority = [
         "Ticker", "Company", "Name", "Index",
-        "Breakout_Score", "Best_Stock_Score", "RS_Rating", "Setup_Stage"
+        "Breakout_Score", "Best_Stock_Score", "RS_Rating", "Setup_Stage",
         "Pattern", "Base_Type", "Swing_Pivot", "Pivot_Price", "Pivot_Buy",
         "Pct_To_Swing_High", "Pct_From_Pivot", "Pct_From_High",
         "Stop_Loss", "Stop_Loss_7.5Pct", "Vol_5D_vs_50D", "Vol_Ratio",
@@ -299,7 +299,7 @@ df_setups = prioritize_columns(df_setups, ["Ticker", "Company", "Name", "RS_Rati
 
 df_hh_hl = load_csv_safe("marketsurge_hh_hl_setups.csv")
 df_hh_hl = attach_history_columns(df_hh_hl, df_history, list_name="HH_HL")
-df_hh_hl = prioritize_columns(df_hh_hl, ["Ticker", "Company", "Name", "Breakout_Score", "Swing_Pivot", "Pct_To_Swing_High", "Stop_Loss", "Vol_5D_vs_50D", "RS_Rating", "Trend_Status", "Streak_Days", "Days_On_List", "Score_Delta_5D", "Chg_Since_First", "First_Seen_Date"])
+df_hh_hl = prioritize_columns(df_hh_hl, ["Ticker", "Company", "Name", "Breakout_Score", "Setup_Stage", "Swing_Pivot", "Pct_To_Swing_High", "Stop_Loss", "Vol_5D_vs_50D", "RS_Rating", "Trend_Status", "Streak_Days", "Days_On_List", "Score_Delta_5D", "Chg_Since_First", "First_Seen_Date"])
 
 df_best = load_csv_safe("josh_brown_best_stocks.csv")
 df_best = attach_history_columns(df_best, df_history, list_name="BEST_STOCKS")
@@ -354,8 +354,8 @@ def render_setup_trajectory(symbol: str):
 
 # --- UNIFIED 5-PANE CAN SLIM CHART & RISK CALCULATOR ---
 def render_compound_tear_sheet(symbol: str, source_df: pd.DataFrame, timeframe_label: str = "1Y", key_prefix: str = "cs"):
-    hist = yf.Ticker(symbol).history(period="2y")
-    spy_hist = yf.Ticker("SPY").history(period="2y")
+    hist = yf.Ticker(symbol).history(period="2y").dropna(subset=["Close"])
+    spy_hist = yf.Ticker("SPY").history(period="2y").dropna(subset=["Close"])
     if hist.empty:
         st.warning(f"No historical price data found for `{symbol}`.")
         return
@@ -474,7 +474,8 @@ def render_compound_tear_sheet(symbol: str, source_df: pd.DataFrame, timeframe_l
             row=5, col=1
         )
 
-        default_entry = float(plot_df["Close"].iloc[-1])
+        last_close_val = float(plot_df["Close"].dropna().iloc[-1]) if not plot_df["Close"].dropna().empty else 100.0
+        default_entry = last_close_val
         default_stop = round(default_entry * 0.925, 2)
 
         if not row_match.empty:
@@ -535,7 +536,7 @@ def render_compound_tear_sheet(symbol: str, source_df: pd.DataFrame, timeframe_l
             stop_price = c2.number_input("Stop-Loss ($)", min_value=0.01, value=float(round(default_stop, 2)), step=0.50, format="%.2f", key=f"{key_prefix}_stop_{symbol}")
 
             risk_per_share = entry_price - stop_price
-            if risk_per_share <= 0:
+            if pd.isna(risk_per_share) or risk_per_share <= 0:
                 st.error("Stop-Loss must be lower than Entry Price.")
             else:
                 max_dollar_risk = acct_size * (risk_pct / 100.0)
@@ -724,8 +725,8 @@ with tab_canslim:
             )
             selected_ticker = cs_clicked_ticker if cs_clicked_ticker else dropdown_ticker
 
-            hist = yf.Ticker(selected_ticker).history(period="2y")
-            spy_hist = yf.Ticker("SPY").history(period="2y")
+            hist = yf.Ticker(selected_ticker).history(period="2y").dropna(subset=["Close"])
+            spy_hist = yf.Ticker("SPY").history(period="2y").dropna(subset=["Close"])
 
             hist.index = hist.index.tz_localize(None).normalize()
             spy_hist.index = spy_hist.index.tz_localize(None).normalize()
@@ -830,7 +831,8 @@ with tab_canslim:
                 row=5, col=1
             )
 
-            default_entry = float(plot_df["Close"].iloc[-1])
+            last_close_cs = float(plot_df["Close"].dropna().iloc[-1]) if not plot_df["Close"].dropna().empty else 100.0
+            default_entry = last_close_cs
             default_stop = round(default_entry * 0.925, 2)
 
             if not setup_row.empty and pd.notna(setup_row.iloc[0]["Pivot_Buy"]):
@@ -877,7 +879,7 @@ with tab_canslim:
                 stop_price = c2.number_input("Stop-Loss ($)", min_value=0.01, value=float(round(default_stop, 2)), step=0.50, format="%.2f", key=f"cs_stop_{selected_ticker}")
 
                 risk_per_share = entry_price - stop_price
-                if risk_per_share <= 0:
+                if pd.isna(risk_per_share) or risk_per_share <= 0:
                     st.error("Stop-Loss must be lower than Entry Price.")
                 else:
                     max_dollar_risk = acct_size * (risk_pct / 100.0)
@@ -942,11 +944,6 @@ with tab_hh_hl:
     if df_hh_hl.empty:
         st.info("No Higher High / Higher Low setups loaded yet. Click **Pull Latest Watchlists from GitHub** in the sidebar.")
     else:
-        hh_filter = st.radio(
-            "Filter by Setup Type:",
-            ["All Setups", "PULLBACK_ENTRY (21 EMA)", "BREAKOUT_READY (Swing High)"],
-            horizontal=True,
-        )
         hh_filter = st.radio(
             "Filter by Setup Type:",
             [
