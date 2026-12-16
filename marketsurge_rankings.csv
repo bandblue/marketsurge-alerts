@@ -359,36 +359,36 @@ BXP,"BXP, Inc.",31,False,🔴 Bearish,D,62.41,74.09,-15.76,False,0.89,-17.8,-0.6
 MCO,Moody's Corporation,31,False,🔴 Bearish,D,468.08,542.07,-13.65,False,0.85,-15.7,-0.54
 AON,Aon plc,31,False,🔴 Bearish,D,317.92,380.5,-16.45,False,0.83,-3.1,-0.45
 PAYX,Paychex,31,False,🔴 Bearish,E,109.28,126.69,-13.74,False,0.73,-1.8,-0.46
-HUBB,Hubbell Incorporated,30,False,🔴 Bearish,C,423.76,560.1,-24.34,False,1.09,-24.8,-0.78
 SBAC,SBA Communications,30,False,🟢 Bullish,C,177.89,220.13,-19.19,False,1.03,-31.1,-0.81
 CPT,Camden Property Trust,30,False,🟡 Turning Up,D,98.19,118.52,-17.15,False,0.8,73.0,-0.78
 ROST,Ross Stores,30,False,🟡 Turning Up,D,192.96,255.92,-24.6,False,0.76,23.8,-0.93
 BMY,Bristol Myers Squibb,30,False,🔴 Bearish,E,54.87,67.94,-19.23,False,0.74,280.5,-0.92
 CARR,Carrier Global,30,False,🔴 Bearish,E,50.45,76.16,-33.76,False,0.7,4.1,-0.86
+L,Loews Corporation,30,False,🔴 Bearish,E,103.43,120.87,-14.43,False,0.67,94.5,-0.99
 TXT,Textron,29,False,🔴 Bearish,C,80.73,101.48,-20.44,False,1.08,7.4,-1.06
 ROK,Rockwell Automation,29,False,🟢 Bullish,C,382.8,494.05,-22.52,False,1.06,-6.9,-1.05
+NEM,Newmont,29,False,🟢 Bullish,C,103.45,134.66,-23.18,False,0.92,-26.2,-1.15
 SW,Smurfit Westrock,29,False,🔴 Bearish,D,38.43,50.98,-24.62,False,0.82,-18.1,-1.04
 PFG,Principal Financial Group,29,False,🔴 Bearish,D,94.12,120.24,-21.73,False,0.79,304.9,-1.01
-L,Loews Corporation,29,False,🔴 Bearish,E,103.43,120.87,-14.43,False,0.67,94.5,-0.99
 ECHO,EchoStar,28,False,🟢 Bullish,C,93.71,147.25,-36.36,False,1.11,-51.0,-1.23
 SNA,Snap-on,28,False,🔴 Bearish,C,340.61,417.18,-18.35,False,1.04,-7.1,-1.35
-NEM,Newmont,28,False,🟢 Bullish,C,103.45,134.66,-23.18,False,0.92,-26.2,-1.15
 EQT,EQT Corporation,28,False,🔴 Bearish,D,48.63,67.62,-28.09,False,0.86,15.6,-1.38
 DHI,D. R. Horton,28,False,🔴 Bearish,D,139.17,169.71,-17.99,False,0.85,-36.5,-1.43
+GDDY,GoDaddy,28,False,🟢 Bullish Cross,D,102.16,127.94,-20.15,False,0.76,53.2,-1.44
 TRI,Thomson Reuters,27,False,🔴 Bearish,B,104.2,128.45,-18.88,False,1.19,-6.4,-1.54
 TROW,T. Rowe Price,27,False,🔴 Bearish,D,94.91,120.5,-21.24,False,0.86,15.8,-1.68
 EME,Emcor,27,False,🟢 Bullish,D,638.39,950.96,-32.87,False,0.81,-33.4,-1.45
 TEL,TE Connectivity,27,False,🔴 Bearish,D,202.7,249.68,-18.82,False,0.77,-5.8,-1.66
-GDDY,GoDaddy,27,False,🟢 Bullish Cross,D,102.16,127.94,-20.15,False,0.76,53.2,-1.44
+VICI,Vici Properties,27,False,🟡 Turning Up,E,24.09,28.95,-16.78,False,0.72,-21.1,-1.72
 LDOS,Leidos,26,False,🟢 Bullish,C,140.07,203.11,-31.04,False,1.14,-14.6,-1.74
 T,AT&T,26,False,🔴 Bearish,C,22.55,28.43,-20.68,False,1.01,-1.5,-1.88
 PRU,Prudential Financial,26,False,🔴 Bearish,D,106.26,127.27,-16.51,False,0.85,60.3,-1.78
 GPC,Genuine Parts Company,26,False,🔴 Bearish,D,118.18,146.15,-19.14,False,0.77,66.3,-1.82
-VICI,Vici Properties,26,False,🟡 Turning Up,E,24.09,28.95,-16.78,False,0.72,-21.1,-1.72
+FITB,Fifth Third Bancorp,26,False,🔴 Bearish,E,45.67,59.01,-22.61,False,0.72,23.6,-1.97
 MAA,Mid-America Apartment Communities,26,False,🟢 Bullish,E,117.51,140.87,-16.58,False,0.61,-14.0,-1.83
+HUBB,Hubbell Incorporated,25,False,🔴 Bearish,C,411.92,560.1,-26.46,False,1.09,-41.7,-2.0
 CPRT,Copart,25,False,🟢 Bullish Cross,C,32.72,41.79,-21.7,False,0.95,17.6,-2.03
 NWS,News Corp (Class B),25,False,🟢 Bullish,C,29.2,35.65,-18.1,False,0.94,-1.4,-2.14
-FITB,Fifth Third Bancorp,25,False,🔴 Bearish,E,45.67,59.01,-22.61,False,0.72,23.6,-1.97
 NWSA,News Corp (Class A),25,False,🟢 Bullish,E,25.96,31.55,-17.73,False,0.71,-19.2,-2.05
 ADM,Archer Daniels Midland,25,False,🔴 Bearish,E,61.47,88.09,-30.22,False,0.43,7.3,-2.08
 PDD,PDD Holdings,24,False,🟢 Bullish,C,86.08,125.36,-31.33,False,1.08,56.6,-2.19
