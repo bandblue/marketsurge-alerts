@@ -66,39 +66,44 @@ def analyze_price_and_atr(symbol: str):
 
 
 def get_quarterly_eps_growth(symbol: str):
+    eps_yoy = None
+    rev_yoy = None
     try:
         t = yf.Ticker(symbol)
         q_inc = t.quarterly_income_stmt
-        if q_inc is None or q_inc.empty or q_inc.shape[1] < 5:
-            info = t.info
-            eg = info.get("earningsQuarterlyGrowth")
-            rg = info.get("revenueGrowth")
-            return (
-                round(eg * 100, 1) if eg is not None else None,
-                round(rg * 100, 1) if rg is not None else None,
-            )
 
-        eps_row = next((r for r in ["Diluted EPS", "Basic EPS"] if r in q_inc.index), None)
-        rev_row = next((r for r in ["Total Revenue", "Operating Revenue"] if r in q_inc.index), None)
+        # 1. Primary: quarterly_income_stmt with per-row dropna()
+        if q_inc is not None and not q_inc.empty:
+            eps_row = next((r for r in ["Diluted EPS", "Basic EPS"] if r in q_inc.index), None)
+            rev_row = next((r for r in ["Total Revenue", "Operating Revenue"] if r in q_inc.index), None)
 
-        eps_yoy = None
-        rev_yoy = None
+            if eps_row:
+                e_vals = q_inc.loc[eps_row].dropna()
+                if len(e_vals) >= 5 and float(e_vals.iloc[4]) != 0:
+                    eps_yoy = round(((float(e_vals.iloc[0]) - float(e_vals.iloc[4])) / abs(float(e_vals.iloc[4]))) * 100, 1)
 
-        if eps_row:
-            eps_now = q_inc.loc[eps_row].iloc[0]
-            eps_prev = q_inc.loc[eps_row].iloc[4]
-            if pd.notna(eps_now) and pd.notna(eps_prev) and eps_prev != 0:
-                eps_yoy = round(((eps_now - eps_prev) / abs(eps_prev)) * 100, 1)
+            if rev_row:
+                r_vals = q_inc.loc[rev_row].dropna()
+                if len(r_vals) >= 5 and float(r_vals.iloc[4]) > 0:
+                    rev_yoy = round(((float(r_vals.iloc[0]) - float(r_vals.iloc[4])) / abs(float(r_vals.iloc[4]))) * 100, 1)
 
-        if rev_row:
-            rev_now = q_inc.loc[rev_row].iloc[0]
-            rev_prev = q_inc.loc[rev_row].iloc[4]
-            if pd.notna(rev_now) and pd.notna(rev_prev) and rev_prev > 0:
-                rev_yoy = round(((rev_now - rev_prev) / abs(rev_prev)) * 100, 1)
+        # 2. Fallback: Yahoo .info dict independently for whichever metric is still None
+        if eps_yoy is None or rev_yoy is None:
+            info = t.info or {}
+            if eps_yoy is None:
+                for key in ("earningsQuarterlyGrowth", "earningsGrowth"):
+                    eg = info.get(key)
+                    if eg is not None and not pd.isna(eg):
+                        eps_yoy = round(float(eg) * 100, 1)
+                        break
+            if rev_yoy is None:
+                rg = info.get("revenueGrowth")
+                if rg is not None and not pd.isna(rg):
+                    rev_yoy = round(float(rg) * 100, 1)
 
         return eps_yoy, rev_yoy
     except Exception:
-        return None, None
+        return eps_yoy, rev_yoy
 
 
 enriched_rows = []
