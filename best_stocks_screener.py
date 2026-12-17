@@ -166,8 +166,8 @@ def classify_rsi_status(ticker_obj: yf.Ticker, rsi14: float, has_catalyst_gap: b
 
 def check_fundamentals(symbol: str, rsi14: float, has_catalyst_gap: bool, cached_ms: dict | None = None) -> dict | None:
     """
-    Uses fast_info (crumb-free) for market cap, cached MarketSurge CSV or throttled
-    quarterly_income_stmt for growth, and tags post-earnings RSI status.
+    Uses fast_info for market cap, cached MarketSurge CSV or quarterly_income_stmt
+    (with dropna() and t.info fallback) for Rev/EPS YoY growth, and flags M&A distortions.
     """
     try:
         t = yf.Ticker(symbol)
@@ -190,36 +190,71 @@ def check_fundamentals(symbol: str, rsi14: float, has_catalyst_gap: bool, cached
         if pd.isna(eps_pct):
             eps_pct = None
 
+        # 1. Primary: quarterly_income_stmt with per-row dropna()
         if rev_pct is None or eps_pct is None:
             time.sleep(0.35)
             q_inc = t.quarterly_income_stmt
-            if q_inc is not None and not q_inc.empty and q_inc.shape[1] >= 5:
+            if q_inc is not None and not q_inc.empty:
                 if rev_pct is None:
                     rev_row = next((r for r in ["Total Revenue", "Operating Revenue"] if r in q_inc.index), None)
                     if rev_row:
-                        r0, r4 = q_inc.loc[rev_row].iloc[0], q_inc.loc[rev_row].iloc[4]
-                        if pd.notna(r0) and pd.notna(r4) and r4 > 0:
-                            rev_pct = round(((r0 - r4) / abs(r4)) * 100.0, 1)
+                        r_vals = q_inc.loc[rev_row].dropna()
+                        if len(r_vals) >= 5 and r_vals.iloc[4] > 0:
+                            rev_pct = round(((float(r_vals.iloc[0]) - float(r_vals.iloc[4])) / abs(float(r_vals.iloc[4]))) * 100.0, 1)
                 if eps_pct is None:
                     eps_row = next((r for r in ["Diluted EPS", "Basic EPS"] if r in q_inc.index), None)
                     if eps_row:
-                        e0, e4 = q_inc.loc[eps_row].iloc[0], q_inc.loc[eps_row].iloc[4]
-                        if pd.notna(e0) and pd.notna(e4) and e4 != 0:
-                            eps_pct = round(((e0 - e4) / abs(e4)) * 100.0, 1)
+                        e_vals = q_inc.loc[eps_row].dropna()
+                        if len(e_vals) >= 5 and e_vals.iloc[4] != 0:
+                            eps_pct = round(((float(e_vals.iloc[0]) - float(e_vals.iloc[4])) / abs(float(e_vals.iloc[4]))) * 100.0, 1)
+
+        # 2. Fallback: Yahoo .info dict if quarterly_income_stmt still missed Rev or EPS
+        if rev_pct is None or eps_pct is None:
+            try:
+                info = t.info or {}
+                if rev_pct is None:
+                    rg = info.get("revenueGrowth")
+                    if rg is not None and not pd.isna(rg):
+                        rev_pct = round(float(rg) * 100.0, 1)
+                if eps_pct is None:
+                    for key in ("earningsQuarterlyGrowth", "earningsGrowth"):
+                        eg = info.get(key)
+                        if eg is not None and not pd.isna(eg):
+                            eps_pct = round(float(eg) * 100.0, 1)
+                            break
+            except Exception:
+                pass
 
         has_rev_growth = rev_pct is not None and rev_pct > 0.0
         has_eps_growth = eps_pct is not None and eps_pct >= 10.0
+
+        # Flag potential M&A or GAAP distortion (e.g., high reported rev jump with missing/negative EPS)
+        if rev_pct is not None and rev_pct >= 60.0 and (eps_pct is None or eps_pct < 0.0):
+            growth_quality = "⚠️ M&A / GAAP CHECK"
+        else:
+            growth_quality = "OK"
 
         if rev_pct is None and eps_pct is None:
             return {
                 "Mkt_Cap_B": round(mkt_cap / 1e9, 1) if mkt_cap else None,
                 "Rev_YoY_Pct": None,
                 "EPS_YoY_Pct": None,
+                "Growth_Quality": growth_quality,
                 "RSI_Status": rsi_status,
             }
 
         if not (has_rev_growth or has_eps_growth):
             return None
+
+        return {
+            "Mkt_Cap_B": round(mkt_cap / 1e9, 1) if mkt_cap else None,
+            "Rev_YoY_Pct": round(float(rev_pct), 1) if rev_pct is not None else None,
+            "EPS_YoY_Pct": round(float(eps_pct), 1) if eps_pct is not None else None,
+            "Growth_Quality": growth_quality,
+            "RSI_Status": rsi_status,
+        }
+    except Exception:
+        return None
 
         return {
             "Mkt_Cap_B": round(mkt_cap / 1e9, 1) if mkt_cap else None,
