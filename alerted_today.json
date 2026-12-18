@@ -1,10 +1,8 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "sent": [
-    "ANET_APPROACHING",
-    "A_APPROACHING",
-    "CSCO_APPROACHING",
+    "CCL_APPROACHING",
     "CSCO_BREAKOUT",
-    "WAT_APPROACHING"
+    "PANW_BREAKOUT"
   ]
 }
