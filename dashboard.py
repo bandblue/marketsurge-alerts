@@ -655,9 +655,19 @@ with tab_canslim:
     st.sidebar.header("CAN SLIM Screener Filters")
     min_rs = st.sidebar.slider("Minimum RS Rating", 1, 99, 85)
     blue_dot_only = st.sidebar.checkbox("🔵 Blue Dot Only (RS Line at 52W High)", value=False)
-    bullish_macd_only = st.sidebar.checkbox("🟢 Bullish MACD Only", value=False)
+    macd_filter = st.sidebar.multiselect(
+        "MACD Signal",
+        ["Bullish", "Turning Up", "Bearish"],
+        default=["Bullish", "Turning Up", "Bearish"],
+    )
     stage2_only = st.sidebar.checkbox("Stage 2 Uptrend Only (Price > 50SMA > 200SMA)", value=True)
     acc_filter = st.sidebar.multiselect("Acc/Dist Grade", ["A", "B", "C", "D", "E"], default=["A", "B", "C"])
+
+    # --- Actionable Setup Filters ---
+    bases_only = st.sidebar.checkbox("Real Bases Only (Drop Extended)", value=False)
+    max_pivot_dist = st.sidebar.slider("Max % Below Pivot", 0.0, 20.0, 20.0, step=0.5)
+    min_eps_yoy = st.sidebar.number_input("Min EPS YoY % (-100 = ignore)", value=-100.0, step=5.0)
+    min_sales_yoy = st.sidebar.number_input("Min Sales YoY % (-100 = ignore)", value=-100.0, step=5.0)
 
     if df_all.empty or df_setups.empty:
         st.warning("No CAN SLIM scan files found yet. Click **Pull Latest Watchlists from GitHub** in the sidebar.")
@@ -670,14 +680,26 @@ with tab_canslim:
             filtered_df = filtered_df[filtered_df["Stage2_Trend"] == True]
         if blue_dot_only and "Blue_Dot" in filtered_df.columns:
             filtered_df = filtered_df[filtered_df["Blue_Dot"] == True]
-        if bullish_macd_only and "MACD_Signal" in filtered_df.columns:
-            filtered_df = filtered_df[filtered_df["MACD_Signal"].str.contains("Bullish", na=False)]
 
         display_setups = df_setups.copy()
+        if "RS_Rating" in display_setups.columns:
+            display_setups = display_setups[display_setups["RS_Rating"] >= min_rs]
+        if "Acc_Dist" in display_setups.columns and acc_filter:
+            display_setups = display_setups[display_setups["Acc_Dist"].isin(acc_filter)]
         if blue_dot_only and "Blue_Dot" in display_setups.columns:
             display_setups = display_setups[display_setups["Blue_Dot"] == "🔵 YES"]
-        if bullish_macd_only and "MACD_Signal" in display_setups.columns:
-            display_setups = display_setups[display_setups["MACD_Signal"].str.contains("Bullish", na=False)]
+        if macd_filter and "MACD_Signal" in display_setups.columns:
+            pattern_str = "|".join(macd_filter)
+            display_setups = display_setups[display_setups["MACD_Signal"].astype(str).str.contains(pattern_str, na=False)]
+        if bases_only and "Pattern" in display_setups.columns:
+            display_setups = display_setups[~display_setups["Pattern"].astype(str).str.contains("Extended", na=False)]
+        if max_pivot_dist < 20.0 and "Pct_From_Pivot" in display_setups.columns:
+            display_setups = display_setups[pd.to_numeric(display_setups["Pct_From_Pivot"], errors="coerce") >= -max_pivot_dist]
+        if min_eps_yoy > -100.0 and "EPS_YoY_Pct" in display_setups.columns:
+            display_setups = display_setups[pd.to_numeric(display_setups["EPS_YoY_Pct"], errors="coerce") >= min_eps_yoy]
+        if min_sales_yoy > -100.0 and "Sales_YoY_Pct" in display_setups.columns:
+            display_setups = display_setups[pd.to_numeric(display_setups["Sales_YoY_Pct"], errors="coerce") >= min_sales_yoy]
+
         display_setups = display_setups.reset_index(drop=True)
 
         st.subheader("🎯 Actionable Base Setups (Stage 2 + RS ≥ 85 + ATR% ≥ 1.2%) *(Click any row to filter chart below)*")
@@ -939,6 +961,9 @@ with tab_canslim:
 # ------------------------------------------------------------------------------
 # TAB 3: HIGHER HIGHS & HIGHER LOWS (CLICK-TO-CHART + BROAD-MARKET TABLE)
 # ------------------------------------------------------------------------------
+# ------------------------------------------------------------------------------
+# TAB 3: HIGHER HIGHS & HIGHER LOWS (CLICK-TO-CHART + BROAD-MARKET TABLE)
+# ------------------------------------------------------------------------------
 with tab_hh_hl:
     st.subheader("📈 Broad-Market Higher Highs & Higher Lows (`marketsurge_hh_hl_setups.csv`)")
     if df_hh_hl.empty:
@@ -955,13 +980,40 @@ with tab_hh_hl:
             ],
             horizontal=True,
         )
+
+        # --- HH/HL Filter Row ---
+        f_col1, f_col2, f_col3 = st.columns(3)
+        with f_col1:
+            min_hh_score = st.slider("Min Breakout Score", 0, 100, 0, key="hh_min_score")
+        with f_col2:
+            max_swing_dist = st.slider("Max % Below Swing High", 0.0, 20.0, 20.0, step=0.5, key="hh_max_dist")
+        with f_col3:
+            hh_trend_filter = st.multiselect(
+                "Trend Status",
+                ["🔥 HEATING UP", "🆕 NEW", "➡️ STEADY", "❄️ COOLING"],
+                default=["🔥 HEATING UP", "🆕 NEW", "➡️ STEADY", "❄️ COOLING"],
+                key="hh_trend_filter",
+            )
+
         disp_hh = df_hh_hl.copy()
         if "Index" not in disp_hh.columns and not df_all.empty and "Index" in df_all.columns:
             disp_hh["Index"] = disp_hh["Ticker"].map(dict(zip(df_all["Ticker"], df_all["Index"]))).fillna("—")
         pcols = ["Ticker", "Company", "Index", "Breakout_Score", "Setup_Stage", "Swing_Pivot", "Pct_To_Swing_High", "Stop_Loss", "Vol_5D_vs_50D", "Trend_Status", "Streak_Days", "Days_On_List", "Score_Delta_5D", "Chg_Since_First", "First_Seen_Date"]
         disp_hh = disp_hh[[c for c in pcols if c in disp_hh.columns] + [c for c in disp_hh.columns if c not in pcols]]
+
+        # Apply Setup Type radio filter
         if hh_filter != "All Setups" and "Setup_Type" in disp_hh.columns:
             disp_hh = disp_hh[disp_hh["Setup_Type"] == hh_filter]
+        # Apply Min Breakout Score filter
+        if min_hh_score > 0 and "Breakout_Score" in disp_hh.columns:
+            disp_hh = disp_hh[pd.to_numeric(disp_hh["Breakout_Score"], errors="coerce") >= min_hh_score]
+        # Apply Max % Below Swing High filter
+        if max_swing_dist < 20.0 and "Pct_To_Swing_High" in disp_hh.columns:
+            disp_hh = disp_hh[pd.to_numeric(disp_hh["Pct_To_Swing_High"], errors="coerce").abs()<= max_swing_dist]
+        # Apply Trend Status filter
+        if hh_trend_filter and "Trend_Status" in disp_hh.columns:
+            disp_hh = disp_hh[disp_hh["Trend_Status"].isin(hh_trend_filter)]
+
         disp_hh = disp_hh.reset_index(drop=True)
 
         st.caption("Click the selection box on the left of any row to update the chart below.")
@@ -985,10 +1037,10 @@ with tab_hh_hl:
             width="stretch",
         )
         hh_exp2.text_input(
-            "Copy & paste HH/HL tickers into Fidelity Watch List:",
-            value=", ".join(disp_hh["Ticker"].tolist()),
-            key="hh_copy_tickers",
-        )
+    "Copy & paste HH/HL tickers into Fidelity Watch List:",
+    value=", ".join(disp_hh["Ticker"].tolist()),
+    key=f"hh_copy_tickers_{len(disp_hh)}_{min_hh_score}_{max_swing_dist}",
+)
 
         if not disp_hh.empty and "Ticker" in disp_hh.columns:
             st.divider()
