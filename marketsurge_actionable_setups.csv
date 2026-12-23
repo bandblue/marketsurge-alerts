@@ -1,45 +1,45 @@
-Ticker,Company,RS_Rating,Blue_Dot,MACD_Signal,Acc_Dist,ATR_Pct,Vol_vs_50D_Pct,EPS_YoY_Pct,Sales_YoY_Pct,Pattern,Price,Pivot_Buy,Pct_From_Pivot,Buy_Zone_Max,Stop_Loss_7.5Pct
-MRNA,Moderna,99,—,🟡 Turning Up,B,7.75,-69.6,174.5,29.2,Extended / No Base,249.66,282.5,-11.62,296.62,261.31
-SN,SharkNinja,98,—,🔴 Bearish,A,3.92,-41.6,79.7,21.2,Extended / No Base,242.01,269.33,-10.14,282.8,249.13
-OKTA,"Okta, Inc.",98,🔵 YES,🟢 Bullish Cross,A,6.33,-75.5,179.2,12.4,Extended / No Base,230.93,244.99,-5.74,257.24,226.62
-FTNT,Fortinet,98,🔵 YES,🟢 Bullish,B,4.8,-66.3,38.7,20.5,Extended / No Base,197.85,200.85,-1.49,210.89,185.79
-PANW,Palo Alto Networks,98,🔵 YES,🟢 Bullish,B,4.85,-70.5,21.3,39.2,Extended / No Base,495.74,503.5,-1.54,528.68,465.74
-HUM,Humana,97,—,🟢 Bullish,C,4.03,-63.8,-16.7,26.1,Cup / Handle Base (Vol Dry-Up),434.35,462.87,-6.16,486.01,428.15
-P,Everpure,96,—,🟢 Bullish,A,5.64,-74.8,81.2,51.4,Extended / No Base,138.26,157.57,-12.25,165.45,145.75
-CRWD,CrowdStrike,96,—,🟢 Bullish Cross,C,5.73,-72.1,166.7,28.3,Extended / No Base,256.55,286.99,-10.61,301.34,265.47
-CSCO,Cisco,95,🔵 YES,🟢 Bullish,A,3.58,-70.1,58.3,24.4,Cup / Handle Base,131.48,132.39,-0.69,139.01,122.46
-BIIB,Biogen,95,—,🔴 Bearish,B,3.13,-75.8,-104.4,10.6,Extended / No Base,300.99,310.84,-3.17,326.38,287.53
-ROIV,Roivant Sciences,95,—,🟡 Turning Up,D,3.46,-72.5,-58.8,2135.6,Cup / Handle Base,43.08,47.64,-9.57,50.02,44.07
-CRL,Charles River Laboratories,95,—,🟢 Bullish Cross,D,3.88,-74.7,523.6,-2.2,Extended / No Base,351.66,379.63,-7.37,398.61,351.16
-CBOE,Cboe Global Markets,94,—,🟡 Turning Up,A,2.89,-81.6,43.2,19.0,Extended / No Base,371.29,391.37,-5.13,410.94,362.02
-LNG,Cheniere Energy,93,—,🟡 Turning Up,A,2.72,-78.0,18.9,39.0,Cup / Handle Base,310.17,329.99,-6.01,346.49,305.24
-TXN,Texas Instruments,93,—,🟢 Bullish,B,4.69,-88.4,77.0,27.7,Cup / Handle Base (Vol Dry-Up),291.33,317.2,-8.16,333.06,293.41
-MSI,Motorola Solutions,92,—,🟡 Turning Up,A,2.05,-86.2,-8.1,12.2,Cup / Handle Base (Vol Dry-Up),565.4,573.13,-1.35,601.79,530.15
-ANET,Arista Networks,92,🔵 YES,🟢 Bullish,B,4.93,-64.8,82.1,58.5,Extended / No Base,230.38,232.39,-0.86,244.01,214.96
-NUE,Nucor,92,—,🟢 Bullish Cross,C,3.4,-72.3,120.5,32.0,Cup / Handle Base,273.83,287.7,-4.82,302.09,266.12
-TRGP,Targa Resources,92,—,🟢 Bullish Cross,C,2.81,-72.7,38.2,34.9,Cup / Handle Base (Vol Dry-Up),312.79,316.71,-1.24,332.55,292.96
-GEN,Gen Digital,92,—,🟡 Turning Up,D,3.27,-86.0,128.6,12.2,Extended / No Base,32.38,33.07,-2.09,34.72,30.59
-LH,Labcorp,91,—,🔴 Bearish,A,1.86,-72.6,3.2,6.9,Cup / Handle Base (Vol Dry-Up),379.22,388.81,-2.47,408.25,359.65
-REGN,Regeneron Pharmaceuticals,91,—,🟡 Turning Up,A,2.45,-79.9,35.5,36.3,Extended / No Base,1041.23,1068.0,-2.51,1121.4,987.9
-VTRS,Viatris,91,—,🟡 Turning Up,B,2.85,-58.9,-154.5,-0.3,Cup / Handle Base,19.67,21.07,-6.64,22.12,19.49
-CDW,CDW Corporation,91,—,🟢 Bullish Cross,B,3.99,-85.0,11.3,17.7,Extended / No Base,183.21,191.35,-4.25,200.92,177.0
-CPAY,Corpay,90,—,🟢 Bullish Cross,B,2.98,-69.8,44.8,17.9,Cup / Handle Base,464.98,479.53,-3.03,503.51,443.57
-DGX,Quest Diagnostics,90,—,🟡 Turning Up,B,1.98,-85.6,28.7,10.0,Cup / Handle Base (Vol Dry-Up),269.57,274.88,-1.93,288.62,254.26
-RVTY,Revvity,90,—,🟢 Bullish,B,3.25,-86.0,40.0,4.3,Extended / No Base,157.54,171.74,-8.27,180.33,158.86
-CAH,Cardinal Health,89,—,🟡 Turning Up,A,2.13,-74.7,26.6,5.5,Cup / Handle Base,278.31,286.29,-2.79,300.6,264.82
-MCK,McKesson,89,—,🟡 Turning Up,B,2.21,-76.3,17.0,7.6,Cup / Handle Base (Vol Dry-Up),1087.62,1120.52,-2.94,1176.55,1036.48
-AMGN,Amgen,89,—,🟡 Turning Up,C,2.3,-81.2,19.4,8.5,Cup / Handle Base,473.33,488.53,-3.11,512.96,451.89
-FFIV,"F5, Inc.",89,—,🟢 Bullish,C,4.86,-77.7,11.4,13.3,Extended / No Base,443.89,483.3,-8.15,507.46,447.05
-IDXX,Idexx Laboratories,88,—,🟡 Turning Up,A,2.4,-83.3,17.9,9.9,Cup / Handle Base (Vol Dry-Up),724.63,734.13,-1.29,770.84,679.07
-DLTR,Dollar Tree,88,—,🟡 Turning Up,A,3.65,-83.0,3.3,6.9,Cup / Handle Base (Vol Dry-Up),147.3,156.99,-6.17,164.84,145.22
-LMT,Lockheed Martin,87,—,🟡 Turning Up,B,2.42,-82.8,14.7,11.3,Cup / Handle Base (Vol Dry-Up),621.79,653.13,-4.8,685.78,604.14
-BDX,Becton Dickinson,87,—,🟡 Turning Up,C,2.23,-79.1,45.3,5.4,Cup / Handle Base (Vol Dry-Up),209.5,221.66,-5.49,232.75,205.04
-ABNB,Airbnb,87,—,🔴 Bearish,C,2.98,-73.9,43.0,18.9,Cup / Handle Base,183.25,197.87,-7.39,207.76,183.03
-URI,United Rentals,87,—,🟢 Bullish Cross,C,3.9,-85.2,35.4,15.7,Cup / Handle Base (Vol Dry-Up),1121.88,1200.02,-6.51,1260.02,1110.02
-VRSN,Verisign,86,—,🟢 Bullish Cross,A,2.45,-83.8,3.5,5.7,Cup / Handle Base (Vol Dry-Up),338.28,343.88,-1.63,361.07,318.09
-DIS,Walt Disney Company (The),86,—,🟡 Turning Up,A,2.21,-46.1,106.8,6.8,Cup / Handle Base,134.88,135.43,-0.41,142.21,125.28
-CCI,Crown Castle,86,—,🟢 Bullish,B,2.52,-79.0,-9.5,-7.2,Cup / Handle Base (Vol Dry-Up),90.58,92.34,-1.91,96.96,85.41
-CCL,Carnival Corporation,85,—,🟢 Bullish Cross,B,3.53,-63.0,5.3,3.5,Cup / Handle Base,30.35,31.77,-4.47,33.36,29.39
-WELL,Welltower,85,—,🟢 Bullish Cross,B,2.04,-67.7,31.7,38.4,Cup / Handle Base,261.95,262.53,-0.22,275.66,242.84
-BAX,Baxter International,85,—,🟡 Turning Up,C,2.98,-60.5,733.3,5.0,Extended / No Base,26.35,27.58,-4.46,28.96,25.51
-HPQ,HP Inc.,85,—,🟢 Bullish Cross,C,4.22,-51.1,0.0,9.3,Extended / No Base,31.92,33.93,-5.92,35.63,31.38
+Ticker,Company,Alert_Status,RS_Rating,Blue_Dot,MACD_Signal,Acc_Dist,ATR_Pct,Vol_vs_50D_Pct,EPS_YoY_Pct,Sales_YoY_Pct,Pattern,Price,Pivot_Buy,Pct_From_Pivot,Buy_Zone_Max,Stop_Loss_7.5Pct
+MRNA,Moderna,⏳ Watching,99,—,🟡 Turning Up,B,7.75,-69.6,174.5,29.2,Extended / No Base,249.66,282.5,-11.62,296.62,261.31
+SN,SharkNinja,⏳ Watching,98,—,🔴 Bearish,A,3.92,-41.6,79.7,21.2,Extended / No Base,242.01,269.33,-10.14,282.8,249.13
+OKTA,"Okta, Inc.",⏳ Watching,98,🔵 YES,🟢 Bullish Cross,A,6.33,-75.5,179.2,12.4,Extended / No Base,230.93,244.99,-5.74,257.24,226.62
+FTNT,Fortinet,⏳ Watching,98,🔵 YES,🟢 Bullish,B,4.8,-66.3,38.7,20.5,Extended / No Base,197.85,200.85,-1.49,210.89,185.79
+PANW,Palo Alto Networks,⏳ Watching,98,🔵 YES,🟢 Bullish,B,4.85,-70.5,21.3,39.2,Extended / No Base,495.74,503.5,-1.54,528.68,465.74
+HUM,Humana,⏳ Watching,97,—,🟢 Bullish,C,4.03,-63.8,-16.7,26.1,Cup / Handle Base (Vol Dry-Up),434.35,462.87,-6.16,486.01,428.15
+P,Everpure,⏳ Watching,96,—,🟢 Bullish,A,5.64,-74.8,81.2,51.4,Extended / No Base,138.26,157.57,-12.25,165.45,145.75
+CRWD,CrowdStrike,⏳ Watching,96,—,🟢 Bullish Cross,C,5.73,-72.1,166.7,28.3,Extended / No Base,256.55,286.99,-10.61,301.34,265.47
+CSCO,Cisco,⏳ Watching,95,🔵 YES,🟢 Bullish,A,3.58,-70.1,58.3,24.4,Cup / Handle Base,131.48,132.39,-0.69,139.01,122.46
+BIIB,Biogen,⏳ Watching,95,—,🔴 Bearish,B,3.13,-75.8,-104.4,10.6,Extended / No Base,300.99,310.84,-3.17,326.38,287.53
+ROIV,Roivant Sciences,⏳ Watching,95,—,🟡 Turning Up,D,3.46,-72.5,-58.8,2135.6,Cup / Handle Base,43.08,47.64,-9.57,50.02,44.07
+CRL,Charles River Laboratories,⏳ Watching,95,—,🟢 Bullish Cross,D,3.88,-74.7,523.6,-2.2,Extended / No Base,351.66,379.63,-7.37,398.61,351.16
+CBOE,Cboe Global Markets,⏳ Watching,94,—,🟡 Turning Up,A,2.89,-81.6,43.2,19.0,Extended / No Base,371.29,391.37,-5.13,410.94,362.02
+LNG,Cheniere Energy,⏳ Watching,93,—,🟡 Turning Up,A,2.72,-78.0,18.9,39.0,Cup / Handle Base,310.17,329.99,-6.01,346.49,305.24
+TXN,Texas Instruments,⏳ Watching,93,—,🟢 Bullish,B,4.69,-88.4,77.0,27.7,Cup / Handle Base (Vol Dry-Up),291.33,317.2,-8.16,333.06,293.41
+MSI,Motorola Solutions,⏳ Watching,92,—,🟡 Turning Up,A,2.05,-86.2,-8.1,12.2,Cup / Handle Base (Vol Dry-Up),565.4,573.13,-1.35,601.79,530.15
+ANET,Arista Networks,🚀 TIER 2: BREAKOUT,92,🔵 YES,🟢 Bullish,B,4.93,-64.8,82.1,58.5,Extended / No Base,230.38,232.39,-0.86,244.01,214.96
+NUE,Nucor,⏳ Watching,92,—,🟢 Bullish Cross,C,3.4,-72.3,120.5,32.0,Cup / Handle Base,273.83,287.7,-4.82,302.09,266.12
+TRGP,Targa Resources,⏳ Watching,92,—,🟢 Bullish Cross,C,2.81,-72.7,38.2,34.9,Cup / Handle Base (Vol Dry-Up),312.79,316.71,-1.24,332.55,292.96
+GEN,Gen Digital,⏳ Watching,92,—,🟡 Turning Up,D,3.27,-86.0,128.6,12.2,Extended / No Base,32.38,33.07,-2.09,34.72,30.59
+LH,Labcorp,⏳ Watching,91,—,🔴 Bearish,A,1.86,-72.6,3.2,6.9,Cup / Handle Base (Vol Dry-Up),379.22,388.81,-2.47,408.25,359.65
+REGN,Regeneron Pharmaceuticals,⏳ Watching,91,—,🟡 Turning Up,A,2.45,-79.9,35.5,36.3,Extended / No Base,1041.23,1068.0,-2.51,1121.4,987.9
+VTRS,Viatris,⏳ Watching,91,—,🟡 Turning Up,B,2.85,-58.9,-154.5,-0.3,Cup / Handle Base,19.67,21.07,-6.64,22.12,19.49
+CDW,CDW Corporation,⏳ Watching,91,—,🟢 Bullish Cross,B,3.99,-85.0,11.3,17.7,Extended / No Base,183.21,191.35,-4.25,200.92,177.0
+CPAY,Corpay,⏳ Watching,90,—,🟢 Bullish Cross,B,2.98,-69.8,44.8,17.9,Cup / Handle Base,464.98,479.53,-3.03,503.51,443.57
+DGX,Quest Diagnostics,⏳ Watching,90,—,🟡 Turning Up,B,1.98,-85.6,28.7,10.0,Cup / Handle Base (Vol Dry-Up),269.57,274.88,-1.93,288.62,254.26
+RVTY,Revvity,⏳ Watching,90,—,🟢 Bullish,B,3.25,-86.0,40.0,4.3,Extended / No Base,157.54,171.74,-8.27,180.33,158.86
+CAH,Cardinal Health,⏳ Watching,89,—,🟡 Turning Up,A,2.13,-74.7,26.6,5.5,Cup / Handle Base,278.31,286.29,-2.79,300.6,264.82
+MCK,McKesson,⏳ Watching,89,—,🟡 Turning Up,B,2.21,-76.3,17.0,7.6,Cup / Handle Base (Vol Dry-Up),1087.62,1120.52,-2.94,1176.55,1036.48
+AMGN,Amgen,⏳ Watching,89,—,🟡 Turning Up,C,2.3,-81.2,19.4,8.5,Cup / Handle Base,473.33,488.53,-3.11,512.96,451.89
+FFIV,"F5, Inc.",⏳ Watching,89,—,🟢 Bullish,C,4.86,-77.7,11.4,13.3,Extended / No Base,443.89,483.3,-8.15,507.46,447.05
+IDXX,Idexx Laboratories,⏳ Watching,88,—,🟡 Turning Up,A,2.4,-83.3,17.9,9.9,Cup / Handle Base (Vol Dry-Up),724.63,734.13,-1.29,770.84,679.07
+DLTR,Dollar Tree,⏳ Watching,88,—,🟡 Turning Up,A,3.65,-83.0,3.3,6.9,Cup / Handle Base (Vol Dry-Up),147.3,156.99,-6.17,164.84,145.22
+LMT,Lockheed Martin,⏳ Watching,87,—,🟡 Turning Up,B,2.42,-82.8,14.7,11.3,Cup / Handle Base (Vol Dry-Up),621.79,653.13,-4.8,685.78,604.14
+BDX,Becton Dickinson,⏳ Watching,87,—,🟡 Turning Up,C,2.23,-79.1,45.3,5.4,Cup / Handle Base (Vol Dry-Up),209.5,221.66,-5.49,232.75,205.04
+ABNB,Airbnb,⏳ Watching,87,—,🔴 Bearish,C,2.98,-73.9,43.0,18.9,Cup / Handle Base,183.25,197.87,-7.39,207.76,183.03
+URI,United Rentals,⏳ Watching,87,—,🟢 Bullish Cross,C,3.9,-85.2,35.4,15.7,Cup / Handle Base (Vol Dry-Up),1121.88,1200.02,-6.51,1260.02,1110.02
+VRSN,Verisign,⏳ Watching,86,—,🟢 Bullish Cross,A,2.45,-83.8,3.5,5.7,Cup / Handle Base (Vol Dry-Up),338.28,343.88,-1.63,361.07,318.09
+DIS,Walt Disney Company (The),🚀 TIER 2: BREAKOUT,86,—,🟡 Turning Up,A,2.21,-46.1,106.8,6.8,Cup / Handle Base,134.88,135.43,-0.41,142.21,125.28
+CCI,Crown Castle,⏳ Watching,86,—,🟢 Bullish,B,2.52,-79.0,-9.5,-7.2,Cup / Handle Base (Vol Dry-Up),90.58,92.34,-1.91,96.96,85.41
+CCL,Carnival Corporation,⏳ Watching,85,—,🟢 Bullish Cross,B,3.53,-63.0,5.3,3.5,Cup / Handle Base,30.35,31.77,-4.47,33.36,29.39
+WELL,Welltower,⏳ Watching,85,—,🟢 Bullish Cross,B,2.04,-67.7,31.7,38.4,Cup / Handle Base,261.95,262.53,-0.22,275.66,242.84
+BAX,Baxter International,⏳ Watching,85,—,🟡 Turning Up,C,2.98,-60.5,733.3,5.0,Extended / No Base,26.35,27.58,-4.46,28.96,25.51
+HPQ,HP Inc.,⏳ Watching,85,—,🟢 Bullish Cross,C,4.22,-51.1,0.0,9.3,Extended / No Base,31.92,33.93,-5.92,35.63,31.38
