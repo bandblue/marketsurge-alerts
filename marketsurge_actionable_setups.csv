@@ -1,44 +1,44 @@
-Ticker,Company,RS_Rating,Blue_Dot,MACD_Signal,Acc_Dist,ATR_Pct,Vol_vs_50D_Pct,EPS_YoY_Pct,Sales_YoY_Pct,Pattern,Price,Pivot_Buy,Pct_From_Pivot,Buy_Zone_Max,Stop_Loss_7.5Pct
-MRNA,Moderna,99,—,🟡 Turning Up,B,,-33.7,174.5,29.2,Extended / No Base,245.66,282.5,-13.04,296.62,261.31
-SN,SharkNinja,98,—,🟡 Turning Up,A,,-30.7,79.7,21.2,Extended / No Base,253.36,269.33,-5.93,282.8,249.13
-OKTA,"Okta, Inc.",98,—,🟢 Bullish Cross,A,,-46.1,179.2,12.4,Extended / No Base,224.23,244.99,-8.47,257.24,226.62
-PANW,Palo Alto Networks,98,🔵 YES,🟢 Bullish,B,,-3.3,21.3,39.2,Extended / No Base,493.26,503.5,-2.03,528.68,465.74
-FTNT,Fortinet,97,🔵 YES,🟢 Bullish,B,,-11.4,38.7,20.5,Extended / No Base,195.13,197.13,-1.01,206.99,182.35
-HUM,Humana,97,—,🟢 Bullish,C,,-48.7,-16.7,26.1,Extended / No Base,439.91,462.87,-4.96,486.01,428.15
-P,Everpure,96,—,🟢 Bullish,A,,-22.4,81.2,51.4,Extended / No Base,137.17,157.57,-12.95,165.45,145.75
-CRWD,CrowdStrike,96,—,🟢 Bullish Cross,C,,-11.8,166.7,28.3,Extended / No Base,256.12,286.99,-10.76,301.34,265.47
-CSCO,Cisco,95,🔵 YES,🟢 Bullish,A,,39.4,58.3,24.4,Extended / No Base,131.5,132.36,-0.65,138.98,122.43
-BIIB,Biogen,95,—,🔴 Bearish,B,,-30.6,-104.4,10.6,Extended / No Base,297.38,310.84,-4.33,326.38,287.53
-CRL,Charles River Laboratories,95,—,🟢 Bullish Cross,D,,-36.4,523.6,-2.2,Extended / No Base,350.07,379.63,-7.79,398.61,351.16
-LNG,Cheniere Energy,94,—,🟡 Turning Up,A,,-3.1,18.9,39.0,Extended / No Base,315.28,329.99,-4.46,346.49,305.24
-ROIV,Roivant Sciences,94,—,🔴 Bearish,D,,-25.1,-58.8,2135.6,Extended / No Base,42.0,47.64,-11.84,50.02,44.07
-CBOE,Cboe Global Markets,93,—,🟡 Turning Up,A,,-35.5,43.2,19.0,Extended / No Base,368.13,391.37,-5.94,410.94,362.02
-ANET,Arista Networks,93,🔵 YES,🟢 Bullish,B,,-0.2,82.1,58.5,Extended / No Base,230.67,231.83,-0.5,243.42,214.44
-TXN,Texas Instruments,93,—,🟢 Bullish Cross,B,,-43.9,77.0,27.7,Extended / No Base,299.03,317.2,-5.73,333.06,293.41
-LH,Labcorp,92,—,🟡 Turning Up,B,,-21.9,3.2,6.9,Extended / No Base,380.49,388.81,-2.14,408.25,359.65
-VTRS,Viatris,92,—,🟡 Turning Up,B,,-40.6,-154.5,-0.3,Extended / No Base,19.59,21.07,-7.02,22.12,19.49
-TRGP,Targa Resources,92,—,🟢 Bullish Cross,C,,-17.0,38.2,34.9,Extended / No Base,308.51,316.71,-2.59,332.55,292.96
-MSI,Motorola Solutions,91,—,🟡 Turning Up,A,,-21.7,-8.1,12.2,Extended / No Base,560.19,573.13,-2.26,601.79,530.15
-REGN,Regeneron Pharmaceuticals,91,—,🔴 Bearish,A,,-27.4,35.5,36.3,Extended / No Base,1029.86,1068.0,-3.57,1121.4,987.9
-RVTY,Revvity,91,—,🟢 Bullish Cross,C,,-47.1,40.0,4.3,Extended / No Base,158.39,171.74,-7.77,180.33,158.86
-NUE,Nucor,91,—,🟢 Bullish Cross,C,,32.1,120.5,32.0,Extended / No Base,265.7,287.7,-7.65,302.09,266.12
-PTC,PTC Inc.,90,—,🟡 Turning Up,A,,-38.9,-50.0,-24.7,Extended / No Base,196.57,197.15,-0.29,207.01,182.36
-CDW,CDW Corporation,90,—,🟢 Bullish Cross,B,,-35.2,11.3,17.7,Extended / No Base,183.93,191.35,-3.88,200.92,177.0
-DGX,Quest Diagnostics,90,—,🔴 Bearish,C,,-29.5,28.7,10.0,Extended / No Base,268.34,274.88,-2.38,288.62,254.26
-FFIV,"F5, Inc.",90,—,🟢 Bullish,C,,-15.6,11.4,13.3,Extended / No Base,453.54,483.3,-6.16,507.46,447.05
-RCL,Royal Caribbean Group,89,—,🟡 Turning Up,B,,-25.6,12.4,8.8,Extended / No Base,318.11,345.81,-8.01,363.1,319.87
-CPAY,Corpay,89,—,🟡 Turning Up,B,,53.6,44.8,17.9,Extended / No Base,458.63,479.53,-4.36,503.51,443.57
-CCL,Carnival Corporation,89,—,🟢 Bullish Cross,B,,18.4,5.3,3.5,Extended / No Base,31.09,31.77,-2.14,33.36,29.39
-ABNB,Airbnb,89,—,🟡 Turning Up,C,,-34.7,43.0,18.9,Extended / No Base,185.18,197.87,-6.41,207.76,183.03
-AMGN,Amgen,88,—,🔴 Bearish,C,,-23.6,19.4,8.5,Extended / No Base,470.13,488.53,-3.77,512.96,451.89
-DLTR,Dollar Tree,87,—,🔴 Bearish,A,,-24.9,3.3,6.9,Extended / No Base,145.5,156.99,-7.32,164.84,145.22
-CAH,Cardinal Health,87,—,🟡 Turning Up,B,,3.2,26.6,5.5,Extended / No Base,270.18,286.29,-5.63,300.6,264.82
-GEN,Gen Digital,87,—,🟡 Turning Up,D,,-42.0,128.6,12.2,Extended / No Base,32.26,33.07,-2.45,34.72,30.59
-IDXX,Idexx Laboratories,86,—,🟡 Turning Up,A,,-28.9,17.9,9.9,Extended / No Base,719.28,734.13,-2.02,770.84,679.07
-MCK,McKesson,86,—,🟡 Turning Up,A,,6.4,17.0,7.6,Extended / No Base,1059.04,1120.52,-5.49,1176.55,1036.48
-BDX,Becton Dickinson,86,—,🟡 Turning Up,B,,-18.9,45.3,5.4,Extended / No Base,207.25,221.66,-6.5,232.75,205.04
-A,Agilent Technologies,86,—,🟢 Bullish Cross,C,,-30.0,3.9,9.6,Extended / No Base,186.86,188.99,-1.13,198.44,174.82
-VRSN,Verisign,85,—,🟡 Turning Up,A,,-42.3,3.5,5.7,Extended / No Base,332.69,343.88,-3.25,361.07,318.09
-DIS,Walt Disney Company (The),85,—,🟡 Turning Up,A,,2.4,106.8,6.8,Extended / No Base,130.73,133.35,-1.96,140.02,123.35
-GWW,W. W. Grainger,85,—,🟡 Turning Up,A,,-16.6,102.9,11.3,Extended / No Base,1421.31,1518.78,-6.42,1594.72,1404.87
-LMT,Lockheed Martin,85,—,🟡 Turning Up,C,,-35.6,14.7,11.3,Extended / No Base,609.81,653.13,-6.63,685.78,604.14
+Ticker,Company,Alert_Status,RS_Rating,Blue_Dot,MACD_Signal,Acc_Dist,ATR_Pct,Vol_vs_50D_Pct,EPS_YoY_Pct,Sales_YoY_Pct,Pattern,Price,Pivot_Buy,Pct_From_Pivot,Buy_Zone_Max,Stop_Loss_7.5Pct
+MRNA,Moderna,⏳ Watching,99,—,🟡 Turning Up,B,,-33.7,174.5,29.2,Extended / No Base,245.66,282.5,-13.04,296.62,261.31
+SN,SharkNinja,⏳ Watching,98,—,🟡 Turning Up,A,,-30.7,79.7,21.2,Extended / No Base,253.36,269.33,-5.93,282.8,249.13
+OKTA,"Okta, Inc.",⏳ Watching,98,—,🟢 Bullish Cross,A,,-46.1,179.2,12.4,Extended / No Base,224.23,244.99,-8.47,257.24,226.62
+PANW,Palo Alto Networks,⏳ Watching,98,🔵 YES,🟢 Bullish,B,,-3.3,21.3,39.2,Extended / No Base,493.26,503.5,-2.03,528.68,465.74
+FTNT,Fortinet,⏳ Watching,97,🔵 YES,🟢 Bullish,B,,-11.4,38.7,20.5,Extended / No Base,195.13,197.13,-1.01,206.99,182.35
+HUM,Humana,⏳ Watching,97,—,🟢 Bullish,C,,-48.7,-16.7,26.1,Extended / No Base,439.91,462.87,-4.96,486.01,428.15
+P,Everpure,⏳ Watching,96,—,🟢 Bullish,A,,-22.4,81.2,51.4,Extended / No Base,137.17,157.57,-12.95,165.45,145.75
+CRWD,CrowdStrike,⏳ Watching,96,—,🟢 Bullish Cross,C,,-11.8,166.7,28.3,Extended / No Base,256.12,286.99,-10.76,301.34,265.47
+CSCO,Cisco,⏳ Watching,95,🔵 YES,🟢 Bullish,A,,39.4,58.3,24.4,Extended / No Base,131.5,132.36,-0.65,138.98,122.43
+BIIB,Biogen,⏳ Watching,95,—,🔴 Bearish,B,,-30.6,-104.4,10.6,Extended / No Base,297.38,310.84,-4.33,326.38,287.53
+CRL,Charles River Laboratories,⏳ Watching,95,—,🟢 Bullish Cross,D,,-36.4,523.6,-2.2,Extended / No Base,350.07,379.63,-7.79,398.61,351.16
+LNG,Cheniere Energy,⏳ Watching,94,—,🟡 Turning Up,A,,-3.1,18.9,39.0,Extended / No Base,315.28,329.99,-4.46,346.49,305.24
+ROIV,Roivant Sciences,⏳ Watching,94,—,🔴 Bearish,D,,-25.1,-58.8,2135.6,Extended / No Base,42.0,47.64,-11.84,50.02,44.07
+CBOE,Cboe Global Markets,⏳ Watching,93,—,🟡 Turning Up,A,,-35.5,43.2,19.0,Extended / No Base,368.13,391.37,-5.94,410.94,362.02
+ANET,Arista Networks,⏳ Watching,93,🔵 YES,🟢 Bullish,B,,-0.2,82.1,58.5,Extended / No Base,230.67,231.83,-0.5,243.42,214.44
+TXN,Texas Instruments,⏳ Watching,93,—,🟢 Bullish Cross,B,,-43.9,77.0,27.7,Extended / No Base,299.03,317.2,-5.73,333.06,293.41
+LH,Labcorp,⏳ Watching,92,—,🟡 Turning Up,B,,-21.9,3.2,6.9,Extended / No Base,380.49,388.81,-2.14,408.25,359.65
+VTRS,Viatris,⏳ Watching,92,—,🟡 Turning Up,B,,-40.6,-154.5,-0.3,Extended / No Base,19.59,21.07,-7.02,22.12,19.49
+TRGP,Targa Resources,⏳ Watching,92,—,🟢 Bullish Cross,C,,-17.0,38.2,34.9,Extended / No Base,308.51,316.71,-2.59,332.55,292.96
+MSI,Motorola Solutions,⏳ Watching,91,—,🟡 Turning Up,A,,-21.7,-8.1,12.2,Extended / No Base,560.19,573.13,-2.26,601.79,530.15
+REGN,Regeneron Pharmaceuticals,⏳ Watching,91,—,🔴 Bearish,A,,-27.4,35.5,36.3,Extended / No Base,1029.86,1068.0,-3.57,1121.4,987.9
+RVTY,Revvity,⏳ Watching,91,—,🟢 Bullish Cross,C,,-47.1,40.0,4.3,Extended / No Base,158.39,171.74,-7.77,180.33,158.86
+NUE,Nucor,⏳ Watching,91,—,🟢 Bullish Cross,C,,32.1,120.5,32.0,Extended / No Base,265.7,287.7,-7.65,302.09,266.12
+PTC,PTC Inc.,⏳ Watching,90,—,🟡 Turning Up,A,,-38.9,-50.0,-24.7,Extended / No Base,196.57,197.15,-0.29,207.01,182.36
+CDW,CDW Corporation,⏳ Watching,90,—,🟢 Bullish Cross,B,,-35.2,11.3,17.7,Extended / No Base,183.93,191.35,-3.88,200.92,177.0
+DGX,Quest Diagnostics,⏳ Watching,90,—,🔴 Bearish,C,,-29.5,28.7,10.0,Extended / No Base,268.34,274.88,-2.38,288.62,254.26
+FFIV,"F5, Inc.",⏳ Watching,90,—,🟢 Bullish,C,,-15.6,11.4,13.3,Extended / No Base,453.54,483.3,-6.16,507.46,447.05
+RCL,Royal Caribbean Group,⏳ Watching,89,—,🟡 Turning Up,B,,-25.6,12.4,8.8,Extended / No Base,318.11,345.81,-8.01,363.1,319.87
+CPAY,Corpay,⏳ Watching,89,—,🟡 Turning Up,B,,53.6,44.8,17.9,Extended / No Base,458.63,479.53,-4.36,503.51,443.57
+CCL,Carnival Corporation,⏳ Watching,89,—,🟢 Bullish Cross,B,,18.4,5.3,3.5,Extended / No Base,31.09,31.77,-2.14,33.36,29.39
+ABNB,Airbnb,⏳ Watching,89,—,🟡 Turning Up,C,,-34.7,43.0,18.9,Extended / No Base,185.18,197.87,-6.41,207.76,183.03
+AMGN,Amgen,⏳ Watching,88,—,🔴 Bearish,C,,-23.6,19.4,8.5,Extended / No Base,470.13,488.53,-3.77,512.96,451.89
+DLTR,Dollar Tree,⏳ Watching,87,—,🔴 Bearish,A,,-24.9,3.3,6.9,Extended / No Base,145.5,156.99,-7.32,164.84,145.22
+CAH,Cardinal Health,⏳ Watching,87,—,🟡 Turning Up,B,,3.2,26.6,5.5,Extended / No Base,270.18,286.29,-5.63,300.6,264.82
+GEN,Gen Digital,⏳ Watching,87,—,🟡 Turning Up,D,,-42.0,128.6,12.2,Extended / No Base,32.26,33.07,-2.45,34.72,30.59
+IDXX,Idexx Laboratories,⏳ Watching,86,—,🟡 Turning Up,A,,-28.9,17.9,9.9,Extended / No Base,719.28,734.13,-2.02,770.84,679.07
+MCK,McKesson,⏳ Watching,86,—,🟡 Turning Up,A,,6.4,17.0,7.6,Extended / No Base,1059.04,1120.52,-5.49,1176.55,1036.48
+BDX,Becton Dickinson,⏳ Watching,86,—,🟡 Turning Up,B,,-18.9,45.3,5.4,Extended / No Base,207.25,221.66,-6.5,232.75,205.04
+A,Agilent Technologies,⏳ Watching,86,—,🟢 Bullish Cross,C,,-30.0,3.9,9.6,Extended / No Base,186.86,188.99,-1.13,198.44,174.82
+VRSN,Verisign,⏳ Watching,85,—,🟡 Turning Up,A,,-42.3,3.5,5.7,Extended / No Base,332.69,343.88,-3.25,361.07,318.09
+DIS,Walt Disney Company (The),⏳ Watching,85,—,🟡 Turning Up,A,,2.4,106.8,6.8,Extended / No Base,130.73,133.35,-1.96,140.02,123.35
+GWW,W. W. Grainger,⏳ Watching,85,—,🟡 Turning Up,A,,-16.6,102.9,11.3,Extended / No Base,1421.31,1518.78,-6.42,1594.72,1404.87
+LMT,Lockheed Martin,⏳ Watching,85,—,🟡 Turning Up,C,,-35.6,14.7,11.3,Extended / No Base,609.81,653.13,-6.63,685.78,604.14
