@@ -2,7 +2,7 @@ Ticker,Company,Alert_Status,RS_Rating,Blue_Dot,MACD_Signal,Acc_Dist,ATR_Pct,Vol_
 MRNA,Moderna,⏳ Watching,99,—,🟢 Bullish Cross,A,7.55,-55.4,174.5,29.2,Extended / No Base,252.12,282.5,-10.75,296.62,261.31
 SN,SharkNinja,⏳ Watching,98,—,🟡 Turning Up,A,4.08,-6.2,79.7,21.2,Extended / No Base,244.66,269.33,-9.16,282.8,249.13
 OKTA,"Okta, Inc.",⏳ Watching,98,🔵 YES,🟢 Bullish,A,6.09,-55.3,179.2,12.4,Extended / No Base,231.07,244.99,-5.68,257.24,226.62
-FTNT,Fortinet,⏳ Watching,98,🔵 YES,🟢 Bullish,B,4.58,-44.8,38.7,20.5,Extended / No Base,199.41,200.85,-0.72,210.89,185.79
+FTNT,Fortinet,🚀 TIER 2: BREAKOUT,98,🔵 YES,🟢 Bullish,B,4.58,-44.8,38.7,20.5,Extended / No Base,199.41,200.85,-0.72,210.89,185.79
 PANW,Palo Alto Networks,🚀 TIER 2: BREAKOUT,98,🔵 YES,🟢 Bullish,B,4.68,-46.0,21.3,39.2,Extended / No Base,496.6,503.5,-1.37,528.68,465.74
 P,Everpure,⏳ Watching,97,—,🟢 Bullish,A,5.54,-42.8,81.2,51.4,Extended / No Base,139.19,157.57,-11.66,165.45,145.75
 HUM,Humana,⏳ Watching,97,—,🟢 Bullish,C,4.03,-37.1,-16.7,26.1,Cup / Handle Base (Vol Dry-Up),434.76,462.87,-6.07,486.01,428.15
@@ -14,7 +14,7 @@ CRL,Charles River Laboratories,⏳ Watching,95,—,🟢 Bullish Cross,D,3.71,-49
 CSCO,Cisco,⏳ Watching,94,—,🟢 Bullish,A,3.46,72.9,58.3,24.4,Cup / Handle Base,131.09,132.4,-0.99,139.02,122.47
 GEN,Gen Digital,⏳ Watching,94,—,🟡 Turning Up,D,3.16,-61.5,128.6,12.2,Extended / No Base,32.23,33.07,-2.54,34.72,30.59
 LNG,Cheniere Energy,⏳ Watching,93,—,🟡 Turning Up,A,2.69,-10.4,18.9,39.0,Cup / Handle Base,309.48,329.99,-6.22,346.49,305.24
-ANET,Arista Networks,⏳ Watching,93,🔵 YES,🟢 Bullish,B,4.85,-42.0,82.1,58.5,Extended / No Base,231.83,232.39,-0.24,244.01,214.96
+ANET,Arista Networks,🚀 TIER 2: BREAKOUT,93,🔵 YES,🟢 Bullish,B,4.85,-42.0,82.1,58.5,Extended / No Base,231.83,232.39,-0.24,244.01,214.96
 CDW,CDW Corporation,⏳ Watching,93,—,🟢 Bullish Cross,B,3.83,-58.4,11.3,17.7,Extended / No Base,184.87,191.35,-3.39,200.92,177.0
 MSI,Motorola Solutions,⏳ Watching,92,—,🟡 Turning Up,A,1.95,-35.8,-8.1,12.2,Cup / Handle Base (Vol Dry-Up),564.58,573.13,-1.49,601.79,530.15
 REGN,Regeneron Pharmaceuticals,⏳ Watching,92,—,🟡 Turning Up,A,2.41,-60.1,35.5,36.3,Extended / No Base,1043.34,1068.0,-2.31,1121.4,987.9
