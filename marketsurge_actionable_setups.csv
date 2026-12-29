@@ -1,5 +1,5 @@
 Ticker,Company,Alert_Status,RS_Rating,Blue_Dot,MACD_Signal,Acc_Dist,ATR_Pct,Vol_vs_50D_Pct,EPS_YoY_Pct,Sales_YoY_Pct,Pattern,Price,Pivot_Buy,Pct_From_Pivot,Buy_Zone_Max,Stop_Loss_7.5Pct
-PANW,Palo Alto Networks,⏳ Watching,98,🔵 YES,🟢 Bullish,B,4.3,-54.0,21.3,39.2,Extended / No Base,500.11,506.91,-1.34,532.26,468.89
+PANW,Palo Alto Networks,👀 TIER 1: EARLY SETUP,98,🔵 YES,🟢 Bullish,B,4.3,-54.0,21.3,39.2,Extended / No Base,500.11,506.91,-1.34,532.26,468.89
 SN,SharkNinja,⏳ Watching,97,—,🟡 Turning Up,A,3.74,-53.6,79.7,21.2,Extended / No Base,248.53,269.33,-7.72,282.8,249.13
 OKTA,"Okta, Inc.",⏳ Watching,97,—,🟢 Bullish,A,5.57,-70.5,179.2,12.4,Extended / No Base,230.97,244.99,-5.72,257.24,226.62
 FTNT,Fortinet,⏳ Watching,97,🔵 YES,🟢 Bullish,B,4.2,-55.4,38.7,20.5,Extended / No Base,202.79,204.5,-0.84,214.73,189.16
